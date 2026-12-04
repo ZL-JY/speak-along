@@ -15,12 +15,13 @@
 
 ## Android 手机和平板
 
-- 安装包：`dist/speak-along.apk`（1.23），Android 8.0（API 26）及以上。
+- 安装包：`dist/speak-along.apk`（1.24），Android 8.0（API 26）及以上。
 - 平板使用同一个 APK，不需要单独打包。
 - `AndroidManifest.xml` 已声明 `resizeableActivity` 和 large/xlarge screens；横竖屏切换由 WebView 重新布局。
 - 手机仍是单列 + 底部导航；平板 820px 左右是双栏 + 底部导航；大屏平板横屏会进入左侧导航布局。
 - 短文草稿分为两份：个人短文和最近新闻分开保存；随机新闻/联网新闻不会覆盖个人短文，清除个人短文后仍可恢复最近新闻。草稿存在本机 `localStorage`；换浏览器、清除站点数据或卸载 App 会丢失。随机新闻是随包离线内容（当前 2026-12 包）；「联网刷新最新新闻」是显式操作，只请求 Spaceflight News API，不上传短文，10 秒超时、一次重试，失败时显示「改用离线新闻」。
-- Android 1.23 起声明了 `INTERNET` 权限，但只在用户点「联网刷新最新新闻」时发起请求；没有自动联网、后台同步或上传短文。
+- 「我的词条」只保存在本机 `localStorage`，JSON 复制/导入由用户主动操作；不上传。
+- Android 1.24 起声明了 `INTERNET` 权限，但只在用户点「联网刷新最新新闻」时发起请求；没有自动联网、后台同步或上传短文。
 
 ## 电脑
 
@@ -44,7 +45,7 @@ Windows 上如果浏览器没有可用的本机 `en-US` 音色，短文播放会
 - `android/assets/sw.js`：缓存首页壳、脚本、词典和音节表；模型在首次翻译后按需缓存。
 - `android/assets/icons/`：192、512 和 maskable 图标。
 
-PWA 的缓存名是 `speak-along-1.23`。改动前端资源后要同步改这个版本号，否则旧缓存会继续提供旧文件。已经在旧版安装过 PWA 的，重新打开一次并刷新即可切到 1.23。
+PWA 的缓存名是 `speak-along-1.24`。改动前端资源后要同步改这个版本号，否则旧缓存会继续提供旧文件。已经在旧版安装过 PWA 的，重新打开一次并刷新即可切到 1.24。
 
 ### PWA 的边界
 
@@ -65,7 +66,7 @@ node tests/medical-platforms.cjs
 
 - `responsive-index-phone.png` / `responsive-index-tablet.png` / `responsive-index-desktop-small.png` / `responsive-index-desktop.png`
 - `responsive-reader-tablet.png` / `responsive-reader-desktop-small.png` / `responsive-reader-desktop.png`
-- `medical-tablet-1.23.png` / `medical-desktop-1.23.png`（医学 + 生信 + 多邻域 + 技术 + 通用试点段落，全部有 IPA/谐音）
+- `medical-tablet-1.24.png` / `medical-desktop-1.24.png`（医学 + 生信 + 多邻域 + 技术 + 通用试点段落，全部有 IPA/谐音）
 
 并检查：
 

@@ -10,6 +10,7 @@
 - **短文练习**。粘贴英文后点「生成练习」。初阶显示英文、近音助记和译文。中阶在提示上方加上同字号美式 IPA，高阶显示英文、美式 IPA 和译文。点单词可听原音、查看每拍的提示和词典里的其他读法。全文、单段和单词都支持 0.8 倍速。
 - **推荐练习**。点「随机新闻」从内置短讯抽取练习，连续两次尽量抽到不同文章。新闻从公开报道改写，原文链接在结果上方；当前是 **2026-12 离线新闻包**（含 2026 年 NASA/ESA 条目）。需要更新时可点「联网刷新最新新闻」：只请求 Spaceflight News API 的公开新闻，不上传短文；请求有 10 秒超时和一次重试，断网时会显示「改用离线新闻」入口。
 - **示例句库**。右上角可切到 **72 句、12 个日常场景**（日常交流、咖啡点单、出行问路、工作沟通、购物退换、餐厅用餐、看病买药、租房邻里、银行支付、电话客服、社交约见、学习课堂）。点爱心收藏，点「标为已练」更新进度，也可以启动逐段带练。
+- **我的词条**。点「我的词条」或词下方的「保存为我的读法」，可以为生信/医学/工具名保存自己的 IPA、中文提示、备注和点读同音词；本地词条优先于词典、补表和自动推测。支持 JSON 复制/导入，便于同组共享；只保存在本机。
 - **短文草稿**。粘贴的个人短文和最近阅读的新闻**分开保存**；点「随机新闻」或联网新闻不会覆盖个人短文。离开页面后再回来会优先恢复个人短文和显示级别；新闻记忆单独保留，清除个人短文后仍可恢复最近新闻。点「清除我的短文」只删除个人草稿。
 
 短文朗读调用系统已安装的 `en-US` 离线音色。安卓手机如果缺少该音色，可从结果页进入系统语音设置下载。Windows 电脑在浏览器未提供本机音色时，可通过本地预览调用 Windows PowerShell 5.1 或 PowerShell 7 的系统语音。示例句库使用 Microsoft Zira 的预生成音频。
@@ -42,7 +43,7 @@
 ./build-android.ps1 -ReleaseKeystore build/release.jks -ReleaseKeyAlias speakalong
 ```
 
-发布密码放在 `build/release-credentials.txt`，该目录已被 `.gitignore` 排除。**必须离线备份 `release.jks` 和密码**；丢失后无法给同包名应用发更新。不要把 `build/` 或任何 `.jks` 放进分享包。1.23 起使用 release 签名，所以已安装的 1.21/1.22 debug 版需要先卸载再装，卸载会清掉本机收藏、进度和草稿。
+发布密码放在 `build/release-credentials.txt`，该目录已被 `.gitignore` 排除。**必须离线备份 `release.jks` 和密码**；丢失后无法给同包名应用发更新。不要把 `build/` 或任何 `.jks` 放进分享包。1.24 起使用 release 签名，所以已安装的 1.21/1.22 debug 版需要先卸载再装，卸载会清掉本机收藏、进度和草稿。
 
 运行 `node --test tests/reading-check.cjs` 验证分句、音节切分、语境选读、中文近音、音标和推荐逻辑。`node --test` 会把测试文件放进子进程；如果当前终端限制了子进程管道，可直接运行 `node tests/reading-check.cjs`。运行 `node ./tools/pronunciation-audit.cjs` 检查全词典是否每一拍都有中文近音、结构是否漏音，并用 `--write` 更新 [中文近音覆盖审计](docs/pronunciation-coverage.md)。运行 `node ./tests/browser-check.cjs --reader` 验证短文预览、刷新恢复草稿和实际本机翻译；设置 `SPEAK_ONLINE=1` 可额外验证在线新闻刷新。运行 `node ./tests/browser-check.cjs` 验证示例句库。运行 `node ./tests/responsive-check.cjs` 验证 390/820/1024/1440 四档布局、PWA manifest 和 service worker；运行 `node ./tests/medical-platforms.cjs` 验证医学/生信/多邻域/技术/通用段落在平板和桌面上每个词都有 IPA 和中文近音；运行 `node ./tools/evaluate-oov.cjs --write` 更新医学 300 条基线，运行 `node ./tools/evaluate-oov.cjs --bio --write` 更新生信 40 条基线；运行 `node ./tools/review-bio.cjs`、`node ./tools/review-domain.cjs`、`node ./tools/review-tech.cjs` 和 `node ./tools/review-openepd.cjs` 更新审校表。浏览器测试使用 Node.js 22 或更新版本和 Edge，可通过 `SPEAK_BROWSER` 指定 Chrome 的可执行文件路径。
 
@@ -55,4 +56,4 @@
 - 英译中使用 [Helsinki-NLP OPUS-MT 英译中](https://huggingface.co/Helsinki-NLP/opus-mt-en-zh) 的 [Xenova ONNX 量化版本](https://huggingface.co/Xenova/opus-mt-en-zh/tree/046f55aec303cdee3e0318604406d4df20f1e8ea)，由 [Transformers.js](https://github.com/huggingface/transformers.js) 及 [ONNX Runtime](https://onnxruntime.ai/) 在本机执行。
 - 外部医学词表来自 [team-telnyx/medical-pronunciation-dictionary](https://github.com/team-telnyx/medical-pronunciation-dictionary)，数据许可 CC BY 4.0；本项目过滤 acronym/CMU 已知词、把 IPA 转成 ARPAbet，并拆成 300 条评测 + 328 条随包补表。外部数据由 LLM 生成，未经临床审校。
 - 许可证位于 `android/assets/licenses/`。新闻来源与日期保存在 `android/assets/reading-news.js`。
-- PWA 入口是 `android/assets/manifest.webmanifest` 和 `sw.js`；图标在 `android/assets/icons/`，为项目自行生成。缓存名是 `speak-along-1.23`，改动页面或词典后要同步更新缓存名。桌面、平板和 PWA 的布局说明见 [platforms.md](docs/platforms.md)。
+- PWA 入口是 `android/assets/manifest.webmanifest` 和 `sw.js`；图标在 `android/assets/icons/`，为项目自行生成。缓存名是 `speak-along-1.24`，改动页面或词典后要同步更新缓存名。桌面、平板和 PWA 的布局说明见 [platforms.md](docs/platforms.md)。

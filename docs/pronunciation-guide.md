@@ -1,12 +1,12 @@
 # 中文近音助记的资源、规则与验收
 
-这份说明对应 1.23 的 `chinese-near-sound.js`、`phonetic-guide.js`、`pronunciation-mnemonics.js`、`mandarin-syllables.json` 和 `tools/pronunciation-audit.cjs`。
+这份说明对应 1.24 的 `chinese-near-sound.js`、`phonetic-guide.js`、`pronunciation-mnemonics.js`、`mandarin-syllables.json` 和 `tools/pronunciation-audit.cjs`。
 
 ## 为什么换掉 1.7 的资源
 
 1.7 只有 113 个普通话音节，而且把大部分英语音节交给「借一个英语词」「去掉一个音」「只对照元音」。这套东西能拼出参照，却拼不出可读的中文谐音：`checking` 变成 `check 去 k · sit 音`，`Visitors` 变成 `visit 第1拍 · zip 去 p · teacher 音`，用户无法照着念。
 
-1.23 换成三层新资源，另加词典外兜底：
+1.24 换成三层新资源，另加词典外兜底：
 
 1. **完整普通话音节表**：Unihan 的 417 个去声调音节，每个音节选一个常用简体汉字。
 2. **英语音节到中文音节的转写引擎**：按声母、韵母、韵尾和中辅音连缀生成一读就懂的中文近似，例如 `checking` → 切克 · 英，`library` → 莱 · 布雷 · 里，`Visitors` → 维兹 · 伊 · 特兹。
@@ -85,7 +85,7 @@ CMUdict 没有的词（医学词、药名、专有名词）不再留空，按以
 | `anticoagulation` | `/ˌæntikoʊˌæɡjəˈleɪʃən/` | 安提科 · 阿格尤 · 莱申 |
 | `pericardial effusion` | `/ˌpɛɹiˈkɑɹdiəl ɪˈfjuʒən/` | 佩里 · 卡尔迪尔 / 伊 · 弗尤 · 申 |
 
-外部词表另留了 300 条 hold-out，当前 1.23 基线：
+外部词表另留了 300 条 hold-out，当前 1.24 基线：
 
 | 指标 | 结果 |
 | --- | ---: |
@@ -129,7 +129,7 @@ node --test ./tests/reading-check.cjs
 node ./tests/browser-check.cjs --reader
 ```
 
-1.23 的审计结果：
+1.24 的审计结果：
 
 | 类别 | 词条数 |
 | --- | ---: |

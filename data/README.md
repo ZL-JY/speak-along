@@ -21,7 +21,7 @@ python tools/build-medical-lexicon.py
 node tools/evaluate-oov.cjs --write
 ```
 
-`oov-eval.md` 是 1.23 的基线：300/300 有 IPA/谐音，音素完全一致 27/300，主重音一致 225/300，平均 PER 26.5%。参考 IPA 来自外部数据，PER 含方言差异，不应解读为临床准确率。
+`oov-eval.md` 是 1.24 的基线：300/300 有 IPA/谐音，音素完全一致 27/300，主重音一致 225/300，平均 PER 26.5%。参考 IPA 来自外部数据，PER 含方言差异，不应解读为临床准确率。
 
 ## 生信方向
 

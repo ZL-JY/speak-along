@@ -12,6 +12,27 @@
 .reading-count { font-size: 12px; color: var(--muted); }
 .reading-note { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 6px; font-size: 12px; color: var(--muted); }
 .reading-link { padding: 4px 0; border: 0; background: transparent; color: var(--muted); font-size: 12px; text-decoration: underline; text-underline-offset: 2px; }
+.my-words-panel { margin-top: 22px; border: 1px solid var(--line); border-radius: 21px; background: var(--paper); padding: 17px; scroll-margin-top: 12px; }
+.my-words-head { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-start; justify-content: space-between; }
+.my-words-head h2 { font-size: 18px; }
+.my-words-head p { margin-top: 5px; color: var(--muted); font-size: 12px; line-height: 1.5; }
+.my-word-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+.my-word-form label { display: grid; gap: 4px; color: var(--muted); font-size: 12px; font-weight: 700; }
+.my-word-form label.wide { grid-column: 1 / -1; }
+.my-word-form input, .my-word-form textarea, .my-words-io textarea { width: 100%; box-sizing: border-box; border: 1px solid var(--line); border-radius: 9px; background: #fff; color: var(--ink); padding: 9px 10px; font: inherit; font-size: 14px; }
+.my-word-form .reading-feedback { grid-column: 1 / -1; margin-top: 0; }
+.my-word-actions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; }
+.my-words-saved { margin-top: 16px; }
+.my-words-saved h3 { font-size: 14px; }
+.my-words-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 7px; }
+.my-words-list li { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; }
+.my-words-list button { border: 0; background: transparent; text-align: left; color: var(--ink); font: inherit; font-size: 13px; line-height: 1.45; }
+.my-words-list small { color: var(--muted); }
+.my-words-io { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 12px; }
+.my-words-io summary { cursor: pointer; color: var(--forest); font-size: 13px; font-weight: 700; }
+.my-words-io textarea { margin-top: 9px; }
+.my-words-io .my-word-actions { margin-top: 8px; }
+@media (max-width: 520px) { .my-word-form { grid-template-columns: 1fr; } }
 .reading-button { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 7px; padding: 0 13px; border: 1px solid var(--forest); border-radius: 11px; background: var(--forest); color: #fff; font-size: 13px; font-weight: 700; white-space: nowrap; }
 .reading-button.outline { background: var(--paper); color: var(--forest); border-color: var(--line); }
 .reading-button[aria-pressed='true'].outline { background: var(--pale); border-color: #a7b699; }

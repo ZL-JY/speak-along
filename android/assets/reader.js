@@ -32,6 +32,11 @@ const newsMemoryKey = 'speak-along-reader-news-v1';
 const legacyDraftKey = 'speak-along-reader-draft-v1';
 const onlineNewsUrl = 'https://api.spaceflightnewsapi.net/v4/articles/?limit=20';
 let onlineNewsBusy = false;
+let myWords = [];
+let customReadings = {};
+let myWordsEditing = '';
+let lastRender;
+const myWordsKey = 'speak-along-my-words-v1';
 
 function updateCount() {
   byId('reading-count').textContent = `${input.value.length} / 2400 字符 · 我的短文草稿自动保存在本机`;
@@ -174,6 +179,191 @@ function restoreDraft() {
   });
 }
 
+function loadMyWords() {
+  try {
+    const data = JSON.parse(localStorage.getItem(myWordsKey));
+    const raw = Array.isArray(data) ? data : data?.words;
+    myWords = MyWords.normalizeList(raw).filter(entry => Reading.ipaToPhones(entry.ipa));
+  } catch (error) {
+    myWords = [];
+  }
+  buildCustomReadings();
+  renderMyWords();
+}
+
+function saveMyWords() {
+  try {
+    localStorage.setItem(myWordsKey, JSON.stringify({ version: MyWords.VERSION, words: myWords }));
+    return true;
+  } catch (error) {
+    setMyWordStatus('我的词条无法保存在本机浏览器。');
+    return false;
+  }
+}
+
+function buildCustomReadings() {
+  customReadings = {};
+  for (const entry of myWords) {
+    const phones = Reading.ipaToPhones(entry.ipa);
+    if (phones) customReadings[entry.spelling] = { ...entry, phones };
+  }
+}
+
+function setMyWordStatus(message) {
+  showStatus(byId('my-word-status'), message);
+}
+
+function setMyWordsIoStatus(message) {
+  showStatus(byId('my-words-io-status'), message);
+}
+
+function renderMyWords() {
+  const list = byId('my-words-list');
+  if (!list) return;
+  list.textContent = '';
+  byId('my-words-count').textContent = String(myWords.length);
+  for (const entry of myWords) {
+    const row = document.createElement('li');
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.innerHTML = `<strong>${escapeHtml(entry.spelling)}</strong> <small>/${escapeHtml(entry.ipa)}/</small>${entry.cue ? ` <small>${escapeHtml(entry.cue)}</small>` : ''}`;
+    button.addEventListener('click', () => openMyWords(entry));
+    row.append(button);
+    list.append(row);
+  }
+}
+
+function escapeHtml(value) {
+  return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
+}
+
+function openMyWords(prefill) {
+  const panel = byId('my-words-panel');
+  panel.hidden = false;
+  const entry = prefill || {};
+  myWordsEditing = entry.spelling ? String(entry.spelling).toLowerCase() : '';
+  byId('my-word-spelling').value = entry.spelling || '';
+  byId('my-word-ipa').value = entry.ipa || '';
+  byId('my-word-cue').value = entry.cue || '';
+  byId('my-word-speech').value = entry.speech || '';
+  byId('my-word-note').value = entry.note || '';
+  byId('my-word-delete').hidden = !myWordsEditing;
+  setMyWordStatus('');
+  renderMyWords();
+  panel.scrollIntoView({ block: 'start' });
+  if (!myWordsEditing) byId('my-word-spelling').focus({ preventScroll: true });
+}
+
+function openMyWordFromReading(word) {
+  const spelling = (word.display.match(/[A-Za-z][A-Za-z0-9'-]*/) || [word.display])[0].toLowerCase();
+  const ipa = word.ipa || (word.phones ? Reading.toIpa(word.phones) : '');
+  const cue = word.mnemonic || (word.soundGuide || []).map(beat => beat.text).join(' · ');
+  const note = word.mnemonicNote || word.note || '';
+  const speech = word.speech && word.speech.toLowerCase() !== spelling ? word.speech : '';
+  openMyWords({ spelling, ipa, cue, note, speech });
+}
+
+function refreshReading() {
+  if (!material || !lastRender) return;
+  renderLines(lastRender.dictionary, lastRender.references, lastRender.guideForWord);
+}
+
+function saveMyWord(event) {
+  event.preventDefault();
+  const spelling = byId('my-word-spelling').value.trim().toLowerCase();
+  const ipa = byId('my-word-ipa').value.trim().replace(/^[/\[]|[/\]]$/g, '');
+  const cue = byId('my-word-cue').value.trim();
+  const speech = byId('my-word-speech').value.trim();
+  const note = byId('my-word-note').value.trim();
+  if (!/^[a-z][a-z0-9'-]*$/.test(spelling)) {
+    setMyWordStatus('单词只能包含英文字母、数字、撇号或连字符。');
+    return;
+  }
+  const phones = Reading.ipaToPhones(ipa);
+  if (!phones) {
+    setMyWordStatus('IPA 无法解析；请用美式 IPA，例如 ˈɹuːdʒi 或 ˈtɝtəl。');
+    return;
+  }
+  const entry = MyWords.normalize({ spelling, ipa, cue, note, speech, updatedAt: Date.now() });
+  if (!entry) {
+    setMyWordStatus('词条格式不完整。');
+    return;
+  }
+  myWords = myWords.filter(word => word.spelling !== spelling && word.spelling !== myWordsEditing);
+  myWords.push(entry);
+  myWords.sort((left, right) => left.spelling.localeCompare(right.spelling));
+  myWordsEditing = spelling;
+  if (!saveMyWords()) return;
+  buildCustomReadings();
+  renderMyWords();
+  byId('my-word-delete').hidden = false;
+  setMyWordStatus(`已保存 ${entry.spelling}；当前短文会立即使用这个词条。`);
+  refreshReading();
+}
+
+function deleteMyWord() {
+  const spelling = (byId('my-word-spelling').value.trim() || myWordsEditing).toLowerCase();
+  if (!spelling) {
+    setMyWordStatus('请先选择一个词条。');
+    return;
+  }
+  const before = myWords.length;
+  myWords = myWords.filter(entry => entry.spelling !== spelling);
+  if (myWords.length === before) {
+    setMyWordStatus('没有找到这个词条。');
+    return;
+  }
+  myWordsEditing = '';
+  saveMyWords();
+  buildCustomReadings();
+  renderMyWords();
+  byId('my-word-delete').hidden = true;
+  setMyWordStatus(`已删除 ${spelling}。`);
+  refreshReading();
+}
+
+function exportMyWords() {
+  byId('my-words-json').value = JSON.stringify(MyWords.exportData(myWords), null, 2);
+  setMyWordsIoStatus('已生成 JSON；可点「复制」发给别人或保存到笔记。');
+  byId('my-words-json').focus();
+}
+
+async function copyMyWords() {
+  const textarea = byId('my-words-json');
+  if (!textarea.value) exportMyWords();
+  try {
+    if (navigator.clipboard?.writeText) await navigator.clipboard.writeText(textarea.value);
+    else {
+      textarea.select();
+      document.execCommand('copy');
+    }
+    setMyWordsIoStatus('JSON 已复制到剪贴板。');
+  } catch (error) {
+    textarea.select();
+    setMyWordsIoStatus('浏览器不允许自动复制；已全选，请手动复制。');
+  }
+}
+
+function importMyWords() {
+  try {
+    const result = MyWords.parseImport(byId('my-words-json').value);
+    const valid = result.words.filter(entry => Reading.ipaToPhones(entry.ipa));
+    if (!valid.length) {
+      setMyWordsIoStatus('没有可用的词条；请检查 IPA。');
+      return;
+    }
+    const merged = MyWords.merge(myWords, valid);
+    myWords = merged.words;
+    saveMyWords();
+    buildCustomReadings();
+    renderMyWords();
+    setMyWordsIoStatus(`导入完成：新增 ${merged.added}，更新 ${merged.updated}，保留本地 ${merged.kept}，跳过 ${result.skipped + result.words.length - valid.length}。`);
+    refreshReading();
+  } catch (error) {
+    setMyWordsIoStatus(error.message || '导入失败。');
+  }
+}
+
 function showStatus(element, message) {
   element.hidden = !message;
   element.textContent = message;
@@ -230,6 +420,7 @@ function setMnemonicAvailability(available) {
 }
 
 function renderLines(dictionary, references, guideForWord) {
+  lastRender = { dictionary, references, guideForWord };
   activeWord = undefined;
   lines.textContent = '';
   let hasMnemonics = false;
@@ -257,7 +448,7 @@ function renderLines(dictionary, references, guideForWord) {
     guide.hidden = true;
     explanation.setAttribute('role', 'status');
     guide.append(explanation);
-    Reading.readingWords(sentence, dictionary, references, pronunciationMnemonics.words, guideForWord).forEach(word => {
+    Reading.readingWords(sentence, dictionary, references, pronunciationMnemonics.words, guideForWord, customReadings).forEach(word => {
       const token = document.createElement(word.speech ? 'button' : 'span');
       token.className = 'reading-word';
       if (word.speech) {
@@ -599,9 +790,17 @@ function drawWordGuide(word) {
     details.push(`词典另列　${variants.join('、')}`);
   }
   const explanation = word.guide.firstElementChild;
-  word.guide.replaceChildren(explanation);
+  const save = document.createElement('button');
+  save.type = 'button';
+  save.className = 'reading-link';
+  save.textContent = '保存为我的读法';
+  save.addEventListener('click', event => {
+    event.stopPropagation();
+    openMyWordFromReading(word);
+  });
+  word.guide.replaceChildren(explanation, save);
   showStatus(explanation, details.length ? [word.display, ...details].join('\n') : '');
-  word.guide.hidden = !details.length;
+  word.guide.hidden = false;
 }
 
 function readFrom(index, all, word) {
@@ -668,6 +867,13 @@ byId('reading-news').addEventListener('click', showOfflineNews);
 byId('reading-online-news').addEventListener('click', showOnlineNews);
 byId('reading-use-offline').addEventListener('click', showOfflineNews);
 byId('clear-draft').addEventListener('click', clearDraft);
+byId('open-my-words').addEventListener('click', () => openMyWords());
+byId('close-my-words').addEventListener('click', () => { byId('my-words-panel').hidden = true; });
+byId('my-word-form').addEventListener('submit', saveMyWord);
+byId('my-word-delete').addEventListener('click', deleteMyWord);
+byId('my-words-export').addEventListener('click', exportMyWords);
+byId('my-words-copy').addEventListener('click', copyMyWords);
+byId('my-words-import').addEventListener('click', importMyWords);
 byId('read-all').addEventListener('click', () => readFrom(0, true));
 byId('reading-speed').addEventListener('click', event => {
   slow = !slow;
@@ -690,6 +896,7 @@ document.addEventListener('visibilitychange', () => {
 });
 window.addEventListener('pagehide', () => { saveCurrentDraft(); stopSpeech(); });
 window.addEventListener('speak-app-paused', stopSpeech);
+loadMyWords();
 setLevel('beginner');
 updateCount();
 byId('reading-news').title = `离线新闻包，更新于 ${readingNewsUpdated}`;

@@ -1,8 +1,14 @@
-# 1.23 发布前全面检查
+# 1.24 发布前全面检查
 
 检查时间：2026-12-04  
 对象：`D:\技术学习\speak-along`、`dist/speak-along.apk`  
 说明：这是工程/交付审计，不是应用商店或法律合规的最终结论。
+
+## 1.24 本次修复
+
+- 新增「我的词条」：本地保存自定义 IPA、中文提示、备注、点读同音词；优先于词典/补表/自动推测。
+- 支持从词下「保存为我的读法」、面板新增/编辑/删除，以及 JSON 生成/复制/导入。
+- 同拼写按 `updatedAt` 合并；词条只保存在本机，不上传。
 
 ## 1.23 本次修复
 
@@ -16,13 +22,13 @@
 
 | 项目 | 结论 |
 | --- | --- |
-| 核心功能 | 基本齐全，现有 29 项单元测试和浏览器/响应式/平板检查通过 |
+| 核心功能 | 基本齐全，现有 31 项单元测试和浏览器/响应式/平板检查通过 |
 | 私人/小范围分享 | 可用，适合 sideload 测试 |
 | 公开上架 | **不建议现在直接上架**；签名已解决，仍有隐私、备案、音频授权和商店材料四个前置项 |
 | 安全性 | 架构保守、权限很少；release 签名已启用，本地明文草稿和第三方音频授权仍需处理 |
 | 华为平板 | HarmonyOS 2/3/4（兼容 Android）大概率可用；HarmonyOS NEXT 5.x 不能装 APK |
-| 安装包版本 | `dist` 只有 1.23 一个 APK，旧版本没有保留 |
-| 安装包体积 | 89,189,435 字节（85.06 MiB / 89.19 MB） |
+| 安装包版本 | `dist` 只有 1.24 一个 APK，旧版本没有保留 |
+| 安装包体积 | 89,197,691 字节（85.07 MiB / 89.20 MB） |
 | 公开网址/仓库 | 没有；当前只有本地项目和本地 PWA 预览 |
 
 ## 1. 功能检查
@@ -35,6 +41,7 @@
 - 随机新闻离线包（2026-12，8 条）；
 - 可选「联网刷新最新新闻」（Spaceflight News API，只发新闻请求）；
 - 短文草稿自动保存/恢复、显示级别恢复、清除草稿；
+- 我的词条：自定义 IPA/提示/备注/点读同音词，JSON 复制/导入；
 - 72 句、12 个日常场景、216 个预生成音频；
 - 收藏、已练进度、分类筛选、逐段带练；
 - Android App、平板、桌面 PWA 共用前端；
@@ -44,7 +51,7 @@
 已测试：
 
 ```text
-node tests/reading-check.cjs          29/29
+node tests/reading-check.cjs          31/31
 node tests/browser-check.cjs --reader
 SPEAK_ONLINE=1 node tests/browser-check.cjs --reader
 node tests/browser-check.cjs
@@ -69,10 +76,10 @@ node tests/medical-platforms.cjs
 | 项 | 值 |
 | --- | --- |
 | 文件 | `dist/speak-along.apk` |
-| 大小 | 89,189,435 字节 / 85.06 MiB / 89.19 MB |
+| 大小 | 89,197,691 字节 / 85.07 MiB / 89.20 MB |
 | 包名 | `com.speakalong.practice` |
 | versionName | 1.23 |
-| versionCode | 28 |
+| versionCode | 29 |
 | minSdk | 26（Android 8.0） |
 | targetSdk | 35 |
 | 签名 | APK Signature Scheme v2 + v3；v1 未启用 |
@@ -80,13 +87,13 @@ node tests/medical-platforms.cjs
 | debuggable | 否 |
 | 权限 | 仅 `android.permission.INTERNET` |
 | 组件 | 只有 launcher `MainActivity` 导出；没有 service/provider/receiver |
-| SHA-256 | `97708482A9F4BBAEFF38A5FDAB12278E8A7406B8A7BD30172A2B8E8DE99DA0DD` |
+| SHA-256 | `103E5F0D80F9539FD6B6558EC43806F632DE408D877F005891178F8AE926F463` |
 
 静态判断可安装：Android 8.0+，v2/v3 签名，已对齐，无 native ABI 限制，支持 small/normal/large/xlarge 和 `resizeableActivity`。
 
 ### 版本保留
 
-`dist/` 只有 1.23 一个 APK；1.9–1.22 没有保留。1.23 使用新的 release 签名，不能覆盖 1.21/1.22 的 debug 版；安装说明已经要求先卸载旧版，卸载会清掉本机数据。
+`dist/` 只有 1.24 一个 APK；1.9–1.23 没有保留。1.22 及更早的 debug 版不能覆盖到 1.24；1.23 起同 release 签名的版本可以覆盖。安装说明已经要求 debug 旧版先卸载，卸载会清掉本机数据。
 
 ### 签名：正式 release 证书
 
@@ -100,7 +107,7 @@ RSA 4096
 
 - `build/release.jks` 是私钥，`build/release-credentials.txt` 是口令，二者都在 `.gitignore` 的 `build/` 下；
 - **必须离线备份**；丢失后不能给同包名应用发更新；
-- 1.21/1.22 是 debug 签名，1.23 不能覆盖升级，必须先卸载旧版（会清掉收藏/进度/草稿）；
+- 1.21/1.22 是 debug 签名，不能覆盖升级，必须先卸载旧版（会清掉收藏/进度/草稿）；1.23/1.24 同 release key，可以覆盖。
 - 1.23 之后的版本只要继续用同一 release key，就可以覆盖升级。
 
 ## 3. 安全性
@@ -243,7 +250,7 @@ RSA 4096
 
 | 项 | 字节 | MiB |
 | --- | ---: | ---: |
-| APK | 89,189,435 | 85.06 |
+| APK | 89,197,691 | 85.07 |
 | 翻译模型（7 个文件） | 119,495,650 | 113.96 |
 | 句库音频（216 个 MP3） | 2,436,984 | 2.32 |
 | 其余 assets 顶层文件 | 4,349,770 | 4.15 |

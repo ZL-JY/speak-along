@@ -97,6 +97,18 @@ async function main() {
     if (process.env.SPEAK_TRACE) await send('Runtime.enable');
     if (preview) {
       await until(() => evaluate("!!document.querySelector('#reading-input') && document.readyState === 'complete'"), 'Reader page did not render');
+      await click('#open-my-words');
+      await evaluate(`(() => {
+        const values = { 'my-word-spelling': 'rugae', 'my-word-ipa': 'ˈɹuːdʒi', 'my-word-cue': '鲁吉', 'my-word-note': '组内读法' };
+        for (const [id, value] of Object.entries(values)) document.getElementById(id).value = value;
+        document.getElementById('my-word-form').requestSubmit();
+      })()`);
+      await until(() => evaluate("document.querySelectorAll('#my-words-list li').length === 1"), 'My-word save did not appear in the list');
+      assert.match(await read('#my-words-list'), /rugae/);
+      await click('#my-words-export');
+      assert.match(await evaluate("document.querySelector('#my-words-json').value"), /"rugae"/);
+      await click('#close-my-words');
+      console.log('My-word save/export verified.');
       const passage = 'Hello, Alex! The public library opens at nine. Visitors can borrow books and attend free workshops.';
       await evaluate(`document.querySelector('#reading-input').value = ${JSON.stringify(passage)};
         document.querySelector('#reading-input').dispatchEvent(new Event('input'));`);

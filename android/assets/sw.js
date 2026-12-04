@@ -1,13 +1,13 @@
 'use strict';
 
-const CACHE = 'speak-along-1.23';
+const CACHE = 'speak-along-1.24';
 const absolute = path => new URL(path, self.registration.scope).href;
 const SHELL = [
   './index.html', './reader.html',
   './style.css', './reader.css',
   './app.js', './reader.js', './lessons.js',
   './reading-core.js', './reading-news.js', './reading-translation.mjs',
-  './medical-lexicon.js', './bio-lexicon.js', './domain-lexicon.js', './tech-lexicon.js', './openepd-general.js', './reader-translate.mjs', './pronunciation-mnemonics.js',
+  './medical-lexicon.js', './bio-lexicon.js', './domain-lexicon.js', './tech-lexicon.js', './openepd-general.js', './reader-translate.mjs', './pronunciation-mnemonics.js', './my-words.js',
   './chinese-near-sound.js', './phonetic-guide.js',
   './pronunciation-readings.json', './mandarin-syllables.json', './cmudict.dict',
   './manifest.webmanifest', './pwa.js',

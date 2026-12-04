@@ -157,6 +157,58 @@ const Reading = (() => {
     return readings;
   }
 
+  // Compact IPA -> CMU phones conversion for user-authored "my words".
+  // It accepts broad American IPA, optional slashes and stress marks. Unknown
+  // symbols return null so the editor can reject an unusable entry instead of
+  // silently storing a broken reading.
+  const ipaVowels = {
+    'iː': 'IY', 'i': 'IY', 'ɪ': 'IH', 'e': 'EH', 'ɛ': 'EH', 'æ': 'AE',
+    'ɑː': 'AA', 'ɑ': 'AA', 'ɒ': 'AA', 'ɔː': 'AO', 'ɔ': 'AO',
+    'oʊ': 'OW', 'əʊ': 'OW', 'o': 'OW', 'uː': 'UW', 'u': 'UW', 'ʊ': 'UH',
+    'ʌ': 'AH', 'ə': 'AH', 'ɜː': 'ER', 'ɜ': 'ER', 'ɝ': 'ER', 'ɚ': 'ER',
+    'aɪ': 'AY', 'eɪ': 'EY', 'ɔɪ': 'OY', 'aʊ': 'AW', 'a': 'AE', 'ɐ': 'AH',
+    'ɪə': 'IH', 'eə': 'EH', 'ʊə': 'UH',
+  };
+  const ipaConsonants = {
+    'tʃ': 'CH', 'dʒ': 'JH', 'p': 'P', 'b': 'B', 't': 'T', 'd': 'D',
+    'k': 'K', 'g': 'G', 'ɡ': 'G', 'f': 'F', 'v': 'V', 'θ': 'TH', 'ð': 'DH',
+    's': 'S', 'z': 'Z', 'ʃ': 'SH', 'ʒ': 'ZH', 'h': 'HH', 'm': 'M',
+    'n': 'N', 'ŋ': 'NG', 'l': 'L', 'ɫ': 'L', 'r': 'R', 'ɹ': 'R', 'j': 'Y', 'w': 'W',
+    'ɾ': 'T',
+  };
+  const ipaTokens = [...Object.keys(ipaVowels), ...Object.keys(ipaConsonants)]
+    .sort((left, right) => right.length - left.length);
+
+  function ipaToPhones(input) {
+    if (typeof input !== 'string') return null;
+    const text = input.trim().replace(/^[/\[]|[/\]]$/g, '')
+      .replace(/ɡ/g, 'g').replace(/ʤ/g, 'dʒ').replace(/ʧ/g, 'tʃ').replace(/ɹ/g, 'r');
+    if (!text || /\s/.test(text)) return null;
+    const phones = [];
+    let stress = 0;
+    let index = 0;
+    while (index < text.length) {
+      const char = text[index];
+      if (char === 'ˈ') { stress = 1; index += 1; continue; }
+      if (char === 'ˌ') { stress = 2; index += 1; continue; }
+      if (char === '/' || char === '[' || char === ']' || char === '.' || char === '·' || char === ' ') {
+        index += 1;
+        continue;
+      }
+      const token = ipaTokens.find(value => text.startsWith(value, index));
+      if (!token) return null;
+      if (ipaVowels[token]) {
+        phones.push(ipaVowels[token] + String(stress));
+        stress = 0;
+      } else {
+        phones.push(ipaConsonants[token]);
+      }
+      index += token.length;
+    }
+    if (!phones.length || !phones.some(phone => vowels[symbol(phone)])) return null;
+    return phones;
+  }
+
   const pastTime = /\b(?:yesterday|ago|last\s+(?:night|week|month|year|summer|winter|spring|fall|time|decade|century)|at\s+that\s+time|previously|formerly|earlier|in\s+\d{4}|this\s+morning)\b/i;
   const presentTime = /\b(?:every\s+(?:day|week|month|year|morning)|usually|often|always|sometimes|normally|now|today|tonight|these\s+days|each\s+day)\b/i;
   const perfectAux = /^(?:have|has|had|having)$/;
@@ -546,12 +598,36 @@ const Reading = (() => {
     return spelled ? { phones: spelled, note: fallbackNote, source: 'spelling' } : null;
   }
 
-  function readingWords(text, dictionary, references = {}, mnemonics = {}, guideForWord) {
+  function readingWords(text, dictionary, references = {}, mnemonics = {}, guideForWord, customWords = {}) {
     const pieces = Array.from(text.matchAll(/[^\sA-Za-z0-9]*((?:[A-Z]\.){2,}|[A-Za-z]+[0-9][A-Za-z0-9]*|[A-Za-z]+(?:['’][A-Za-z]+)*|\d{1,3}(?:,\d{3})+(?:\.\d+)?(?:st|nd|rd|th)?%?|\d+(?:\.\d+)?(?:st|nd|rd|th)?%?)[^\sA-Za-z0-9]*|\S+/g));
     const words = pieces.map(piece => lower(piece[1] || ''));
     return pieces.map((piece, index) => {
       const display = piece[0];
       const word = words[index];
+      const custom = customWords && Object.prototype.hasOwnProperty.call(customWords, word) ? customWords[word] : undefined;
+      if (custom && Array.isArray(custom.phones) && custom.phones.length) {
+        const ipa = custom.ipa || toIpa(custom.phones);
+        const soundGuide = !custom.cue && guideForWord ? guideForWord(syllables(custom.phones), word) : undefined;
+        if (soundGuide) {
+          for (const beat of soundGuide) beat.ipa = toIpa(beat.parts.flatMap(part => part.phones));
+        }
+        return {
+          display,
+          speech: custom.speech || piece[1] || '',
+          ipa,
+          phones: custom.phones.slice(),
+          mnemonic: custom.cue || '',
+          mnemonicNote: custom.note || '',
+          soundGuide,
+          guideCoverage: custom.cue ? 'reviewed' : soundGuide && soundGuide.length ? 'full' : 'none',
+          guideSource: custom.cue ? 'reviewed' : soundGuide && soundGuide.length ? 'generated' : 'none',
+          variants: [],
+          note: custom.note || '我的词条：本地覆盖读音。',
+          approximate: false,
+          approximateSource: 'custom',
+          custom: true,
+        };
+      }
       // In technical text a short all-caps token is usually an abbreviation
       // (CT, MRI, ICU), not the lowercase dictionary word ("ct" = court).
       // A hand-written cue means the lowercase word is intentional (READ).
@@ -633,7 +709,7 @@ const Reading = (() => {
     return choices[Math.floor(random() * choices.length)];
   }
 
-  return { makeDictionary, splitReading, readingWords, nextNews, syllables, toIpa };
+  return { makeDictionary, splitReading, readingWords, nextNews, syllables, toIpa, ipaToPhones };
 })();
 
 if (typeof module !== 'undefined') module.exports = Reading;

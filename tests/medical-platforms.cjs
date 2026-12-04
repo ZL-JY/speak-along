@@ -102,7 +102,7 @@ async function main() {
         await new Promise(resolve => setTimeout(resolve, 200));
       }
       const shot = await send('Page.captureScreenshot', { format: 'png' });
-      await fs.writeFile(path.join(output, `medical-${name}-1.23.png`), Buffer.from(shot.data, 'base64'));
+      await fs.writeFile(path.join(output, `medical-${name}-1.24.png`), Buffer.from(shot.data, 'base64'));
       console.log(`Medical ${name}: ${width}x${height}, ${words.length} words, no missing IPA/hint`);
     }
     console.log('Medical platform checks passed: tablet and desktop.');

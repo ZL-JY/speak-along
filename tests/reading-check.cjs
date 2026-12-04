@@ -2,7 +2,8 @@ const assert = require('node:assert/strict');
 const test = require('node:test');
 const { readFileSync } = require('node:fs');
 const path = require('node:path');
-const { makeDictionary, splitReading, readingWords, nextNews, syllables } = require('../android/assets/reading-core.js');
+const { makeDictionary, splitReading, readingWords, nextNews, syllables, ipaToPhones } = require('../android/assets/reading-core.js');
+const MyWords = require('../android/assets/my-words.js');
 const { audit, loadAssets } = require('../tools/pronunciation-audit.cjs');
 
 const dictionary = makeDictionary(`hello HH AH0 L OW1
@@ -318,6 +319,45 @@ test('keeps the r-colouring in an ER beat', () => {
   const turtleWord = readingWords('turtle', corpus, reviewed, curated.words, guide)[0];
   assert.equal(turtleWord.mnemonic, '特尔 · 塔尔');
   assert.match(turtleWord.mnemonicNote, /卷舌/);
+});
+
+test('converts user IPA and applies a custom reading over the dictionary', () => {
+  assert.deepEqual(ipaToPhones('ˈɹuːdʒi'), ['R', 'UW1', 'JH', 'IY0']);
+  assert.deepEqual(ipaToPhones('ˈtɝtəl'), ['T', 'ER1', 'T', 'AH0', 'L']);
+  assert.equal(ipaToPhones('not ipa'), null);
+  const custom = {
+    rugae: {
+      spelling: 'rugae', ipa: 'ˈɹuːdʒi', phones: ipaToPhones('ˈɹuːdʒi'),
+      cue: '鲁吉', note: '组内读法', speech: 'roo-jee', updatedAt: 1,
+    },
+  };
+  const [word] = readingWords('rugae', corpus, reviewed, curated.words, guide, custom);
+  assert.equal(word.custom, true);
+  assert.equal(word.ipa, 'ˈɹuːdʒi');
+  assert.equal(word.speech, 'roo-jee');
+  assert.equal(word.mnemonic, '鲁吉');
+  assert.equal(word.note, '组内读法');
+});
+
+test('validates and merges my-word imports', () => {
+  const parsed = MyWords.parseImport(JSON.stringify({
+    version: 1,
+    words: [
+      { spelling: 'rugae', ipa: 'ˈɹuːdʒi', cue: '鲁吉', updatedAt: 20 },
+      { spelling: 'bad entry', ipa: 'x' },
+    ],
+  }));
+  assert.equal(parsed.words.length, 1);
+  assert.equal(parsed.skipped, 1);
+  const merged = MyWords.merge([
+    { spelling: 'rugae', ipa: 'ˈɹuːɡaɪ', cue: '旧', updatedAt: 10 },
+    { spelling: 'liver', ipa: 'ˈlɪvɚ', updatedAt: 10 },
+  ], parsed.words);
+  assert.equal(merged.added, 0);
+  assert.equal(merged.updated, 1);
+  assert.equal(merged.kept, 1);
+  assert.equal(merged.words.find(entry => entry.spelling === 'rugae').cue, '鲁吉');
+  assert.equal(MyWords.exportData(merged.words).version, 1);
 });
 
 test('chooses the pronunciation of read from tense and perfect cues', () => {

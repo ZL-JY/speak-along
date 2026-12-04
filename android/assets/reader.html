@@ -21,6 +21,7 @@
   <script src="reading-core.js" defer></script>
   <script src="reading-news.js" defer></script>
   <script src="pronunciation-mnemonics.js" defer></script>
+  <script src="my-words.js" defer></script>
   <script src="chinese-near-sound.js" defer></script>
   <script src="phonetic-guide.js" defer></script>
   <script src="pwa.js" defer></script>
@@ -43,6 +44,7 @@
             <div class="composer-note">
               <p id="reading-count" class="reading-count">0 / 2400 字符</p>
               <button id="clear-draft" class="reading-link" type="button" title="清除我的短文草稿">清除我的短文</button>
+              <button id="open-my-words" class="reading-link" type="button">我的词条</button>
             </div>
             <button class="reading-button" type="submit">生成练习</button>
           </div>
@@ -83,6 +85,42 @@
           <p id="reading-translation" role="status"></p>
           <button id="retry-translation" class="reading-button outline" type="button" hidden>重试翻译</button>
         </div>
+      </section>
+
+      <section id="my-words-panel" class="my-words-panel" aria-labelledby="my-words-title" hidden>
+        <header class="my-words-head">
+          <div>
+            <h2 id="my-words-title">我的词条</h2>
+            <p>只保存在本机；优先于词典和补表，适合纠正生信、医学和工具名读音。</p>
+          </div>
+          <button id="close-my-words" class="reading-button outline" type="button">收起</button>
+        </header>
+        <form id="my-word-form" class="my-word-form">
+          <label>单词<input id="my-word-spelling" maxlength="40" autocapitalize="none" spellcheck="false" required></label>
+          <label>IPA<input id="my-word-ipa" maxlength="80" spellcheck="false" placeholder="例如 ˈɹuːdʒi" required></label>
+          <label>中文提示<input id="my-word-cue" maxlength="80" placeholder="例如 鲁吉"></label>
+          <label>点读同音词<input id="my-word-speech" maxlength="80" spellcheck="false" placeholder="可选，例如 red"></label>
+          <label class="wide">备注<textarea id="my-word-note" maxlength="300" rows="2" placeholder="例如 生信/解剖词，组内读法"></textarea></label>
+          <p id="my-word-status" class="reading-feedback" role="status" hidden></p>
+          <div class="my-word-actions">
+            <button class="reading-button" type="submit">保存</button>
+            <button id="my-word-delete" class="reading-button outline" type="button">删除</button>
+          </div>
+        </form>
+        <div class="my-words-saved">
+          <h3>已保存 <span id="my-words-count">0</span> 条</h3>
+          <ul id="my-words-list" class="my-words-list"></ul>
+        </div>
+        <details class="my-words-io">
+          <summary>导入 / 导出 JSON</summary>
+          <textarea id="my-words-json" rows="5" spellcheck="false" placeholder="在这里粘贴 JSON 后点导入；点生成 JSON 后点复制"></textarea>
+          <div class="my-word-actions">
+            <button id="my-words-export" class="reading-button outline" type="button">生成 JSON</button>
+            <button id="my-words-copy" class="reading-button outline" type="button">复制</button>
+            <button id="my-words-import" class="reading-button" type="button">导入</button>
+          </div>
+          <p id="my-words-io-status" class="reading-feedback" role="status" hidden></p>
+        </details>
       </section>
     </main>
   </div>
