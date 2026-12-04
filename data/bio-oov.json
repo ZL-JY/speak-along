@@ -1,0 +1,610 @@
+[
+  {
+    "word": "glycomics",
+    "key": "glycomics",
+    "ipa": "ɡlaɪˈkɑ.mɪks",
+    "phones": [
+      "G",
+      "L",
+      "AY0",
+      "K",
+      "AA1",
+      "M",
+      "IH0",
+      "K",
+      "S"
+    ],
+    "category": "general"
+  },
+  {
+    "word": "microbiome",
+    "key": "microbiome",
+    "ipa": "ˌmaɪ.kroʊˈbaɪ.oʊm",
+    "phones": [
+      "M",
+      "AY2",
+      "K",
+      "R",
+      "OW0",
+      "B",
+      "AY1",
+      "OW0",
+      "M"
+    ],
+    "category": "general"
+  },
+  {
+    "word": "metabolomics",
+    "key": "metabolomics",
+    "ipa": "məˌtæb.əˈloʊ.mɪks",
+    "phones": [
+      "M",
+      "AH0",
+      "T",
+      "AE2",
+      "B",
+      "AH0",
+      "L",
+      "OW1",
+      "M",
+      "IH0",
+      "K",
+      "S"
+    ],
+    "category": "general"
+  },
+  {
+    "word": "lipidomics",
+    "key": "lipidomics",
+    "ipa": "ˌlɪp.ɪˈdɑ.mɪks",
+    "phones": [
+      "L",
+      "IH2",
+      "P",
+      "IH0",
+      "D",
+      "AA1",
+      "M",
+      "IH0",
+      "K",
+      "S"
+    ],
+    "category": "general"
+  },
+  {
+    "word": "pharmacogenomics",
+    "key": "pharmacogenomics",
+    "ipa": "ˌfɑr.mə.koʊ.dʒəˈnoʊ.mɪks",
+    "phones": [
+      "F",
+      "AA2",
+      "R",
+      "M",
+      "AH0",
+      "K",
+      "OW0",
+      "JH",
+      "AH0",
+      "N",
+      "OW1",
+      "M",
+      "IH0",
+      "K",
+      "S"
+    ],
+    "category": "general"
+  },
+  {
+    "word": "proteomics",
+    "key": "proteomics",
+    "ipa": "ˌproʊ.tiˈoʊ.mɪks",
+    "phones": [
+      "P",
+      "R",
+      "OW2",
+      "T",
+      "IY0",
+      "OW1",
+      "M",
+      "IH0",
+      "K",
+      "S"
+    ],
+    "category": "general"
+  },
+  {
+    "word": "GFF",
+    "key": "gff",
+    "ipa": "ˌdʒiː.ɛfˈɛf",
+    "phones": [
+      "JH",
+      "IY2",
+      "EH0",
+      "F",
+      "EH1",
+      "F"
+    ],
+    "category": "format"
+  },
+  {
+    "word": "RNAseq",
+    "key": "rnaseq",
+    "ipa": "ˌɑr.ɛnˈeɪ.sɛk",
+    "phones": [
+      "AA2",
+      "R",
+      "EH0",
+      "N",
+      "EY1",
+      "S",
+      "EH0",
+      "K"
+    ],
+    "category": "format"
+  },
+  {
+    "word": "BCF",
+    "key": "bcf",
+    "ipa": "ˌbiː.siːˈɛf",
+    "phones": [
+      "B",
+      "IY2",
+      "S",
+      "IY0",
+      "EH1",
+      "F"
+    ],
+    "category": "format"
+  },
+  {
+    "word": "VCF",
+    "key": "vcf",
+    "ipa": "ˌviː.siːˈɛf",
+    "phones": [
+      "V",
+      "IY2",
+      "S",
+      "IY0",
+      "EH1",
+      "F"
+    ],
+    "category": "format"
+  },
+  {
+    "word": "FASTQ",
+    "key": "fastq",
+    "ipa": "ˈfæst kjuː",
+    "phones": [
+      "F",
+      "AE1",
+      "S",
+      "T",
+      "K",
+      "Y",
+      "UW0"
+    ],
+    "category": "format"
+  },
+  {
+    "word": "GTF",
+    "key": "gtf",
+    "ipa": "ˌdʒiː.tiːˈɛf",
+    "phones": [
+      "JH",
+      "IY2",
+      "T",
+      "IY0",
+      "EH1",
+      "F"
+    ],
+    "category": "format"
+  },
+  {
+    "word": "BUSCO",
+    "key": "busco",
+    "ipa": "ˈbʌs.koʊ",
+    "phones": [
+      "B",
+      "AH1",
+      "S",
+      "K",
+      "OW0"
+    ],
+    "category": "tool"
+  },
+  {
+    "word": "MAFFT",
+    "key": "mafft",
+    "ipa": "mæft",
+    "phones": [
+      "M",
+      "AE0",
+      "F",
+      "T"
+    ],
+    "category": "tool"
+  },
+  {
+    "word": "phyloseq",
+    "key": "phyloseq",
+    "ipa": "ˈfaɪ.loʊ.sɛk",
+    "phones": [
+      "F",
+      "AY1",
+      "L",
+      "OW0",
+      "S",
+      "EH0",
+      "K"
+    ],
+    "category": "tool"
+  },
+  {
+    "word": "fastp",
+    "key": "fastp",
+    "ipa": "fæst piː",
+    "phones": [
+      "F",
+      "AE0",
+      "S",
+      "T",
+      "P",
+      "IY0"
+    ],
+    "category": "tool"
+  },
+  {
+    "word": "regenie",
+    "key": "regenie",
+    "ipa": "ˈrɛdʒ.ə.ni",
+    "phones": [
+      "R",
+      "EH1",
+      "JH",
+      "AH0",
+      "N",
+      "IY0"
+    ],
+    "category": "tool"
+  },
+  {
+    "word": "Bakta",
+    "key": "bakta",
+    "ipa": "ˈbæk.tə",
+    "phones": [
+      "B",
+      "AE1",
+      "K",
+      "T",
+      "AH0"
+    ],
+    "category": "tool"
+  },
+  {
+    "word": "MetaPhlAn",
+    "key": "metaphlan",
+    "ipa": "ˌmɛt.əˈflæn",
+    "phones": [
+      "M",
+      "EH2",
+      "T",
+      "AH0",
+      "F",
+      "L",
+      "AE1",
+      "N"
+    ],
+    "category": "tool"
+  },
+  {
+    "word": "CheckM",
+    "key": "checkm",
+    "ipa": "tʃɛk ɛm",
+    "phones": [
+      "CH",
+      "EH0",
+      "K",
+      "EH0",
+      "M"
+    ],
+    "category": "tool"
+  },
+  {
+    "word": "FUMA",
+    "key": "fuma",
+    "ipa": "ˈfuː.mə",
+    "phones": [
+      "F",
+      "UW1",
+      "M",
+      "AH0"
+    ],
+    "category": "tool"
+  },
+  {
+    "word": "iTOL",
+    "key": "itol",
+    "ipa": "ˈaɪ.tɔl",
+    "phones": [
+      "AY1",
+      "T",
+      "AO0",
+      "L"
+    ],
+    "category": "tool"
+  },
+  {
+    "word": "LIGER",
+    "key": "liger",
+    "ipa": "ˈlaɪ.ɡər",
+    "phones": [
+      "L",
+      "AY1",
+      "G",
+      "AH0",
+      "R"
+    ],
+    "category": "tool"
+  },
+  {
+    "word": "minimap2",
+    "key": "minimap2",
+    "ipa": "ˈmɪn.i.mæp.tuː",
+    "phones": [
+      "M",
+      "IH1",
+      "N",
+      "IY0",
+      "M",
+      "AE0",
+      "P",
+      "T",
+      "UW0"
+    ],
+    "category": "tool"
+  },
+  {
+    "word": "limma",
+    "key": "limma",
+    "ipa": "ˈlɪm.ə",
+    "phones": [
+      "L",
+      "IH1",
+      "M",
+      "AH0"
+    ],
+    "category": "tool"
+  },
+  {
+    "word": "Delly",
+    "key": "delly",
+    "ipa": "ˈdɛl.i",
+    "phones": [
+      "D",
+      "EH1",
+      "L",
+      "IY0"
+    ],
+    "category": "tool"
+  },
+  {
+    "word": "VarScan",
+    "key": "varscan",
+    "ipa": "ˈvɑr.skæn",
+    "phones": [
+      "V",
+      "AA1",
+      "R",
+      "S",
+      "K",
+      "AE0",
+      "N"
+    ],
+    "category": "tool"
+  },
+  {
+    "word": "RAxML",
+    "key": "raxml",
+    "ipa": "ˈræk.səm.əl",
+    "phones": [
+      "R",
+      "AE1",
+      "K",
+      "S",
+      "AH0",
+      "M",
+      "AH0",
+      "L"
+    ],
+    "category": "tool"
+  },
+  {
+    "word": "DepMap",
+    "key": "depmap",
+    "ipa": "ˈdɛp.mæp",
+    "phones": [
+      "D",
+      "EH1",
+      "P",
+      "M",
+      "AE0",
+      "P"
+    ],
+    "category": "database"
+  },
+  {
+    "word": "PCAWG",
+    "key": "pcawg",
+    "ipa": "ˈpiː.kɔɡ",
+    "phones": [
+      "P",
+      "IY1",
+      "K",
+      "AO0",
+      "G"
+    ],
+    "category": "database"
+  },
+  {
+    "word": "InterPro",
+    "key": "interpro",
+    "ipa": "ˈɪn.tər.proʊ",
+    "phones": [
+      "IH1",
+      "N",
+      "T",
+      "AH0",
+      "R",
+      "P",
+      "R",
+      "OW0"
+    ],
+    "category": "database"
+  },
+  {
+    "word": "ClinVar",
+    "key": "clinvar",
+    "ipa": "ˈklɪn.vɑr",
+    "phones": [
+      "K",
+      "L",
+      "IH1",
+      "N",
+      "V",
+      "AA0",
+      "R"
+    ],
+    "category": "database"
+  },
+  {
+    "word": "DBSCAN",
+    "key": "dbscan",
+    "ipa": "ˌdiː.biːˈskæn",
+    "phones": [
+      "D",
+      "IY2",
+      "B",
+      "IY0",
+      "S",
+      "K",
+      "AE1",
+      "N"
+    ],
+    "category": "stats"
+  },
+  {
+    "word": "FDR",
+    "key": "fdr",
+    "ipa": "ˌɛf.diːˈɑr",
+    "phones": [
+      "EH2",
+      "F",
+      "D",
+      "IY0",
+      "AA1",
+      "R"
+    ],
+    "category": "stats"
+  },
+  {
+    "word": "TP53",
+    "key": "tp53",
+    "ipa": "ˌtiː.piː.fɪf.tiˈθriː",
+    "phones": [
+      "T",
+      "IY2",
+      "P",
+      "IY0",
+      "F",
+      "IH0",
+      "F",
+      "T",
+      "IY0",
+      "TH",
+      "R",
+      "IY1"
+    ],
+    "category": "gene"
+  },
+  {
+    "word": "BRCA1",
+    "key": "brca1",
+    "ipa": "ˌbræ.kəˈwʌn",
+    "phones": [
+      "B",
+      "R",
+      "AE2",
+      "K",
+      "AH0",
+      "W",
+      "AH1",
+      "N"
+    ],
+    "category": "gene"
+  },
+  {
+    "word": "PTEN",
+    "key": "pten",
+    "ipa": "ˈpiː.tɛn",
+    "phones": [
+      "P",
+      "IY1",
+      "T",
+      "EH0",
+      "N"
+    ],
+    "category": "gene"
+  },
+  {
+    "word": "BRCA2",
+    "key": "brca2",
+    "ipa": "ˌbræ.kəˈtuː",
+    "phones": [
+      "B",
+      "R",
+      "AE2",
+      "K",
+      "AH0",
+      "T",
+      "UW1"
+    ],
+    "category": "gene"
+  },
+  {
+    "word": "Illumina",
+    "key": "illumina",
+    "ipa": "ɪˈluː.mɪ.nə",
+    "phones": [
+      "IH0",
+      "L",
+      "UW1",
+      "M",
+      "IH0",
+      "N",
+      "AH0"
+    ],
+    "category": "institution"
+  },
+  {
+    "word": "TenXGenomics",
+    "key": "tenxgenomics",
+    "ipa": "tɛn ˈɛks dʒəˈnoʊ.mɪks",
+    "phones": [
+      "T",
+      "EH0",
+      "N",
+      "EH1",
+      "K",
+      "S",
+      "JH",
+      "AH0",
+      "N",
+      "OW1",
+      "M",
+      "IH0",
+      "K",
+      "S"
+    ],
+    "category": "institution"
+  }
+]

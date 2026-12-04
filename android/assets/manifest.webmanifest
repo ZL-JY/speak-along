@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "开口练 · 英语跟读",
+  "short_name": "开口练",
+  "description": "粘贴英文，跟读整句和分段，查看中文近音、美式 IPA 和逐词点读。",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f8f7f1",
+  "theme_color": "#153d35",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "短文跟读", "short_name": "短文", "url": "./reader.html" },
+    { "name": "示例句库", "short_name": "句库", "url": "./index.html" }
+  ]
+}

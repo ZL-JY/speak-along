@@ -1,0 +1,6764 @@
+[
+  {
+    "text": "atorvastatin",
+    "alias": "a-TOR-va-STAT-in",
+    "ipa": "əˌtɔr.vəˈstæ.tɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "Lipitor",
+    "alias": "LIP-i-tor",
+    "ipa": "ˈlɪp.ɪ.tɔr",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "lisinopril",
+    "alias": "ly-SIN-oh-pril",
+    "ipa": "laɪˈsɪ.nə.prɪl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "metoprolol",
+    "alias": "me-TOE-pro-lol",
+    "ipa": "məˈtoʊ.prə.lɔl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "amlodipine",
+    "alias": "am-LOE-di-peen",
+    "ipa": "æmˈloʊ.dɪˌpin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "losartan",
+    "alias": "loe-SAR-tan",
+    "ipa": "loʊˈsɑr.tæn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "metoprolol succinate",
+    "alias": "met-oh-PROE-lol SUK-si-nate",
+    "ipa": "mɛt.oʊˈproʊ.lɒl ˈsʌk.sɪ.neɪt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "metoprolol tartrate",
+    "alias": "met-oh-PROE-lol TAR-trate",
+    "ipa": "mɛt.oʊˈproʊ.lɒl ˈtɑr.treɪt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "carvedilol",
+    "alias": "KAR-ve-dil-ol",
+    "ipa": "ˈkɑr.vɛ.dɪl.ɔl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "valsartan",
+    "alias": "val-SAR-tan",
+    "ipa": "vælˈsɑr.tæn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "enalapril",
+    "alias": "e-NAL-a-pril",
+    "ipa": "ɪˈnæ.lə.prɪl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ramipril",
+    "alias": "ra-MI-pril",
+    "ipa": "ræˈmɪ.prɪl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "felodipine",
+    "alias": "fe-LOE-di-peen",
+    "ipa": "fɪˈloʊ.dɪˌpin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "nimodipine",
+    "alias": "ny-MOE-di-peen",
+    "ipa": "naɪˈmoʊ.dɪˌpin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "nicardipine",
+    "alias": "ny-KAR-di-peen",
+    "ipa": "naɪˈkɑr.dɪˌpin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "nitroglycerin",
+    "alias": "ny-tro-GLIS-er-in",
+    "ipa": "ˌnaɪ.trəˈɡlɪ.sə.rɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hydralazine",
+    "alias": "hy-DRAL-a-zeen",
+    "ipa": "haɪˈdræ.ləˌzin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "clonidine",
+    "alias": "KLON-i-deen",
+    "ipa": "ˈkloʊ.nɪˌdin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "spironolactone",
+    "alias": "spir-oh-no-LAK-tone",
+    "ipa": "ˌspaɪ.rə.noʊˈlæk.toʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "furosemide",
+    "alias": "fur-OH-se-mide",
+    "ipa": "fjʊˈroʊ.səˌmaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "hydrochlorothiazide",
+    "alias": "hy-dro-KLOR-oh-THY-a-zide",
+    "ipa": "ˌhaɪ.droʊˌklɔr.oʊˈθaɪ.əˌzaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "triamterene",
+    "alias": "try-AM-ter-een",
+    "ipa": "traɪˈæm.tərˌin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "bumetanide",
+    "alias": "byoo-MET-a-nide",
+    "ipa": "bjuˈmɛ.təˌnaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "torsemide",
+    "alias": "TOR-se-mide",
+    "ipa": "ˈtɔr.səˌmaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "eplerenone",
+    "alias": "e-PLER-e-none",
+    "ipa": "ɪˈplɛ.rɪˌnoʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "diltiazem",
+    "alias": "dil-TY-a-zem",
+    "ipa": "dɪlˈtaɪ.ə.zəm",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "verapamil",
+    "alias": "ver-AP-a-mil",
+    "ipa": "vəˈræ.pə.mɪl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "nifedipine",
+    "alias": "ny-FED-i-peen",
+    "ipa": "naɪˈfɛ.dɪˌpin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "doxazosin",
+    "alias": "dox-AY-zoe-sin",
+    "ipa": "dɒksˈeɪ.zoʊ.sɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "terazosin",
+    "alias": "ter-AY-zoe-sin",
+    "ipa": "tɛrˈeɪ.zoʊ.sɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "prazosin",
+    "alias": "PRAZ-oh-sin",
+    "ipa": "ˈpræzəsɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "amiodarone",
+    "alias": "a-MEE-oh-da-rone",
+    "ipa": "əˈmiː.oʊ.də.roʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "dronedarone",
+    "alias": "droe-NEH-da-rone",
+    "ipa": "droʊˈnɛdəroʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "sotalol",
+    "alias": "SOH-ta-lol",
+    "ipa": "ˈsoʊtəlɔːl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "propafenone",
+    "alias": "proe-pa-FEEN-one",
+    "ipa": "proʊ.pəˈfiːn.oʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "flecainide",
+    "alias": "FLEH-ka-nide",
+    "ipa": "ˈflɛkənaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "mexiletine",
+    "alias": "mex-IL-eh-teen",
+    "ipa": "mɛkˈsɪlətiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "isosorbide dinitrate",
+    "alias": "eye-soe-SOR-bide dye-NYE-trate",
+    "ipa": "ˌaɪ.soʊˈsɔr.baɪd daɪˈnaɪ.treɪt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "isosorbide mononitrate",
+    "alias": "eye-soe-SOR-bide mon-oh-NYE-trate",
+    "ipa": "ˌaɪ.soʊˈsɔr.baɪd ˌmɒn.oʊˈnaɪ.treɪt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "warfarin",
+    "alias": "WAR-far-in",
+    "ipa": "ˈwɔr.fər.ɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "rivaroxaban",
+    "alias": "riv-a-ROX-a-ban",
+    "ipa": "ˌrɪvəˈrɒksəbæn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "apixaban",
+    "alias": "a-PIX-a-ban",
+    "ipa": "əˈpɪksəbæn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "dabigatran",
+    "alias": "da-bi-GAT-ran",
+    "ipa": "də.bɪˈɡæt.ræn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "clopidogrel",
+    "alias": "kloh-PID-oh-grel",
+    "ipa": "kloʊˈpɪdəɡrɛl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "prasugrel",
+    "alias": "PRA-soo-grel",
+    "ipa": "ˈpræsʊɡrɛl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ticagrelor",
+    "alias": "tye-KA-grel-or",
+    "ipa": "taɪˈkæ.ɡrɛl.ɔr",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "ezetimibe",
+    "alias": "eh-ZET-i-mibe",
+    "ipa": "ɪˈzɛtəmaɪb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "fenofibrate",
+    "alias": "fen-oh-FYE-brate",
+    "ipa": "ˌfɛnoʊˈfaɪbreɪt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "gemfibrozil",
+    "alias": "jem-FI-broe-zil",
+    "ipa": "dʒɛmˈfaɪ.broʊ.zɪl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "niacin",
+    "alias": "NYE-a-sin",
+    "ipa": "ˈnaɪəsɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "colesevelam",
+    "alias": "koh-leh-SEV-eh-lam",
+    "ipa": "koʊləˈsɛvəlæm",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "simvastatin",
+    "alias": "SIM-va-STAT-in",
+    "ipa": "ˈsɪm.və.ˈstæt.ɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "rosuvastatin",
+    "alias": "roh-soo-va-STAT-in",
+    "ipa": "ˌroʊsuˈvæstətɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "pravastatin",
+    "alias": "PRAV-va-STAT-in",
+    "ipa": "ˈprævəstætɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "fluvastatin",
+    "alias": "FLOO-va-STAT-in",
+    "ipa": "fluːˈvæstətɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "pitavastatin",
+    "alias": "pit-a-va-STAT-in",
+    "ipa": "ˌpɪtəˈvæstətɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "alirocumab",
+    "alias": "al-i-ROK-oo-mab",
+    "ipa": "æl.ɪˈrɒk.uː.mæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "evolocumab",
+    "alias": "e-VOE-lok-oo-mab",
+    "ipa": "ɛˈvoʊ.lɒk.uː.mæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "metformin",
+    "alias": "met-FOR-min",
+    "ipa": "mɛtˈfɔːrmɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "glipizide",
+    "alias": "GLIP-i-zide",
+    "ipa": "ˈɡlɪpəzaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "glyburide",
+    "alias": "GLY-bur-ide",
+    "ipa": "ˈɡlaɪbjʊˌraɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "pioglitazone",
+    "alias": "py-oh-GLIT-ah-zone",
+    "ipa": "ˌpaɪoʊɡlɪˈtæzoʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "sitagliptin",
+    "alias": "sit-ah-GLIP-tin",
+    "ipa": "ˌsɪtəˈɡlɪptɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "linagliptin",
+    "alias": "lin-ah-GLIP-tin",
+    "ipa": "ˌlɪnəˈɡlɪptɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "saxagliptin",
+    "alias": "SAX-a-GLIP-tin",
+    "ipa": "sæksˈæ.ɡlɪp.tɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "alogliptin",
+    "alias": "al-oh-GLIP-tin",
+    "ipa": "ˌæloʊˈɡlɪptɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "empagliflozin",
+    "alias": "em-pah-gli-FLOH-zin",
+    "ipa": "ˌɛmpəɡlɪˈfloʊzɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "canagliflozin",
+    "alias": "kan-ah-gli-FLOH-zin",
+    "ipa": "ˌkænəɡlɪˈfloʊzɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "dapagliflozin",
+    "alias": "dap-ah-gli-FLOH-zin",
+    "ipa": "ˌdæpəɡlɪˈfloʊzɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "semaglutide",
+    "alias": "sem-ah-GLOO-tide",
+    "ipa": "ˌsɛməˈɡluːtaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "liraglutide",
+    "alias": "lir-ah-GLOO-tide",
+    "ipa": "ˌlɪrəˈɡluːtaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "exenatide",
+    "alias": "ex-EN-ah-tide",
+    "ipa": "ɛɡˈzɛnətaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "dulaglutide",
+    "alias": "doo-lah-GLOO-tide",
+    "ipa": "ˌduːləˈɡluːtaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "tirzepatide",
+    "alias": "teer-ZEP-ah-tide",
+    "ipa": "tɪrˈzɛpətaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "insulin glargine",
+    "alias": "IN-suh-lin GLAR-jeen",
+    "ipa": "ˈɪnsəlɪn ˈɡlɑːrdʒiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "insulin lispro",
+    "alias": "IN-suh-lin-LYE-sproe",
+    "ipa": "ˈɪn.sə.lɪnˈlaɪ.sproʊ",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "insulin aspart",
+    "alias": "IN-suh-lin AS-part",
+    "ipa": "ˈɪnsəlɪn ˈæspɑːrt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "insulin detemir",
+    "alias": "IN-suh-lin DET-uh-meer",
+    "ipa": "ˈɪnsəlɪn dəˈtiːmɪr",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "insulin degludec",
+    "alias": "IN-suh-lin deh-GLOO-dek",
+    "ipa": "ˈɪnsəlɪn dɛˈɡluːdɛk",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "acarbose",
+    "alias": "AY-kar-bose",
+    "ipa": "ˈækɑːrboʊs",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "miglitol",
+    "alias": "MIG-li-tol",
+    "ipa": "ˈmɪɡlɪtɔːl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "repaglinide",
+    "alias": "reh-PAG-li-nide",
+    "ipa": "ˌrɛpəˈɡlaɪnaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "nateglinide",
+    "alias": "nuh-TAY-gli-nide",
+    "ipa": "nəˈteɪ.ɡlɪ.naɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "amoxicillin",
+    "alias": "a-MOX-i-SIL-in",
+    "ipa": "əˈmɒks.ɪˈsɪl.ɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "amoxicillin clavulanate",
+    "alias": "a-MOX-i-SIL-in klav-yoo-LAN-ate",
+    "ipa": "əˈmɒks.ɪˈsɪl.ɪn klæv.juːˈlæn.eɪt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "azithromycin",
+    "alias": "az-ITH-roe-MY-sin",
+    "ipa": "æzˈɪθ.roʊˈmaɪ.sɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "cephalexin",
+    "alias": "sef-ah-LEX-in",
+    "ipa": "ˌsɛfəˈlɛksɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ciprofloxacin",
+    "alias": "sip-roh-FLOX-ah-sin",
+    "ipa": "ˌsaɪproʊˈflɑːksəsɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "clindamycin",
+    "alias": "klin-dah-MY-sin",
+    "ipa": "ˌklɪndəˈmaɪsɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "doxycycline",
+    "alias": "dok-see-SY-kleen",
+    "ipa": "ˌdɑːksiˈsaɪkliːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "metronidazole",
+    "alias": "me-tro-NI-da-zole",
+    "ipa": "ˌmɛtrəˈnaɪdəzoʊl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "sulfamethoxazole trimethoprim",
+    "alias": "sul-fa-meth-OX-a-zole try-METH-oh-prim",
+    "ipa": "ˌsʌl.fə.mɛθˈɒk.sə.zoʊl traɪˈmɛθ.ə.prɪm",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "nitrofurantoin",
+    "alias": "nye-troe-fyoor-AN-toyn",
+    "ipa": "ˌnaɪ.troʊ.fjʊˈræn.toɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "penicillin",
+    "alias": "pen-i-SIL-in",
+    "ipa": "ˌpɛn.ɪˈsɪl.ɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "vancomycin",
+    "alias": "van-ko-MY-sin",
+    "ipa": "væŋˈkoʊmaɪsɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "levofloxacin",
+    "alias": "lee-vo-FLOX-a-sin",
+    "ipa": "ˌlɛvoʊˈflɑksəsɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "moxifloxacin",
+    "alias": "mox-i-FLOX-a-sin",
+    "ipa": "ˌmɑksɪˈflɑksəsɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "cefdinir",
+    "alias": "SEF-di-ner",
+    "ipa": "ˈsɛfdɪnɪr",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "cefaclor",
+    "alias": "SEF-a-klor",
+    "ipa": "ˈsɛfəklɔr",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "cefuroxime",
+    "alias": "se-fyoor-OX-eem",
+    "ipa": "ˌsɛfjʊˈrɑksiːm",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "ceftriaxone",
+    "alias": "sef-try-AX-one",
+    "ipa": "ˌsɛftraɪˈæksoʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "cefepime",
+    "alias": "SEF-e-peem",
+    "ipa": "ˈsɛfəpiːm",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "meropenem",
+    "alias": "mer-oh-PEN-em",
+    "ipa": "məˈrɑpənɛm",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "ertapenem",
+    "alias": "er-ta-PEN-em",
+    "ipa": "ˌɛrtəˈpiːnɛm",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "imipenem",
+    "alias": "i-mi-PEN-em",
+    "ipa": "ˌɪmɪˈpiːnɛm",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "piperacillin tazobactam",
+    "alias": "pi-PER-a-sil-in ta-zo-BAK-tam",
+    "ipa": "ˌpɪpəˈræsɪlɪn ˌtæzoʊˈbæktəm",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "gentamicin",
+    "alias": "jen-ta-MY-sin",
+    "ipa": "ˌdʒɛntəˈmaɪsɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "tobramycin",
+    "alias": "toe-bra-MY-sin",
+    "ipa": "ˌtoʊbrəˈmaɪsɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "amikacin",
+    "alias": "am-i-KAY-sin",
+    "ipa": "ˌæmɪˈkeɪsɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "linezolid",
+    "alias": "li-NEZ-o-lid",
+    "ipa": "lɪˈnɛzəlɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "daptomycin",
+    "alias": "dap-toe-MY-sin",
+    "ipa": "ˌdæptoʊˈmaɪsɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "tigecycline",
+    "alias": "tye-ge-SY-kleen",
+    "ipa": "ˌtɪɡəˈsaɪkliːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "minocycline",
+    "alias": "mi-no-SY-kleen",
+    "ipa": "ˌmɪnoʊˈsaɪkliːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "rifampin",
+    "alias": "RIF-am-pin",
+    "ipa": "ˈrɪf.æm.pɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "isoniazid",
+    "alias": "eye-so-NY-a-zid",
+    "ipa": "ˌaɪsoʊˈnaɪəzɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "pyrazinamide",
+    "alias": "py-ra-ZIN-a-mide",
+    "ipa": "ˌpɪrəˈzɪnəmaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ethambutol",
+    "alias": "e-THAM-byoo-tol",
+    "ipa": "ɛˈθæmbjətɔl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "fluconazole",
+    "alias": "floo-KON-a-zole",
+    "ipa": "fluˈkɑnəzoʊl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "ketoconazole",
+    "alias": "kee-toe-KON-a-zole",
+    "ipa": "ˌkiːtoʊˈkɑnəzoʊl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "itraconazole",
+    "alias": "i-tra-KON-a-zole",
+    "ipa": "ˌɪtrəˈkɑnəzoʊl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "voriconazole",
+    "alias": "vor-ih-KON-uh-zole",
+    "ipa": "ˌvɔrɪˈkɑnəzoʊl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "posaconazole",
+    "alias": "poh-sah-KON-uh-zole",
+    "ipa": "poʊsəˈkɑnəzoʊl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "acyclovir",
+    "alias": "ay-SY-kloh-veer",
+    "ipa": "eɪˈsaɪkləvɪr",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "valacyclovir",
+    "alias": "val-ay-SY-kloh-veer",
+    "ipa": "vəˈlæsɪkləvɪr",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "famciclovir",
+    "alias": "fam-SY-kloh-veer",
+    "ipa": "fæmˈsaɪkləvɪr",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "oseltamivir",
+    "alias": "oh-sel-TAM-ih-veer",
+    "ipa": "ˌoʊsɛlˈtæmɪvɪr",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "ibuprofen",
+    "alias": "eye-BYOO-proe-fen",
+    "ipa": "ˈaɪ.bjuːˈproʊ.fɛn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "naproxen",
+    "alias": "nah-PROK-sen",
+    "ipa": "nəˈprɑksən",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "celecoxib",
+    "alias": "sel-eh-KOK-sib",
+    "ipa": "səˈlɛksɪb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "meloxicam",
+    "alias": "mel-OK-sih-kam",
+    "ipa": "məˈlɑksɪkæm",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "diclofenac",
+    "alias": "dye-KLOH-fen-ak",
+    "ipa": "daɪˈkloʊfənæk",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "ketorolac",
+    "alias": "kee-toe-ROLE-ak",
+    "ipa": "ˈkiː.toʊˈroʊl.æk",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "indomethacin",
+    "alias": "in-doh-METH-ah-sin",
+    "ipa": "ˌɪndoʊˈmɛθəsɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "nabumetone",
+    "alias": "na-BYOO-meh-tone",
+    "ipa": "nəˈbjumətoʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "etodolac",
+    "alias": "ee-toe-DOE-lak",
+    "ipa": "ˈiː.toʊˈdoʊ.læk",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "oxaprozin",
+    "alias": "ok-sah-PROH-zin",
+    "ipa": "ˌɑksəˈproʊzɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "acetaminophen",
+    "alias": "a-SET-a-MEE-noe-fen",
+    "ipa": "əˈsɛt.əˈmiː.noʊ.fɛn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "tramadol",
+    "alias": "TRAM-ah-dol",
+    "ipa": "ˈtræmədɔl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "gabapentin",
+    "alias": "GA-ba-PEN-tin",
+    "ipa": "ˈɡæ.bəˈpɛn.tɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "pregabalin",
+    "alias": "pree-GAB-ah-lin",
+    "ipa": "priˈɡæbəlɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "duloxetine",
+    "alias": "doo-LOK-seh-teen",
+    "ipa": "duˈlɑksətiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "amitriptyline",
+    "alias": "am-ee-TRIP-tih-leen",
+    "ipa": "ˌæmɪˈtrɪptəliːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "nortriptyline",
+    "alias": "nor-TRIP-tih-leen",
+    "ipa": "nɔrˈtrɪptəliːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "topiramate",
+    "alias": "toe-PYRE-a-mate",
+    "ipa": "toʊˈpaɪr.ə.meɪt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "carbamazepine",
+    "alias": "kar-bah-MAZ-eh-peen",
+    "ipa": "ˌkɑrbəˈmæzəpiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "oxcarbazepine",
+    "alias": "oks-kar-BAZ-eh-peen",
+    "ipa": "ˌɑkskɑrˈbæzəpiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "lamotrigine",
+    "alias": "lah-MOH-trih-jeen",
+    "ipa": "ləˈmɑtrɪdʒiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "levetiracetam",
+    "alias": "lee-ve-TYE-ra-se-tam",
+    "ipa": "ˈliː.vɛˈtaɪ.rə.sɛ.tæm",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "phenytoin",
+    "alias": "FEN-i-toyn",
+    "ipa": "ˈfɛn.ɪ.tɔɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "valproic acid",
+    "alias": "val-PROE-ik AS-id",
+    "ipa": "vælˈproʊ.ɪk ˈæs.ɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "zonisamide",
+    "alias": "zoh-NIS-ah-mide",
+    "ipa": "zoʊˈnɪsəmaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "lacosamide",
+    "alias": "lah-KOH-sah-mide",
+    "ipa": "ləˈkoʊsəmaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "rufinamide",
+    "alias": "roo-FIN-ah-mide",
+    "ipa": "ruˈfɪnəmaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "omeprazole",
+    "alias": "oh-MEP-rah-zole",
+    "ipa": "oʊˈmɛprəzoʊl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "pantoprazole",
+    "alias": "pan-TOH-prah-zole",
+    "ipa": "pænˈtoʊprəzoʊl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "esomeprazole",
+    "alias": "es-oh-MEP-rah-zole",
+    "ipa": "ɛˈsoʊmɛprəzoʊl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "lansoprazole",
+    "alias": "lan-SOH-prah-zole",
+    "ipa": "lænˈsoʊprəzoʊl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "rabeprazole",
+    "alias": "rah-BEP-rah-zole",
+    "ipa": "rəˈbɛprəzoʊl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "dexlansoprazole",
+    "alias": "deks-lan-SOH-prah-zole",
+    "ipa": "dɛksˌlænˈsoʊprəzoʊl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "famotidine",
+    "alias": "fam-OH-tih-deen",
+    "ipa": "fəˈmoʊtɪdiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ranitidine",
+    "alias": "ran-IH-tih-deen",
+    "ipa": "rəˈnɪtɪdiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "cimetidine",
+    "alias": "sy-MET-ih-deen",
+    "ipa": "saɪˈmɛtɪdiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "nizatidine",
+    "alias": "ny-ZAT-ih-deen",
+    "ipa": "naɪˈzætɪdiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "aluminum hydroxide",
+    "alias": "ah-LOO-min-um hy-DROK-side",
+    "ipa": "əˈluːmɪnəm haɪˈdrɒksaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "simethicone",
+    "alias": "sy-METH-ih-kone",
+    "ipa": "saɪˈmɛθɪkoʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ondansetron",
+    "alias": "on-DAN-seh-tron",
+    "ipa": "ɒnˈdænsətrɒn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "granisetron",
+    "alias": "gran-IS-eh-tron",
+    "ipa": "grəˈnɪsətrɒn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "palonosetron",
+    "alias": "pal-oh-NOH-seh-tron",
+    "ipa": "pəˌloʊnəˈsɛtrɒn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "metoclopramide",
+    "alias": "met-oh-KLOE-PRA-mide",
+    "ipa": "ˌmɛt.oʊˈkloʊ.prə.maɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "promethazine",
+    "alias": "proh-METH-ah-zeen",
+    "ipa": "proʊˈmɛθəziːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "prochlorperazine",
+    "alias": "proh-klor-PER-ah-zeen",
+    "ipa": "proʊˌklɔːrˈpɛrəziːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "loperamide",
+    "alias": "loh-PER-ah-mide",
+    "ipa": "loʊˈpɛrəmaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "docusate",
+    "alias": "DOK-yoo-sate",
+    "ipa": "ˈdɒk.juː.seɪt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "polyethylene glycol",
+    "alias": "pol-ee-ETH-ih-leen GLY-kol",
+    "ipa": "ˌpɒliˈɛθɪliːn ˈɡlaɪkɒl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "bisacodyl",
+    "alias": "bis-AK-oh-dil",
+    "ipa": "baɪˈsækədɪl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "senna",
+    "alias": "SEN-ah",
+    "ipa": "ˈsɛnə",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "lactulose",
+    "alias": "LAK-tyoo-lose",
+    "ipa": "ˈlæktjuːloʊs",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "albuterol",
+    "alias": "al-BYOO-ter-ol",
+    "ipa": "ælˈbjuː.tə.rɒl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "levalbuterol",
+    "alias": "lev-al-BYOO-ter-ol",
+    "ipa": "ˌlɛv.ælˈbjuː.tə.rɒl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "ipratropium",
+    "alias": "ip-ra-TROH-pee-um",
+    "ipa": "ˌɪprəˈtroʊpiəm",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "tiotropium",
+    "alias": "ty-oh-TROH-pee-um",
+    "ipa": "ˌtaɪəˈtroʊpiəm",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "umeclidinium",
+    "alias": "yoo-meh-kli-DIN-ee-um",
+    "ipa": "ˌjuːˌmɛklɪˈdɪniəm",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "glycopyrrolate",
+    "alias": "glye-koe-PYE-roe-late",
+    "ipa": "ɡlaɪˈkoʊ.paɪˈroʊ.leɪt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "formoterol",
+    "alias": "for-MOH-ter-ol",
+    "ipa": "fɔrˈmɑːtərɔːl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "salmeterol",
+    "alias": "sal-MEH-ter-ol",
+    "ipa": "sælˈmiːtərɔːl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "indacaterol",
+    "alias": "in-da-KA-ter-ol",
+    "ipa": "ˌɪndəˈkætərɔːl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "olodaterol",
+    "alias": "oh-loh-DA-ter-ol",
+    "ipa": "ˌoʊloʊˈdætərɔːl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "fluticasone",
+    "alias": "floo-TIK-a-sone",
+    "ipa": "fluːˈtɪkəsoʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "budesonide",
+    "alias": "byoo-DEH-soh-nide",
+    "ipa": "bjuːˈdɛsənaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "mometasone",
+    "alias": "moh-MEH-ta-sone",
+    "ipa": "moʊˈmɛtəsoʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ciclesonide",
+    "alias": "sye-KLES-oh-nide",
+    "ipa": "saɪˈklɛs.oʊ.naɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "beclomethasone",
+    "alias": "beh-kloh-MEH-tha-sone",
+    "ipa": "ˌbɛkloʊˈmɛθəsoʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "montelukast",
+    "alias": "mon-teh-LOO-kast",
+    "ipa": "ˌmɑːntəˈluːkæst",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "zafirlukast",
+    "alias": "za-FIR-loo-kast",
+    "ipa": "zəˈfɪrluːkæst",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "zileuton",
+    "alias": "zy-LOO-ton",
+    "ipa": "zaɪˈluːtɑːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "theophylline",
+    "alias": "thee-OFF-i-lin",
+    "ipa": "ˌθiːəˈfɪliːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "roflumilast",
+    "alias": "roh-FLOO-mi-last",
+    "ipa": "roʊˈfluːmɪlæst",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "benralizumab",
+    "alias": "ben-ra-LIZ-oo-mab",
+    "ipa": "bɛnˈrælɪzʊmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "mepolizumab",
+    "alias": "meh-poh-LIZ-oo-mab",
+    "ipa": "məˈpɑːlɪzʊmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "reslizumab",
+    "alias": "rez-LIZ-oo-mab",
+    "ipa": "rɛzˈlɪzʊmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "dupilumab",
+    "alias": "doo-PIL-oo-mab",
+    "ipa": "duːˈpɪljuːmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "omalizumab",
+    "alias": "oh-mah-LYE-zoo-mab",
+    "ipa": "oʊ.məˈlaɪ.zuː.mæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "sertraline",
+    "alias": "SER-tra-leen",
+    "ipa": "ˈsɜːrtrəliːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "fluoxetine",
+    "alias": "floo-OK-seh-teen",
+    "ipa": "fluːˈɑːksətiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "escitalopram",
+    "alias": "es-sit-AL-oh-pram",
+    "ipa": "ˌɛsɪˈtæləpræm",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "citalopram",
+    "alias": "sit-AL-oh-pram",
+    "ipa": "sɪˈtæləpræm",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "paroxetine",
+    "alias": "pa-ROK-seh-teen",
+    "ipa": "pəˈrɑːksətiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "venlafaxine",
+    "alias": "VEN-la-FAK-seen",
+    "ipa": "ˈvɛn.ləˈfæk.siːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "desvenlafaxine",
+    "alias": "des-ven-la-FAK-seen",
+    "ipa": "dɛzˈvɛnələˌfæksiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "milnacipran",
+    "alias": "mil-NA-si-pran",
+    "ipa": "mɪlˈnæsɪpræn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "bupropion",
+    "alias": "byoo-PRO-pee-on",
+    "ipa": "bjuˈproʊpiɑn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "mirtazapine",
+    "alias": "mir-TAZ-a-peen",
+    "ipa": "mɪrˈtæzəpin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "trazodone",
+    "alias": "TRAZ-oh-done",
+    "ipa": "ˈtræzədoʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "nefazodone",
+    "alias": "nef-AY-zoe-done",
+    "ipa": "nɛfˈeɪ.zoʊ.doʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "vortioxetine",
+    "alias": "vor-tee-OK-seh-teen",
+    "ipa": "vɔrtiˈɑksətin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "vilazodone",
+    "alias": "vil-AZ-oh-done",
+    "ipa": "vɪˈlæzədoʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "fluvoxamine",
+    "alias": "floo-VOK-sah-meen",
+    "ipa": "fluˈvɑksəmin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "clomipramine",
+    "alias": "klo-MIP-rah-meen",
+    "ipa": "kloʊˈmɪprəmin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "desipramine",
+    "alias": "des-IP-rah-meen",
+    "ipa": "dəˈsɪprəmin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "imipramine",
+    "alias": "im-IP-rah-meen",
+    "ipa": "ɪˈmɪprəmin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "protriptyline",
+    "alias": "pro-TRIP-tih-leen",
+    "ipa": "proʊˈtrɪptəlin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "phenelzine",
+    "alias": "FEN-el-zeen",
+    "ipa": "ˈfɛnəlzin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "tranylcypromine",
+    "alias": "tran-il-SIP-roh-meen",
+    "ipa": "trænɪlˈsɪprəmin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "isocarboxazid",
+    "alias": "eye-soe-kar-BOX-azid",
+    "ipa": "ˌaɪ.soʊ.kɑrˈbɒks.ə.zɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "selegiline",
+    "alias": "se-LEJ-ih-leen",
+    "ipa": "səˈlɛdʒəlin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "rasagiline",
+    "alias": "ra-SAJ-ih-leen",
+    "ipa": "rəˈsædʒəlin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "aripiprazole",
+    "alias": "ay-ri-PIP-ray-zole",
+    "ipa": "ˈeɪ.rɪˈpɪp.reɪ.zoʊl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "olanzapine",
+    "alias": "oh-LAN-zah-peen",
+    "ipa": "oʊˈlænzəpin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "quetiapine",
+    "alias": "kwe-TIE-ah-peen",
+    "ipa": "kwɛˈtaɪəpin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "risperidone",
+    "alias": "ris-PER-ih-done",
+    "ipa": "rɪˈspɛrɪdoʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "paliperidone",
+    "alias": "pal-ee-PER-ih-done",
+    "ipa": "pəˈlɪpərɪdoʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "ziprasidone",
+    "alias": "zi-PRAY-si-done",
+    "ipa": "zɪˈpreɪ.sɪ.doʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "lurasidone",
+    "alias": "loo-RAS-ih-done",
+    "ipa": "lʊˈræsɪdoʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "brexpiprazole",
+    "alias": "brex-PIP-ra-zole",
+    "ipa": "brɛksˈpɪp.rə.zoʊl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "cariprazine",
+    "alias": "ka-RIP-ra-zeen",
+    "ipa": "kəˈrɪprəzin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "clozapine",
+    "alias": "KLOZ-ah-peen",
+    "ipa": "ˈkloʊzəpin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "haloperidol",
+    "alias": "hal-oh-PER-ih-dol",
+    "ipa": "ˌhæloʊˈpɛrɪdɔl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "chlorpromazine",
+    "alias": "klor-PROH-mah-zeen",
+    "ipa": "klɔrˈproʊməzin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "lithium",
+    "alias": "LITH-ee-um",
+    "ipa": "ˈlɪθiəm",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "valproate",
+    "alias": "val-PRO-ate",
+    "ipa": "vælˈproʊ.eɪt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "asenapine",
+    "alias": "a-SEN-a-peen",
+    "ipa": "əˈsɛn.ə.piːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "dexmethylphenidate",
+    "alias": "dex-METH-il-FEN-i-date",
+    "ipa": "dɛksˌmɛθ.əlˈfɛn.ə.deɪt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "lisdexamfetamine",
+    "alias": "lis-dex-am-FET-a-meen",
+    "ipa": "lɪsˌdɛks.æmˈfɛt.ə.miːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "methylphenidate",
+    "alias": "METH-il-FEN-i-date",
+    "ipa": "ˌmɛθ.əlˈfɛn.ə.deɪt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "amfetamine",
+    "alias": "am-FET-a-meen",
+    "ipa": "æmˈfɛt.ə.miːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "guanfacine",
+    "alias": "GWAHN-fa-seen",
+    "ipa": "ˈɡwɑːn.fə.siːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "tamoxifen",
+    "alias": "ta-MOX-i-fen",
+    "ipa": "təˈmɑːk.sə.fən",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "anastrozole",
+    "alias": "an-AS-troh-zole",
+    "ipa": "əˈnæs.trə.zɔːl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "letrozole",
+    "alias": "LET-roh-zole",
+    "ipa": "ˈlɛ.trə.zɔːl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "exemestane",
+    "alias": "ex-e-MES-tane",
+    "ipa": "ˌɛk.səˈmɛs.teɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "leuprolide",
+    "alias": "loo-PRO-lide",
+    "ipa": "luːˈproʊ.laɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "goserelin",
+    "alias": "GOE-se-rel-in",
+    "ipa": "ˈɡoʊ.sɛˈrɛl.ɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "triptorelin",
+    "alias": "trip-toh-REL-in",
+    "ipa": "trɪpˈtɔːr.ə.lɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "bicalutamide",
+    "alias": "bye-ka-LOO-ta-mide",
+    "ipa": "baɪ.kəˈluː.tə.maɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "enzalutamide",
+    "alias": "en-za-LOO-ta-mide",
+    "ipa": "ɛn.zəˈluː.tə.maɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "abiraterone",
+    "alias": "a-bir-A-ter-one",
+    "ipa": "əˈbɪr.ə.tə.roʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "imatinib",
+    "alias": "i-MAT-in-ib",
+    "ipa": "ɪˈmæ.tɪ.nɪb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "dasatinib",
+    "alias": "da-SAT-in-ib",
+    "ipa": "dəˈsæ.tɪ.nɪb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "nilotinib",
+    "alias": "ny-LOH-tin-ib",
+    "ipa": "naɪˈloʊ.tɪ.nɪb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "bosutinib",
+    "alias": "boh-SOO-tin-ib",
+    "ipa": "boʊˈsuː.tɪ.nɪb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ponatinib",
+    "alias": "poh-NA-tin-ib",
+    "ipa": "poʊˈnæ.tɪ.nɪb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "ibrutinib",
+    "alias": "eye-BROO-tin-ib",
+    "ipa": "aɪˈbruː.tɪ.nɪb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "acalabrutinib",
+    "alias": "a-KAL-a-BROO-tin-ib",
+    "ipa": "əˌkæl.əˈbruː.tɪ.nɪb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "venetoclax",
+    "alias": "ve-NET-oh-klax",
+    "ipa": "vəˈnɛ.toʊ.klæks",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "rituximab",
+    "alias": "ri-TUX-i-mab",
+    "ipa": "rɪˈtʊk.sɪ.mæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "trastuzumab",
+    "alias": "tras-TUZ-oo-mab",
+    "ipa": "træsˈtʊ.zuː.mæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "pertuzumab",
+    "alias": "per-TUZ-oo-mab",
+    "ipa": "pərˈtʊ.zuː.mæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "bevacizumab",
+    "alias": "be-va-SIZ-yoo-mab",
+    "ipa": "bɛ.vəˈsɪz.juː.mæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "cetuximab",
+    "alias": "se-TUX-i-mab",
+    "ipa": "səˈtʊk.sɪ.mæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "panitumumab",
+    "alias": "pan-i-TOO-moo-mab",
+    "ipa": "ˌpænɪˈtjuːməmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "pembrolizumab",
+    "alias": "pem-broh-LIZ-oo-mab",
+    "ipa": "ˌpɛmbroʊˈlɪzjuːmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "nivolumab",
+    "alias": "niv-OL-oo-mab",
+    "ipa": "nɪˈvɒljʊmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ipilimumab",
+    "alias": "i-pi-LIM-oo-mab",
+    "ipa": "ɪˌpɪlɪˈmuːmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "atezolizumab",
+    "alias": "a-TEZ-oh-LIZ-oo-mab",
+    "ipa": "əˌtɛzoʊˈlɪzjuːmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "durvalumab",
+    "alias": "dur-VAL-oo-mab",
+    "ipa": "dɜːrˈvæljʊmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "avelumab",
+    "alias": "a-VEL-oo-mab",
+    "ipa": "əˈvɛljʊmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "cisplatin",
+    "alias": "SIS-pla-tin",
+    "ipa": "ˈsɪs.plæ.tɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "carboplatin",
+    "alias": "kar-boh-PLAT-in",
+    "ipa": "kɑːrˈboʊplætɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "oxaliplatin",
+    "alias": "ox-AL-i-PLA-tin",
+    "ipa": "ˌɒksˈæl.ɪˈplæ.tɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "paclitaxel",
+    "alias": "pak-li-TAKS-el",
+    "ipa": "ˌpæklɪˈtæksɛl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "docetaxel",
+    "alias": "doh-se-TAKS-el",
+    "ipa": "ˌdoʊsɪˈtæksɛl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "doxorubicin",
+    "alias": "dok-soh-ROO-bi-sin",
+    "ipa": "ˌdɒksəˈruːbɪsɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "daunorubicin",
+    "alias": "daw-noh-ROO-bi-sin",
+    "ipa": "ˌdɔːnəˈruːbɪsɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "vincristine",
+    "alias": "vin-KRIS-teen",
+    "ipa": "vɪnˈkrɪstiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "vinblastine",
+    "alias": "vin-BLAS-teen",
+    "ipa": "vɪnˈblæstiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "vinorelbine",
+    "alias": "vi-NOR-el-been",
+    "ipa": "vɪˈnɔːrɛlbiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "etoposide",
+    "alias": "e-toe-POE-side",
+    "ipa": "ɛˈtoʊˈpoʊ.saɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "cyclophosphamide",
+    "alias": "sy-kloh-FOS-fa-mide",
+    "ipa": "ˌsaɪkloʊˈfɒsfəmaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "ifosfamide",
+    "alias": "i-FOS-fa-mide",
+    "ipa": "ɪˈfɒsfəmaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "methotrexate",
+    "alias": "meth-oh-TREK-sate",
+    "ipa": "ˌmɛθəˈtɹɛkseɪt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "pemetrexed",
+    "alias": "pem-e-TREK-sed",
+    "ipa": "ˌpɛmɪˈtɹɛksɛd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "gemcitabine",
+    "alias": "jem-SIT-a-been",
+    "ipa": "dʒɛmˈsɪt.ə.biːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "fluorouracil",
+    "alias": "floor-oh-YOO-ra-sil",
+    "ipa": "ˌflʊroʊˈjʊɚəsɪl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "capecitabine",
+    "alias": "ka-pe-SITE-a-been",
+    "ipa": "ˌkæpɪˈsaɪtəbiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "cytarabine",
+    "alias": "sy-TAIR-a-been",
+    "ipa": "saɪˈtɛɚəbiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "adalimumab",
+    "alias": "a-dal-AYE-mu-mab",
+    "ipa": "əˈdæl.eɪ.mə.mæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "etanercept",
+    "alias": "et-a-NER-sept",
+    "ipa": "ˈɛt.əˈnɛr.sɛpt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "infliximab",
+    "alias": "in-FLIK-si-mab",
+    "ipa": "ɪnˈflɪksɪmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "certolizumab",
+    "alias": "ser-toh-LIZ-oo-mab",
+    "ipa": "ˌsɜːrtoʊˈlɪzjuːmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "golimumab",
+    "alias": "go-LIM-ue-mab",
+    "ipa": "ɡoʊˈlɪmjʊˌmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "tocilizumab",
+    "alias": "TOE-sih-LIZ-ue-mab",
+    "ipa": "ˌtoʊsɪˈlɪzjʊˌmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "sarilumab",
+    "alias": "sar-IL-ue-mab",
+    "ipa": "ˌsærɪˈluːmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "ustekinumab",
+    "alias": "US-te-KIN-ue-mab",
+    "ipa": "ˌʌstəˈkɪnjʊˌmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "secukinumab",
+    "alias": "SEK-ue-KIN-ue-mab",
+    "ipa": "ˌsɛkjʊˈkɪnjʊˌmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ixekizumab",
+    "alias": "IX-e-KIZ-ue-mab",
+    "ipa": "ˌɪksɛˈkɪzjʊˌmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "brodalumab",
+    "alias": "broe-DAL-ue-mab",
+    "ipa": "broʊˈdæljʊˌmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "guselkumab",
+    "alias": "gue-sel-KOO-mab",
+    "ipa": "ɡjuːˈsɛl.kuː.mæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "risankizumab",
+    "alias": "RIS-an-KIZ-ue-mab",
+    "ipa": "ˌrɪsæŋˈkɪzjʊˌmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "tildrakizumab",
+    "alias": "TIL-dra-KIZ-ue-mab",
+    "ipa": "tɪlˈdrækɪzjʊˌmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "abatacept",
+    "alias": "a-ba-TA-sept",
+    "ipa": "əˈbæ.tə.sɛpt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "leflunomide",
+    "alias": "le-FLOO-no-mide",
+    "ipa": "ˌlɛfˈluːnəˌmaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "sulfasalazine",
+    "alias": "SUL-fa-SAL-a-zeen",
+    "ipa": "ˌsʌlfəˈsæləˌziːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "hydroxychloroquine",
+    "alias": "hy-DROX-ee-KLOR-oh-kween",
+    "ipa": "haɪˌdrɑksiˈklɔrəˌkwin",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "azathioprine",
+    "alias": "AY-za-THYE-oh-preen",
+    "ipa": "ˌæzəˈθaɪəˌpriːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "mycophenolate",
+    "alias": "MYE-koe-FEN-oh-late",
+    "ipa": "ˌmaɪkoʊˈfɛnəˌleɪt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "tacrolimus",
+    "alias": "ta-KROE-li-mus",
+    "ipa": "təˈkroʊlɪməs",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "cyclosporine",
+    "alias": "SYE-kloe-SPOR-een",
+    "ipa": "ˌsaɪkloʊˈspɔriːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "sirolimus",
+    "alias": "sir-OH-li-mus",
+    "ipa": "sɪˈroʊlɪməs",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "everolimus",
+    "alias": "e-VER-oh-LI-mus",
+    "ipa": "ɛˈvɛr.oʊˈlaɪ.məs",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "levodopa",
+    "alias": "LEE-voe-DOE-pa",
+    "ipa": "ˌlɛvoʊˈdoʊpə",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "carbidopa",
+    "alias": "KAR-bi-DOE-pa",
+    "ipa": "ˌkɑrbɪˈdoʊpə",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "pramipexole",
+    "alias": "PRAM-i-PEX-ole",
+    "ipa": "ˌpræmɪˈpɛksoʊl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "ropinirole",
+    "alias": "roe-PIN-i-role",
+    "ipa": "roʊˈpɪnəˌroʊl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "rotigotine",
+    "alias": "roe-TIG-oh-teen",
+    "ipa": "roʊˈtɪɡəˌtiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "amantadine",
+    "alias": "a-MAN-ta-deen",
+    "ipa": "əˈmæntəˌdiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "entacapone",
+    "alias": "en-TAK-a-pone",
+    "ipa": "ɛnˈtækəˌpoʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "safinamide",
+    "alias": "sa-FIN-a-mide",
+    "ipa": "səˈfɪnəˌmaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "apomorphine",
+    "alias": "AP-oh-MOR-feen",
+    "ipa": "ˌæpəˈmɔrfiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "donepezil",
+    "alias": "doe-NEP-e-zil",
+    "ipa": "doʊˈnɛpəzɪl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "rivastigmine",
+    "alias": "riv-uh-STIG-meen",
+    "ipa": "ˌrɪvəˈstɪɡmiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "galantamine",
+    "alias": "guh-LAN-tuh-meen",
+    "ipa": "ɡəˈlæntəmiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "memantine",
+    "alias": "MEM-an-teen",
+    "ipa": "ˈmɛm.æn.tiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "glatiramer",
+    "alias": "gluh-TIR-uh-mer",
+    "ipa": "ɡləˈtɪrəmər",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "fingolimod",
+    "alias": "fin-GOL-ih-mod",
+    "ipa": "fɪŋˈɡɒlɪmɒd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "dimethyl fumarate",
+    "alias": "dye-METH-il-FYOO-ma-rate",
+    "ipa": "daɪˈmɛθ.ɪlˈfjuː.mə.reɪt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "teriflunomide",
+    "alias": "ter-ih-FLOO-noh-mide",
+    "ipa": "ˌtɛrɪˈflunəmaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "ozanimod",
+    "alias": "oh-ZAN-ih-mod",
+    "ipa": "oʊˈzænɪmɒd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "siponimod",
+    "alias": "sih-PON-ih-mod",
+    "ipa": "sɪˈpɒnɪmɒd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "natalizumab",
+    "alias": "na-tal-IZ-uh-mab",
+    "ipa": "ˌnætəˈlɪzʊmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "ocrelizumab",
+    "alias": "ok-re-LIZ-uh-mab",
+    "ipa": "ˌɒkrɪˈlɪzʊmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "ofatumumab",
+    "alias": "oh-fuh-TOO-muh-mab",
+    "ipa": "ˌɒfəˈtumʊmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "fumarate",
+    "alias": "FYOO-muh-rate",
+    "ipa": "ˈfjuː.mə.reɪt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "levothyroxine",
+    "alias": "lee-voh-thigh-ROX-een",
+    "ipa": "ˌliːvoʊθaɪˈrɒksiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "prednisone",
+    "alias": "PRED-nih-zone",
+    "ipa": "ˈprɛdnɪsoʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "prednisolone",
+    "alias": "pred-NIS-oh-lone",
+    "ipa": "prɛdˈnɪsəloʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "methylprednisolone",
+    "alias": "METH-ul-pred-NIS-oh-lone",
+    "ipa": "ˌmɛθəlprɛdˈnɪsəloʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "hydrocortisone",
+    "alias": "HIGH-dro-KOR-tih-zone",
+    "ipa": "ˌhaɪdroʊˈkɔːrtɪsoʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "dexamethasone",
+    "alias": "dex-uh-METH-uh-zone",
+    "ipa": "ˌdɛksəˈmɛθəsoʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "fludrocortisone",
+    "alias": "floo-dro-KOR-tih-zone",
+    "ipa": "ˌfludroʊˈkɔːrtɪsoʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "alendronate",
+    "alias": "uh-LEN-dro-nate",
+    "ipa": "əˈlɛndrəneɪt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "risedronate",
+    "alias": "rih-SED-ro-nate",
+    "ipa": "rɪˈsɛdrəneɪt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "ibandronate",
+    "alias": "ih-BAN-dro-nate",
+    "ipa": "ɪˈbændrəneɪt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "zoledronic acid",
+    "alias": "zoh-LEH-dron-ik AS-id",
+    "ipa": "zoʊˈlɛ.drɒn.ɪk ˈæs.ɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "denosumab",
+    "alias": "den-OH-suh-mab",
+    "ipa": "dəˈnoʊsʊmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "teriparatide",
+    "alias": "ter-ih-PAR-uh-tide",
+    "ipa": "ˌtɛrɪˈpærətaɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "raloxifene",
+    "alias": "ral-OX-ih-feen",
+    "ipa": "ræˈlɒksɪfiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "calcitonin",
+    "alias": "kal-sih-TONE-in",
+    "ipa": "ˌkælsɪˈtoʊnɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "tadalafil",
+    "alias": "tuh-DAF-ih-lil",
+    "ipa": "təˈdælɪfɪl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "sildenafil",
+    "alias": "sil-DEN-uh-fil",
+    "ipa": "sɪlˈdɛnəfɪl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "vardenafil",
+    "alias": "var-DEN-ah-fil",
+    "ipa": "vɑrˈdɛnəfɪl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "finasteride",
+    "alias": "fin-AS-ter-ide",
+    "ipa": "fɪˈnæstəˌraɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "dutasteride",
+    "alias": "doo-TAS-ter-ide",
+    "ipa": "duˈtæstəˌraɪd",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "tamsulosin",
+    "alias": "tam-SOO-loh-sin",
+    "ipa": "tæmˈsuːləsɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "silodosin",
+    "alias": "sye-lo-DOE-sin",
+    "ipa": "saɪˈloʊ.doʊ.sɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "alfuzosin",
+    "alias": "al-FYOO-zoe-sin",
+    "ipa": "ælˈfjuː.zoʊ.sɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "oxybutynin",
+    "alias": "ok-see-BYOO-ti-nin",
+    "ipa": "ˌɑksɪˈbjuːtɪnɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "tolterodine",
+    "alias": "tol-TER-oh-deen",
+    "ipa": "tɔlˈtɛrəˌdiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "solifenacin",
+    "alias": "sol-i-FEN-ah-sin",
+    "ipa": "ˌsoʊlɪˈfɛnəsɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "darifenacin",
+    "alias": "dar-i-FEN-ah-sin",
+    "ipa": "ˌdærɪˈfɛnəsɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "mirabegron",
+    "alias": "mir-ah-BEG-ron",
+    "ipa": "mɪˈræbəˌɡrɑn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "phenazopyridine",
+    "alias": "fen-az-oh-PEER-i-deen",
+    "ipa": "fɛnˈæz.oʊˈpɪr.ɪ.diːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "hydroxyzine",
+    "alias": "hy-DROK-si-zeen",
+    "ipa": "haɪˈdrɑksɪˌziːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "fexofenadine",
+    "alias": "fek-soh-FEN-ah-deen",
+    "ipa": "ˌfɛksoʊˈfɛnəˌdiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "loratadine",
+    "alias": "lor-AT-ah-deen",
+    "ipa": "lɔˈrætəˌdiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "cetirizine",
+    "alias": "se-TIR-i-zeen",
+    "ipa": "səˈtɪrɪˌziːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "diphenhydramine",
+    "alias": "dy-fen-HY-drah-meen",
+    "ipa": "ˌdaɪfɛnˈhaɪdrəˌmiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "chlorpheniramine",
+    "alias": "klor-fen-IR-a-meen",
+    "ipa": "klɔrˈfɛnˈɪr.ə.miːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "azelastine",
+    "alias": "ah-ZEL-ah-steen",
+    "ipa": "əˈzɛləˌstiːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "olopatadine",
+    "alias": "oh-loe-pa-TA-deen",
+    "ipa": "oʊˈloʊ.pəˈtæ.diːn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "modafinil",
+    "alias": "mo-DAF-i-nil",
+    "ipa": "moʊˈdæfɪnɪl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "armodafinil",
+    "alias": "ar-mo-DAF-i-nil",
+    "ipa": "ˌɑrmoʊˈdæfɪnɪl",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "sumatriptan",
+    "alias": "soo-mah-TRIP-tan",
+    "ipa": "ˌsuːməˈtrɪpˌtæn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "rizatriptan",
+    "alias": "ry-zah-TRIP-tan",
+    "ipa": "ˌraɪzəˈtrɪpˌtæn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "zolmitriptan",
+    "alias": "zohl-mi-TRIP-tan",
+    "ipa": "zoʊlˈmɪtrɪpˌtæn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "eletriptan",
+    "alias": "el-e-TRIP-tan",
+    "ipa": "ˌɛləˈtrɪpˌtæn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "almotriptan",
+    "alias": "al-moh-TRIP-tan",
+    "ipa": "ˌælmoʊˈtrɪpˌtæn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "frovatriptan",
+    "alias": "froh-vah-TRIP-tan",
+    "ipa": "ˌfroʊvəˈtrɪpˌtæn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "naratriptan",
+    "alias": "NAR-a-TRIP-tan",
+    "ipa": "ˈnær.əˈtrɪp.tæn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "ubrogepant",
+    "alias": "yoo-BROH-jeh-pant",
+    "ipa": "juːˈbroʊdʒəˌpænt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "rimegepant",
+    "alias": "rih-MEH-jeh-pant",
+    "ipa": "rɪˈmɛdʒɪpænt",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "erenumab",
+    "alias": "eh-REH-nyoo-mab",
+    "ipa": "ɛˈrɛnjʊmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "fremanezumab",
+    "alias": "freh-mah-NEH-zoo-mab",
+    "ipa": "friˈmænɪzʊmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "galcanezumab",
+    "alias": "gal-kah-NEH-zoo-mab",
+    "ipa": "ɡælˈkænɪzʊmæb",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "onabotulinumtoxinA",
+    "alias": "on-ah-BOT-yoo-ly-num-TOX-in ay",
+    "ipa": "ɑnəbəˌtulɪnəmˈtɑksɪn eɪ",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "MI",
+    "alias": "myocardial infarction",
+    "ipa": "ˌmaɪoʊˈkɑrdiəl ɪnˈfɑrkʃən",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "COPD",
+    "alias": "chronic obstructive pulmonary disease",
+    "ipa": "ˌkroʊnɪk əbˈstrʌktɪv ˌpʊlməˈnɛri dɪˈziːz",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "CHF",
+    "alias": "congestive heart failure",
+    "ipa": "kənˈɡɛstɪv hɑrt ˈfɜːr",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "UTI",
+    "alias": "urinary tract infection",
+    "ipa": "ˌjuːriˈnɛri træk ˈɪnfɛkʃən",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "MRI",
+    "alias": "magnetic resonance imaging",
+    "ipa": "mæɡˈnɛtɪk ˈrɛzənəns ˈɪmɪdʒɪŋ",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "CT",
+    "alias": "computed tomography",
+    "ipa": "kəmˈpjutɪd təˈmɑɡrəfi",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "EKG",
+    "alias": "electrocardiogram",
+    "ipa": "ɪˌlɛktroʊkɑrdiˈɑɡrəm",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "ECG",
+    "alias": "electrocardiogram",
+    "ipa": "ɪˌlɛktroʊkɑrdiˈɑɡrəm",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "EEG",
+    "alias": "electroencephalogram",
+    "ipa": "ɪˌlɛktroʊɛnsɛfəˈlɑɡrəm",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "BUN",
+    "alias": "blood urea nitrogen",
+    "ipa": "ˈblʌd ˌjuːriəˈnaɪtroʊdʒən",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "CMP",
+    "alias": "comprehensive metabolic panel",
+    "ipa": "ˌkɑmpliːt ˈmɛtəbəlɪk ˈpænəl",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "CBC",
+    "alias": "complete blood count",
+    "ipa": "ˌkɑmpliːt ˈblʌd ˈkaʊnt",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "TSH",
+    "alias": "thyroid stimulating hormone",
+    "ipa": "ˌθaɪroʊd ˈstɪmjʊˌleɪtɪŋ ˈhɔːrmoʊn",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "HbA1c",
+    "alias": "hemoglobin A one C",
+    "ipa": "ˌheməɡloʊbɪn eɪ wʌn siː",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "PT",
+    "alias": "prothrombin time",
+    "ipa": "ˌprɑθrɑmbɪn ˈtaɪm",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "INR",
+    "alias": "international normalized ratio",
+    "ipa": "ˌɪntəˈnæʃənəl ˌnɔːrməlaɪzd ˈræʃioʊ",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "PTT",
+    "alias": "partial thromboplastin time",
+    "ipa": "ˌpɑrʃəl ˌθrɑmbəˈplæstɪn ˈtaɪm",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "DVT",
+    "alias": "deep vein thrombosis",
+    "ipa": "ˌdiːp veɪn ˈθrɑmbəˌsɪs",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "PE",
+    "alias": "pulmonary embolism",
+    "ipa": "ˌpʊlməˈnɛri ɛmˈboʊlɪzəm",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "CVA",
+    "alias": "cerebrovascular accident",
+    "ipa": "ˌsɛrɪbroʊvæˈskjʊlər əˈsɛnt",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "TIA",
+    "alias": "transient ischemic attack",
+    "ipa": "trænˈzɪənt ɪˈskɛmɪk əˈtæk",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "ICU",
+    "alias": "intensive care unit",
+    "ipa": "ˌɪntɛnsɪv ˈkɛr ˈjuːnɪt",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "NICU",
+    "alias": "neonatal intensive care unit",
+    "ipa": "ˌnɛnətəl ˌɪntɛnsɪv ˈkɛr ˈjuːnɪt",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "ER",
+    "alias": "emergency room",
+    "ipa": "ɪmˈɜːrdʒənsi ˈruːm",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "ED",
+    "alias": "emergency department",
+    "ipa": "ˌɛrˈdiː",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "OR",
+    "alias": "operating room",
+    "ipa": "ˈɔr",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "PACU",
+    "alias": "post-anesthesia care unit",
+    "ipa": "pəˈkuː",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "CCU",
+    "alias": "coronary care unit",
+    "ipa": "ˌsiːˌsiːˈjuː",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "SICU",
+    "alias": "surgical intensive care unit",
+    "ipa": "ˌɛsˌaɪˌsiːˈjuː",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "MICU",
+    "alias": "medical intensive care unit",
+    "ipa": "ˌɛmˌaɪˌsiːˈjuː",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "BP",
+    "alias": "blood pressure",
+    "ipa": "ˌbiːˈpiː",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "HR",
+    "alias": "heart rate",
+    "ipa": "ˌeɪtʃˈɑr",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "RR",
+    "alias": "respiratory rate",
+    "ipa": "ˌɑrˈɑr",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "SpO2",
+    "alias": "saturation of peripheral oxygen",
+    "ipa": "ˌɛsˌpiːˈoʊ tuː",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "ETCO2",
+    "alias": "end-tidal carbon dioxide",
+    "ipa": "ˌiːˌtiːˌsiːˈoʊ tuː",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "IV",
+    "alias": "intravenous",
+    "ipa": "ˌaɪˈviː",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "IM",
+    "alias": "intramuscular",
+    "ipa": "ˌaɪˈɛm",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "SC",
+    "alias": "subcutaneous",
+    "ipa": "ˌɛsˈsiː",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "PO",
+    "alias": "by mouth",
+    "ipa": "ˌpiːˈoʊ",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "PR",
+    "alias": "per rectum",
+    "ipa": "ˌpiːˈɑr",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "SL",
+    "alias": "sublingual",
+    "ipa": "ˌɛsˈɛl",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "OD",
+    "alias": "right eye",
+    "ipa": "ˌoʊˈdiː",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "OS",
+    "alias": "left eye",
+    "ipa": "ˌoʊˈɛs",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "OU",
+    "alias": "both eyes",
+    "ipa": "ˌoʊˈjuː",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "AU",
+    "alias": "both ears",
+    "ipa": "ˌeɪˈjuː",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "AD",
+    "alias": "right ear",
+    "ipa": "ˌeɪˈdiː",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "AS",
+    "alias": "left ear",
+    "ipa": "ˌeɪˈɛs",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "APAP",
+    "alias": "acetaminophen",
+    "ipa": "ˈeɪpæp",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "NSAID",
+    "alias": "non-steroidal anti-inflammatory drug",
+    "ipa": "ˈɛnsɛd",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "PPI",
+    "alias": "proton pump inhibitor",
+    "ipa": "ˌpiːˌpiːˈaɪ",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "ARB",
+    "alias": "angiotensin receptor blocker",
+    "ipa": "ˌeɪˌɑrˈbiː",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "ACE",
+    "alias": "angiotensin-converting enzyme",
+    "ipa": "ˈeɪs",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "BB",
+    "alias": "beta blocker",
+    "ipa": "ˌbiːˈbiː",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "CCB",
+    "alias": "calcium channel blocker",
+    "ipa": "ˌsiːˌsiːˈbiː",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "SSRI",
+    "alias": "se-lek-TIV ser-uh-TON-in re-UP-take in-HIB-i-ter",
+    "ipa": "ˌsɛlɛkˈtɪv ˌsɛroʊˈtɑnɪn riˈæptər ɪnˈhɪbɪtər",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "SNRI",
+    "alias": "se-LEK-tiv ser-uh-TON-in nor-e-PIN-e-frin re-UP-take in-HIB-i-ter",
+    "ipa": "ˌsɛroʊˈtɑnɪn ˌnɔrɛˈpɪnɛfrɪn riˈæptər ɪnˈhɪbɪtər",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "TCA",
+    "alias": "tri-SIK-lik an-TI-de-PRE-sant",
+    "ipa": "ˌtraɪˈsaɪklɪk ˌæntɪˈdɛprɛsənt",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "MAOI",
+    "alias": "mono-amine OK-si-DASE in-HIB-i-ter",
+    "ipa": "ˌmɑnoʊˈæmɪn ˈɑksɪˌdɛs ɪnˈhɪbɪtər",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "DM",
+    "alias": "di-a-BE-teez mel-LI-tus",
+    "ipa": "ˌdaɪəˈbiːtɪz ˈmɛlɪtəs",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "HTN",
+    "alias": "hi-per-TEN-shun",
+    "ipa": "haɪˈpɜːrtənʃən",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "HLD",
+    "alias": "hi-per-LIP-i-dee-mee-uh",
+    "ipa": "ˌhaɪpərˈlɪpɪˌdiːmɪə",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "CAD",
+    "alias": "co-ROH-ner-ee AR-ter-ee di-ZEEZ",
+    "ipa": "ˌkɔːrnəri ˈɑːrtəri ˈdɪziːz",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "PVD",
+    "alias": "per-i-FER-ul vas-KYOO-ler di-ZEEZ",
+    "ipa": "ˌpɛrɪˈfɛrəl ˈvæskjələr ˈdɪziːz",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "CKD",
+    "alias": "kron-ik KID-nee di-ZEEZ",
+    "ipa": "ˌkrɑnɪk ˈkɪdni ˈdɪziːz",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "ESRD",
+    "alias": "end-STAGE re-NAL di-ZEEZ",
+    "ipa": "ˌɛndˌsteɪdʒ riˈnæl ˈdɪziːz",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "AKI",
+    "alias": "ak-YOOT KID-nee in-JER-ee",
+    "ipa": "ˈækjʊt kɪdˈni ˈɪndʒəri",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "ASTHMA",
+    "alias": "AZ-muh",
+    "ipa": "ˈæzmə",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "GERD",
+    "alias": "gas-tro-es-uh-FAJ-ul re-FLUKS di-ZEEZ",
+    "ipa": "ˌɡæstroʊɪˈsɑfədʒiəl riˈflʌks ˈdɪziːz",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "IBD",
+    "alias": "in-FLAM-a-tor-ee bo-WEL di-ZEEZ",
+    "ipa": "ˌaɪˈnaɪmətəri ˈbɑwəl ˈdɪziːz",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "IBS",
+    "alias": "i-RI-ta-bul bo-WEL SIN-drom",
+    "ipa": "ˌaɪrɪtəbl ˈbɑwəl ˈsɪndroʊm",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "NASH",
+    "alias": "non-al-ka-ho-LIK ste-to-hep-a-TI-tis",
+    "ipa": "ˌnɑnˈælkəhɑlɪk ˈstiːtəʊˌhaɪˈpætɪtɪs",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "NAFLD",
+    "alias": "non-al-ka-ho-LIK FAT-ee li-VER di-ZEEZ",
+    "ipa": "ˌnɑnˈælkəhɑlɪk ˈfætli ˈlɪvər ˈdɪziːz",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "HCC",
+    "alias": "he-PAT-o-sel-YOO-ler kar-si-NO-ma",
+    "ipa": "ˌhɛpətəʊˌsɛljʊlər ˈkɑːrsɪˈnoʊmə",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "ALL",
+    "alias": "ak-YOOT lym-fo-BLAS-tik le-KEE-mee-uh",
+    "ipa": "ˈækjʊt lɪmˈfɑblæstɪk ˈluːkiːmɪə",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "AML",
+    "alias": "ak-YOOT my-eh-LOYD le-KEE-mee-uh",
+    "ipa": "ˈækjʊt mɪˌɛlɔɪd ˈluːkiːmɪə",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "CLL",
+    "alias": "kron-ik lym-fo-SIT-ik le-KEE-mee-uh",
+    "ipa": "ˌkrɑnɪk lɪmˈfɑblæstɪk ˈluːkiːmɪə",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "CML",
+    "alias": "kron-ik my-eh-LOY-deh-ner-tiv le-KEE-mee-uh",
+    "ipa": "ˌkrɑnɪk mɪˌɛlɔɪd ˈluːkiːmɪə",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "NHL",
+    "alias": "non-HOJ-kin lym-FO-ma",
+    "ipa": "ˌnɑnˈhɑdʒkɪn ˈlɪmfəmə",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "Hodgkin",
+    "alias": "HOJ-kin",
+    "ipa": "ˈhɑdʒkɪn",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "MM",
+    "alias": "mul-TI-pul my-eh-LO-ma",
+    "ipa": "ˈmʌltɪpl ˈmaɪˈloʊmə",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "SLE",
+    "alias": "sis-TEM-ik loo-PUS er-i-thee-ma-TO-sus",
+    "ipa": "ˌsɪstəmɪk lʊˈpɜːrəs ˌɛrɪˈθɛməˈtoʊsəs",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "RA",
+    "alias": "rew-ma-TOYD ar-THRI-tis",
+    "ipa": "ˌruːməˈtoʊɪd ˈɑːrθraɪtɪs",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "OA",
+    "alias": "os-tee-o-ar-THRI-tis",
+    "ipa": "ˈɑːsθrəʊˈaɪtɪs",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "DJD",
+    "alias": "de-JEN-er-a-tiv jint di-ZEEZ",
+    "ipa": "ˌdɪˈɡɛnərətɪv dʒɔɪnt ˈdɪziːz",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "GOUT",
+    "alias": "gowt",
+    "ipa": "ɡaʊt",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "MG",
+    "alias": "myasthenia gravis",
+    "ipa": "maɪəˈkɑːrdjəl ɪnˈfɑːrkʃən",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "MS",
+    "alias": "multiple sclerosis",
+    "ipa": "ˈmʌltɪpl sklɪˈroʊsɪs",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "ALS",
+    "alias": "amyotrophic lateral sclerosis",
+    "ipa": "əˈmɪoʊtroʊfɪk ləˈtɛrəl sklɪˈroʊsɪs",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "GBS",
+    "alias": "Guillain-Barré syndrome",
+    "ipa": "ɡɪljɛn bɑːˈreɪ sɪnˈdroʊm",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "TBI",
+    "alias": "traumatic brain injury",
+    "ipa": "trəˈmætɪk brɛn ɪnˈdʒʊri",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "PD",
+    "alias": "Parkinson disease",
+    "ipa": "pɑːrkɪnsən ˈdɪziːz",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "HD",
+    "alias": "Huntington disease",
+    "ipa": "hʌnˈtɪŋtən ˈdɪziːz",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "CJD",
+    "alias": "Creutzfeldt-Jakob disease",
+    "ipa": "krʊtsfɛlt dʒækəb ˈdɪziːz",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "SCI",
+    "alias": "spinal cord injury",
+    "ipa": "spaɪnəl kɔːrd ɪnˈdʒʊri",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "CA",
+    "alias": "cancer",
+    "ipa": "kɑːnsər",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "N/V",
+    "alias": "nausea and vomiting",
+    "ipa": "nɔːziə ənd voʊmɪtɪŋ",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "SOB",
+    "alias": "shortness of breath",
+    "ipa": "ʃɔːrtnis əv brɛθ",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "CP",
+    "alias": "cerebral palsy",
+    "ipa": "sɛrɪbrəl ˈpɔːlsi",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "N/V/D",
+    "alias": "nausea vomiting and diarrhea",
+    "ipa": "nɔːziə voʊmɪtɪŋ ənd dɪˈɑːrjə",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "LOC",
+    "alias": "loss of consciousness",
+    "ipa": "lɑːs əv kɔnˈʃuːʃən",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "GCS",
+    "alias": "Glasgow Coma Scale",
+    "ipa": "ɡlæsɡoʊ kɔmə skoːr",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "HEENT",
+    "alias": "head eyes ears nose and throat",
+    "ipa": "hɛd aɪz ɪrz noʊz ənd θroʊt",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "CV",
+    "alias": "cardiovascular",
+    "ipa": "kɑːrdjoʊˈvæskjələr",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "GI",
+    "alias": "gastrointestinal",
+    "ipa": "ɡæstroʊɪnˈtɛstənəl",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "GU",
+    "alias": "genitourinary",
+    "ipa": "dʒɛnɪtoʊˈrɪnəri",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "MSK",
+    "alias": "musculoskeletal",
+    "ipa": "mʌskjoʊsklɪˈlɛtərəl",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "Neuro",
+    "alias": "NEU-roh",
+    "ipa": "nʊˈroʊloʊdʒi",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "Psych",
+    "alias": "SYKE",
+    "ipa": "saɪˈkætri",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "Derm",
+    "alias": "derm",
+    "ipa": "dɜːrməˈtɑːlədʒi",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ENT",
+    "alias": "ear nose and throat",
+    "ipa": "ɪr noʊz ənd θroʊt",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "OB",
+    "alias": "obstetrics",
+    "ipa": "ɑːbstəˈtrɪks",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "GYN",
+    "alias": "gynecology",
+    "ipa": "ɡaɪnɪˈkɑːlədʒi",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "LMP",
+    "alias": "last menstrual period",
+    "ipa": "læst mɛnstrəl ˈpɪriəd",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "EDC",
+    "alias": "estimated date of confinement",
+    "ipa": "ɛstɪˈmeɪtɪd ˈdɛt əv kənˈfainment",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "Gest",
+    "alias": "gest",
+    "ipa": "dʒɛst",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "NS",
+    "alias": "normal saline",
+    "ipa": "nɔːrməl saʊn",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "LR",
+    "alias": "lactated Ringer's",
+    "ipa": "lækˈtɛtˌɪd rɪŋɡərz",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "D5W",
+    "alias": "D-five-W",
+    "ipa": "faɪv pərsɛnt dɛkstɹoʊz ɪn waʊtər",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "D5NS",
+    "alias": "D-five-N-S",
+    "ipa": "faɪv pərsɛnt dɛkstɹoʊz ɪn nɔːrməl saʊn",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "D5LR",
+    "alias": "D-five-L-R",
+    "ipa": "faɪv pərsɛnt dɛkstɹoʊz ɪn lækˈtɛtˌɪd rɪŋɡərz",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "KCl",
+    "alias": "potassium chloride",
+    "ipa": "pəˈtæsiəm klɔːraɪd",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "MgSO4",
+    "alias": "mag-NEE-zee-um sul-FATE",
+    "ipa": "mæɡˈniːziəm sʌlˈfeɪt",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "CaCl2",
+    "alias": "KAL-see-um KLOR-ide",
+    "ipa": "kælsiəm klɔːraɪd",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "NaHCO3",
+    "alias": "SOD-ee-um hye-DROK-sah-dye KAR-bo-nate",
+    "ipa": "soʊdiəm aɪkaɹˈbɒnət",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "ABG",
+    "alias": "arterial blood gas",
+    "ipa": "ˈɑːtəriəl bluːd ɡæz",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "VBG",
+    "alias": "venous blood gas",
+    "ipa": "vɛnəs bluːd ɡæz",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "LP",
+    "alias": "lumbar puncture",
+    "ipa": "ˈlʌmbər ˈpʌŋktʃər",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "BM",
+    "alias": "bowel movement",
+    "ipa": "baʊəl muːvmənt",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "PEG",
+    "alias": "PEG",
+    "ipa": "pɛrˈkjuːtəniəs ˌɛndəˈskɒpɪk ɡæstrəˈstɔmi",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ICD",
+    "alias": "implantable cardioverter defibrillator",
+    "ipa": "ˈɪmplæntəbəl kɑːrdiˈoʊvɜːtər dɪˈfɪbriˌleɪtər",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "Pacemaker",
+    "alias": "PACE-may-ker",
+    "ipa": "ˈpeɪsˌmeɪkər",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "AICD",
+    "alias": "automatic implantable cardioverter defibrillator",
+    "ipa": "ˈɔːtəˌmætɪk ˈɪmplæntəbəl kɑːrdiˈoʊvɜːtər dɪˈfɪbriˌleɪtər",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "CABG",
+    "alias": "cabbage",
+    "ipa": "ˌkɒrənɛri ˈɑːtəri bæpəs ɡræft",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "PCI",
+    "alias": "percutaneous coronary intervention",
+    "ipa": "pɜːrˈkjuːtəniəs kɒrənɛri ˌɪntəˈvɛnʃən",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "TAVR",
+    "alias": "TAH-ver",
+    "ipa": "ˌtrænsˈkætətər ˈɔːrtɪk vɑːlv rɪˈpleɪsmənt",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "TEVAR",
+    "alias": "TEV-ar",
+    "ipa": "ˌθɔːræsɪk ˌɛndəʊvɑːskjʊlər ˈɔːrtɪk rɪˈpeər",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "EVAR",
+    "alias": "EE-var",
+    "ipa": "ˌɛndəʊvɑːskjʊlər ˈɔːrtɪk rɪˈpeər",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "PTCA",
+    "alias": "percutaneous transluminal coronary angioplasty",
+    "ipa": "pɜːrˈkjuːtəniəs trænsˈluːmɪnəl kɒrənɛri ˌænʤɪˈɑːplæsti",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "ETOH",
+    "alias": "alcohol",
+    "ipa": "ˈɛθənɔːl",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "IVDU",
+    "alias": "I-V drug use",
+    "ipa": "ˌɪntɹəˈviːnəs dɹʌɡ juːzər",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "ASA",
+    "alias": "ASPIR-in",
+    "ipa": "ˈæspərɪn",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "NYD",
+    "alias": "not yet diagnosed",
+    "ipa": "nɑːt jɛt dɪˈtɜːrmɪnd",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "HX",
+    "alias": "history",
+    "ipa": "hɪˈstɒri",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "Sx",
+    "alias": "symptoms",
+    "ipa": "ˈsɪmpəmz",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "Tx",
+    "alias": "treatment",
+    "ipa": "ˌtrɛtmənt",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "Dx",
+    "alias": "diagnosis",
+    "ipa": "ˌdaɪəɡˈnoʊsɪs",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "Rx",
+    "alias": "prescription",
+    "ipa": "ˌpɝːskrɪpʃən",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "FHx",
+    "alias": "family history",
+    "ipa": "ˌfæmɪli hɪˈstɒri",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "SHx",
+    "alias": "social history",
+    "ipa": "ˌsɝːʒəkəl hɪˈstɒri",
+    "category": "acronym",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "myocardial infarction",
+    "alias": "my-oh-KAR-dee-al in-FARK-shun",
+    "ipa": "ˌmaɪəˈkɑːrdiəl ɪnˈfɑːrkʃən",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "angina pectoris",
+    "alias": "an-JY-nah PEK-tor-is",
+    "ipa": "ænˈdʒaɪnə ˈpɛktərɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "arrhythmia",
+    "alias": "a-RITH-mee-ah",
+    "ipa": "əˈrɪðmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "atrial fibrillation",
+    "alias": "AY-tree-al fib-ri-LAY-shun",
+    "ipa": "ˈeɪtriəl ˌfɪbrɪˈleɪʃən",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "ventricular fibrillation",
+    "alias": "ven-TRIK-yoo-lar fib-ri-LAY-shun",
+    "ipa": "vɛnˈtrɪkjələr ˌfɪbrɪˈleɪʃən",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "tachycardia",
+    "alias": "tak-ee-KAR-dee-ah",
+    "ipa": "ˌtækiˈkɑːrdiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "bradycardia",
+    "alias": "brad-ee-KAR-dee-ah",
+    "ipa": "ˌbrædiˈkɑːrdiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hypertension",
+    "alias": "hy-per-TEN-shun",
+    "ipa": "ˌhaɪpərˈtɛnʃən",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hypotension",
+    "alias": "hy-poh-TEN-shun",
+    "ipa": "ˌhaɪpoʊˈtɛnʃən",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "atherosclerosis",
+    "alias": "ath-er-oh-skleh-ROH-sis",
+    "ipa": "ˌæθəroʊskləˈroʊsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "endocarditis",
+    "alias": "en-doh-kar-DY-tis",
+    "ipa": "ˌɛndoʊkɑːrˈdaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "pericarditis",
+    "alias": "per-ee-kar-DY-tis",
+    "ipa": "ˌpɛrɪkɑːrˈdaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "myocarditis",
+    "alias": "my-oh-kar-DY-tis",
+    "ipa": "ˌmaɪoʊkɑːrˈdaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "cardiomyopathy",
+    "alias": "kar-dee-oh-my-OP-ah-thee",
+    "ipa": "ˌkɑːrdioʊmaɪˈɑːpəθi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "thromboembolism",
+    "alias": "throm-boh-EM-boh-liz-um",
+    "ipa": "ˌθrɑːmboʊˈɛmbəlɪzəm",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "thrombophlebitis",
+    "alias": "throm-boh-fleh-BY-tis",
+    "ipa": "ˌθrɑːmboʊflɪˈbaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "phlebitis",
+    "alias": "fleh-BY-tis",
+    "ipa": "flɪˈbaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "embolism",
+    "alias": "EM-boh-liz-um",
+    "ipa": "ˈɛmbəlɪzəm",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "stenosis",
+    "alias": "steh-NOH-sis",
+    "ipa": "stɪˈnoʊsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "regurgitation",
+    "alias": "ree-gur-ji-TAY-shun",
+    "ipa": "rɪˌɡɝːdʒɪˈteɪʃən",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "prolapse",
+    "alias": "proh-LAPS",
+    "ipa": "proʊˈlæps",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "aneurysm",
+    "alias": "AN-yoo-riz-um",
+    "ipa": "ˈænjərɪzəm",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "dissection",
+    "alias": "dy-SEK-shun",
+    "ipa": "dɪˈsɛkʃən",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ischemia",
+    "alias": "is-KEE-mee-ah",
+    "ipa": "ɪˈskimiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "infarction",
+    "alias": "in-FARK-shun",
+    "ipa": "ɪnˈfɑːrkʃən",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "reperfusion",
+    "alias": "REE-per-FYOO-zhun",
+    "ipa": "ˌriːpərˈfjuːʒən",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "hypercholesterolemia",
+    "alias": "HY-per-koh-LES-ter-oh-LEE-mee-ah",
+    "ipa": "ˌhaɪpərkəˌlɛstərəˈliːmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hypertriglyceridemia",
+    "alias": "HY-per-try-GLIS-er-ih-DEE-mee-ah",
+    "ipa": "ˌhaɪpərtraɪˌɡlɪsərəˈdiːmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hypoalbuminemia",
+    "alias": "HY-poh-al-BYOO-mih-NEE-mee-ah",
+    "ipa": "ˌhaɪpoʊælˌbjuːmɪˈniːmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "pneumonia",
+    "alias": "noo-MOHN-yah",
+    "ipa": "nuːˈmoʊnjə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "bronchitis",
+    "alias": "brong-KY-tis",
+    "ipa": "brɑːŋˈkaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "bronchiectasis",
+    "alias": "brong-kee-EK-tah-sis",
+    "ipa": "ˌbrɑːŋkiˈɛktəsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "emphysema",
+    "alias": "em-fih-SEE-mah",
+    "ipa": "ˌɛmfɪˈsiːmə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "pneumothorax",
+    "alias": "noo-moh-THOR-aks",
+    "ipa": "ˌnuːmoʊˈθɔːræks",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hemothorax",
+    "alias": "hee-moh-THOR-aks",
+    "ipa": "ˌhiːmoʊˈθɔːræks",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "pleural effusion",
+    "alias": "PLOO-ral eh-FYOO-zhun",
+    "ipa": "ˈplʊrəl ɪˈfjuːʒən",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "pleurisy",
+    "alias": "PLOO-rih-see",
+    "ipa": "ˈplʊrɪsi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "atelectasis",
+    "alias": "at-ih-LEK-tah-sis",
+    "ipa": "ˌætəˈlɛktəsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "pulmonary embolism",
+    "alias": "PUL-moh-nair-ee EM-bol-izm",
+    "ipa": "ˈpʊlməˌnɛri ˈɛmbəˌlɪzəm",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "pulmonary edema",
+    "alias": "PUL-moh-nair-ee eh-DEE-mah",
+    "ipa": "ˈpʊlməˌnɛri ɪˈdiːmə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "pulmonary fibrosis",
+    "alias": "PUL-moh-nair-ee fy-BROH-sis",
+    "ipa": "ˈpʊlməˌnɛri faɪˈbroʊsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "sarcoidosis",
+    "alias": "SAR-koy-DOH-sis",
+    "ipa": "ˌsɑːrkɔɪˈdoʊsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "tuberculosis",
+    "alias": "too-BER-kyoo-LOH-sis",
+    "ipa": "tuːˌbɜːrkjəˈloʊsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "hypoxia",
+    "alias": "hy-POK-see-ah",
+    "ipa": "haɪˈpɑːksiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "hypercapnia",
+    "alias": "hy-per-KAP-nee-ah",
+    "ipa": "ˌhaɪpərˈkæpniə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "respiratory failure",
+    "alias": "RES-pih-rah-tor-ee FAYL-yer",
+    "ipa": "ˈrɛspərəˌtɔːri ˈfeɪljər",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "apnea",
+    "alias": "AP-nee-ah",
+    "ipa": "æpˈniːə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "dyspnea",
+    "alias": "DISP-nee-ah",
+    "ipa": "dɪspˈniːə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "hemoptysis",
+    "alias": "hee-MOP-tih-sis",
+    "ipa": "hɪˈmɑːptəsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "stridor",
+    "alias": "STRY-dor",
+    "ipa": "ˈstraɪdɔːr",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "wheezing",
+    "alias": "WEE-zing",
+    "ipa": "ˈwiːzɪŋ",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "coryza",
+    "alias": "koh-RY-zah",
+    "ipa": "kəˈraɪzə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "gastroesophageal reflux",
+    "alias": "GAS-troh-ee-sof-ah-JEE-al REE-fluks",
+    "ipa": "ˌɡæstroʊɪˌsɑːfəˈdʒiəl ˈriːflʌks",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "esophagitis",
+    "alias": "ee-sof-ah-JY-tis",
+    "ipa": "ɪˌsɑːfəˈdʒaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "gastritis",
+    "alias": "gas-TRY-tis",
+    "ipa": "ɡæˈstraɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "peptic ulcer",
+    "alias": "PEP-tik UL-ser",
+    "ipa": "ˈpɛptɪk ˈʌlsɚ",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "gastroenteritis",
+    "alias": "gas-tro-en-ter-EYE-tis",
+    "ipa": "ˌɡæstroʊˌɛntɚˈaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "colitis",
+    "alias": "ko-LYE-tis",
+    "ipa": "kəˈlaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ulcerative colitis",
+    "alias": "UL-ser-a-tiv ko-LYE-tis",
+    "ipa": "ˈʌlsɚətɪv kəˈlaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "Crohn's disease",
+    "alias": "KROHNZ dih-ZEEZ",
+    "ipa": "kroʊnz dɪˈziz",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "diverticulitis",
+    "alias": "dye-ver-tik-yoo-LYE-tis",
+    "ipa": "ˌdaɪvɚˌtɪkjəˈlaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "appendicitis",
+    "alias": "a-pen-dih-SYE-tis",
+    "ipa": "əˌpɛndɪˈsaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "cholecystitis",
+    "alias": "ko-luh-sis-TYE-tis",
+    "ipa": "ˌkoʊləsɪˈstaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "pancreatitis",
+    "alias": "pan-kree-a-TYE-tis",
+    "ipa": "ˌpæŋkriəˈtaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "hepatitis",
+    "alias": "hep-a-TYE-tis",
+    "ipa": "ˌhɛpəˈtaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "cirrhosis",
+    "alias": "sir-OH-sis",
+    "ipa": "sɪˈroʊsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "cholestasis",
+    "alias": "ko-luh-STAY-sis",
+    "ipa": "ˌkoʊləˈsteɪsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "steatosis",
+    "alias": "stee-a-TOH-sis",
+    "ipa": "ˌstiəˈtoʊsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "steatohepatitis",
+    "alias": "stee-a-toh-hep-a-TYE-tis",
+    "ipa": "ˌstiətoʊˌhɛpəˈtaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "peritonitis",
+    "alias": "pair-ih-toh-NYE-tis",
+    "ipa": "ˌpɛrɪtəˈnaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ileus",
+    "alias": "IL-ee-us",
+    "ipa": "ˈɪliəs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "intussusception",
+    "alias": "in-tuh-suh-SEP-shun",
+    "ipa": "ˌɪntəsəˈsɛpʃən",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "volvulus",
+    "alias": "VOL-vyoo-lus",
+    "ipa": "ˈvɑlvjələs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "hematemesis",
+    "alias": "hee-ma-TEM-eh-sis",
+    "ipa": "ˌhɛməˈtɛməsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "melena",
+    "alias": "muh-LEE-na",
+    "ipa": "məˈlinə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hematochezia",
+    "alias": "hee-ma-toh-KEE-zee-a",
+    "ipa": "ˌhɛmətoʊˈkiʒə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "choledocholithiasis",
+    "alias": "ko-led-oh-ko-lih-THIGH-a-sis",
+    "ipa": "kəˌlɛdəkoʊˌlɪθaɪəsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "cholelithiasis",
+    "alias": "ko-luh-lih-THIGH-a-sis",
+    "ipa": "ˌkoʊləlɪˈθaɪəsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "nephrolithiasis",
+    "alias": "nef-ro-lih-THIGH-a-sis",
+    "ipa": "ˌnɛfroʊlɪˈθaɪəsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "sialadenitis",
+    "alias": "sigh-al-a-deh-NYE-tis",
+    "ipa": "ˌsaɪəlædəˈnaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "nephritis",
+    "alias": "neh-FRY-tis",
+    "ipa": "nəˈfraɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "nephrosis",
+    "alias": "neh-FROH-sis",
+    "ipa": "nəˈfroʊsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "glomerulonephritis",
+    "alias": "gloh-mer-yoo-loh-neh-FRY-tis",
+    "ipa": "ɡloʊˌmɛrjəloʊnəˈfraɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "pyelonephritis",
+    "alias": "pye-eh-loh-neh-FRY-tis",
+    "ipa": "ˌpaɪəloʊnəˈfraɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "cystitis",
+    "alias": "sis-TYE-tis",
+    "ipa": "sɪˈstaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "urethritis",
+    "alias": "yoo-reh-THRY-tis",
+    "ipa": "ˌjʊrɪˈθraɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "ureterolithiasis",
+    "alias": "yoo-REH-ter-oh-lih-THY-ah-sis",
+    "ipa": "jʊˌrɛtərəlɪˈθaɪəsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hydronephrosis",
+    "alias": "HY-droh-neh-FROH-sis",
+    "ipa": "ˌhaɪdrənɛˈfroʊsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "oliguria",
+    "alias": "oh-lih-GYOO-ree-ah",
+    "ipa": "ˌɑlɪˈɡjʊriə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "anuria",
+    "alias": "an-YOO-ree-ah",
+    "ipa": "əˈnjʊriə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hematuria",
+    "alias": "HEE-mah-TOO-ree-ah",
+    "ipa": "ˌhɛməˈtʊriə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "proteinuria",
+    "alias": "PROH-tee-NYOO-ree-ah",
+    "ipa": "ˌproʊtiˈnʊriə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "dysuria",
+    "alias": "dis-YOO-ree-ah",
+    "ipa": "dɪsˈjʊriə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "incontinence",
+    "alias": "in-KON-tih-nens",
+    "ipa": "ɪnˈkɑntɪnəns",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "retention",
+    "alias": "ree-TEN-shun",
+    "ipa": "rɪˈtɛnʃən",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "azoospermia",
+    "alias": "AY-zoh-oh-SPER-mee-ah",
+    "ipa": "eɪˌzoʊəˈspɜrmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "oligospermia",
+    "alias": "OH-lih-goh-SPER-mee-ah",
+    "ipa": "ˌɑlɪɡoʊˈspɜrmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "encephalopathy",
+    "alias": "en-SEH-fah-LOP-ah-thee",
+    "ipa": "ɛnˌsɛfəˈlɑpəθi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "encephalitis",
+    "alias": "en-SEH-fah-LY-tis",
+    "ipa": "ɛnˌsɛfəˈlaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "meningitis",
+    "alias": "MEH-nin-JY-tis",
+    "ipa": "ˌmɛnɪnˈdʒaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "myelitis",
+    "alias": "MY-eh-LY-tis",
+    "ipa": "ˌmaɪəˈlaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "neuropathy",
+    "alias": "nyoo-ROP-ah-thee",
+    "ipa": "nʊˈrɑpəθi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "radiculopathy",
+    "alias": "rah-DIK-yoo-LOP-ah-thee",
+    "ipa": "rəˌdɪkjəˈlɑpəθi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "myelopathy",
+    "alias": "MY-eh-LOP-ah-thee",
+    "ipa": "ˌmaɪəˈlɑpəθi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "ataxia",
+    "alias": "ah-TAK-see-ah",
+    "ipa": "əˈtæksiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "dysarthria",
+    "alias": "dis-AR-three-ah",
+    "ipa": "dɪsˈɑrθriə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "aphasia",
+    "alias": "ah-FAY-zhah",
+    "ipa": "əˈfeɪʒə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "apraxia",
+    "alias": "ah-PRAK-see-ah",
+    "ipa": "əˈpræksiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "agnosia",
+    "alias": "ag-NOH-zhah",
+    "ipa": "æɡˈnoʊʒə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "anomia",
+    "alias": "ah-NOH-mee-ah",
+    "ipa": "əˈnoʊmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "dysphagia",
+    "alias": "dis-FAY-jah",
+    "ipa": "dɪsˈfeɪdʒə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "dysphonia",
+    "alias": "dis-FOH-nee-ah",
+    "ipa": "dɪsˈfoʊniə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "dyskinesia",
+    "alias": "dis-kih-NEE-zhah",
+    "ipa": "ˌdɪskɪˈniʒə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "myoclonus",
+    "alias": "my-OK-loh-nus",
+    "ipa": "maɪˈɑklənəs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "chorea",
+    "alias": "koh-REE-ah",
+    "ipa": "kəˈriə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "athetosis",
+    "alias": "ATH-eh-TOE-sis",
+    "ipa": "ˌæθəˈtoʊsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "dystonia",
+    "alias": "dis-TOE-nee-ah",
+    "ipa": "dɪsˈtoʊniə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "tremor",
+    "alias": "TREM-or",
+    "ipa": "ˈtrɛmər",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "fasciculation",
+    "alias": "fa-SIK-yoo-LAY-shun",
+    "ipa": "fəˌsɪkjəˈleɪʃən",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "clonus",
+    "alias": "KLOH-nus",
+    "ipa": "ˈkloʊnəs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "nystagmus",
+    "alias": "nis-TAG-mus",
+    "ipa": "nɪˈstæɡməs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "ptosis",
+    "alias": "TOE-sis",
+    "ipa": "ˈtoʊsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "miosis",
+    "alias": "my-OH-sis",
+    "ipa": "maɪˈoʊsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "mydriasis",
+    "alias": "mi-DRY-ah-sis",
+    "ipa": "mɪˈdraɪəsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "anisocoria",
+    "alias": "an-EYE-so-KOR-ee-ah",
+    "ipa": "ænˌaɪsəˈkɔriə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hyperreflexia",
+    "alias": "HY-per-re-FLEK-see-ah",
+    "ipa": "ˌhaɪpərrɪˈflɛksiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "hyporeflexia",
+    "alias": "HY-po-re-FLEK-see-ah",
+    "ipa": "ˌhaɪpɔrɪˈflɛksiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "Babinski",
+    "alias": "ba-BIN-skee",
+    "ipa": "bəˈbɪnski",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "paresthesia",
+    "alias": "par-es-THEE-zhah",
+    "ipa": "ˌpærəsˈθiʒə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "anesthesia",
+    "alias": "an-es-THEE-zhah",
+    "ipa": "ˌænəsˈθiʒə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hyperesthesia",
+    "alias": "HY-per-es-THEE-zhah",
+    "ipa": "ˌhaɪpərəsˈθiʒə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "dysesthesia",
+    "alias": "dis-es-THEE-zhah",
+    "ipa": "ˌdɪsəsˈθiʒə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "neuralgia",
+    "alias": "nyoo-RAL-jah",
+    "ipa": "nʊˈrældʒə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "neuritis",
+    "alias": "nyoo-RY-tis",
+    "ipa": "nʊˈraɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "sciatica",
+    "alias": "sy-AT-ik-ah",
+    "ipa": "saɪˈætɪkə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "trigeminal",
+    "alias": "try-JEM-in-al",
+    "ipa": "traɪˈdʒɛmɪnəl",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "prosopagnosia",
+    "alias": "PROS-oh-pag-NOH-zhah",
+    "ipa": "ˌprɑsəpæɡˈnoʊʒə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hyperthyroidism",
+    "alias": "HY-per-THY-roy-dizm",
+    "ipa": "ˌhaɪpərˈθaɪrɔɪdɪzəm",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hypothyroidism",
+    "alias": "HY-po-THY-roy-dizm",
+    "ipa": "ˌhaɪpəˈθaɪrɔɪdɪzəm",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "thyrotoxicosis",
+    "alias": "THY-ro-TOK-sih-KOH-sis",
+    "ipa": "ˌθaɪroʊˌtɑksɪˈkoʊsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "myxedema",
+    "alias": "mik-seh-DEE-mah",
+    "ipa": "ˌmɪksəˈdiːmə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "hyperparathyroidism",
+    "alias": "HY-per-PAR-ah-THY-roy-dizm",
+    "ipa": "ˌhaɪpərˌpærəˈθaɪrɔɪdɪzəm",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "hypoparathyroidism",
+    "alias": "HY-po-PAR-ah-THY-roy-dizm",
+    "ipa": "ˌhaɪpəˌpærəˈθaɪrɔɪdɪzəm",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hypercalcemia",
+    "alias": "HY-per-kal-SEE-mee-ah",
+    "ipa": "ˌhaɪpərkælˈsiːmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hypocalcemia",
+    "alias": "HY-po-kal-SEE-mee-ah",
+    "ipa": "ˌhaɪpəkælˈsiːmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "hyperkalemia",
+    "alias": "hy-per-kah-LEE-mee-ah",
+    "ipa": "ˌhaɪpərkəˈliːmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "hypokalemia",
+    "alias": "hy-poh-kah-LEE-mee-ah",
+    "ipa": "ˌhaɪpoʊkəˈliːmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hypernatremia",
+    "alias": "hy-per-nah-TREE-mee-ah",
+    "ipa": "ˌhaɪpərnəˈtriːmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hyponatremia",
+    "alias": "hy-poh-nah-TREE-mee-ah",
+    "ipa": "ˌhaɪpoʊnəˈtriːmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "hypomagnesemia",
+    "alias": "hy-poh-mag-neh-SEE-mee-ah",
+    "ipa": "ˌhaɪpoʊmæɡnəˈsiːmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hypermagnesemia",
+    "alias": "hy-per-mag-neh-SEE-mee-ah",
+    "ipa": "ˌhaɪpərmæɡnəˈsiːmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hypophosphatemia",
+    "alias": "hy-poh-fos-fah-TEE-mee-ah",
+    "ipa": "ˌhaɪpoʊfɑːsfəˈtiːmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hyperphosphatemia",
+    "alias": "hy-per-fos-fah-TEE-mee-ah",
+    "ipa": "ˌhaɪpərfɑːsfəˈtiːmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "acidosis",
+    "alias": "ah-sih-DOH-sis",
+    "ipa": "ˌæsɪˈdoʊsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "alkalosis",
+    "alias": "al-kah-LOH-sis",
+    "ipa": "ˌælkəˈloʊsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ketoacidosis",
+    "alias": "kee-toh-ah-sih-DOH-sis",
+    "ipa": "ˌkiːtoʊˌæsɪˈdoʊsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "hypoglycemia",
+    "alias": "hy-poh-gly-SEE-mee-ah",
+    "ipa": "ˌhaɪpoʊɡlaɪˈsiːmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hyperglycemia",
+    "alias": "hy-per-gly-SEE-mee-ah",
+    "ipa": "ˌhaɪpərɡlaɪˈsiːmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "insulinoma",
+    "alias": "in-suh-lih-NOH-mah",
+    "ipa": "ˌɪnsəlɪˈnoʊmə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "pheochromocytoma",
+    "alias": "fee-oh-kroh-moh-sy-TOH-mah",
+    "ipa": "ˌfiːoʊˌkroʊmoʊsaɪˈtoʊmə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "anemia",
+    "alias": "ah-NEE-mee-ah",
+    "ipa": "əˈniːmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "polycythemia",
+    "alias": "pol-ee-sy-THEE-mee-ah",
+    "ipa": "ˌpɑːlɪsaɪˈθiːmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "thrombocytopenia",
+    "alias": "throm-boh-sy-toh-PEE-nee-ah",
+    "ipa": "ˌθrɑːmboʊˌsaɪtəˈpiːniə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "thrombocytosis",
+    "alias": "throm-boh-sy-TOH-sis",
+    "ipa": "ˌθrɑːmboʊsaɪˈtoʊsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "leukopenia",
+    "alias": "loo-koh-PEE-nee-ah",
+    "ipa": "ˌluːkəˈpiːniə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "leukocytosis",
+    "alias": "loo-koh-sy-TOH-sis",
+    "ipa": "ˌluːkəsaɪˈtoʊsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "neutropenia",
+    "alias": "noo-troh-PEE-nee-ah",
+    "ipa": "ˌnuːtrəˈpiːniə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "neutrophilia",
+    "alias": "noo-troh-FIL-ee-ah",
+    "ipa": "ˌnuːtrəˈfɪliə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "lymphopenia",
+    "alias": "lim-foh-PEE-nee-ah",
+    "ipa": "ˌlɪmfəˈpiːniə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "lymphocytosis",
+    "alias": "lim-foh-sy-TOH-sis",
+    "ipa": "ˌlɪmfəsaɪˈtoʊsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "monocytosis",
+    "alias": "mon-oh-sy-TOH-sis",
+    "ipa": "ˌmɑːnəsaɪˈtoʊsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "eosinophilia",
+    "alias": "ee-oh-sin-oh-FIL-ee-ah",
+    "ipa": "ˌiːəˌsɪnəˈfɪliə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "basophilia",
+    "alias": "bay-soh-FIL-ee-ah",
+    "ipa": "ˌbeɪsəˈfɪliə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "pancytopenia",
+    "alias": "pan-sy-toh-PEE-nee-ah",
+    "ipa": "ˌpænsaɪtəˈpiːniə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "hemophilia",
+    "alias": "hee-moh-FIL-ee-ah",
+    "ipa": "ˌhiːməˈfɪliə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "thrombophilia",
+    "alias": "throm-bo-FIL-ee-ah",
+    "ipa": "ˌθrɒmboʊˈfɪliə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "purpura",
+    "alias": "PUR-pur-ah",
+    "ipa": "ˈpɜːrpjʊrə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "petechiae",
+    "alias": "pe-TEE-kee-eye",
+    "ipa": "pɪˈtɛkiaɪ",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ecchymosis",
+    "alias": "ek-ih-MOH-sis",
+    "ipa": "ˌɛkɪˈmoʊsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hematoma",
+    "alias": "hee-mah-TOH-mah",
+    "ipa": "ˌhɛməˈtoʊmə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hemolysis",
+    "alias": "hee-MOL-ih-sis",
+    "ipa": "hɪˈmɒlɪsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "cellulitis",
+    "alias": "sel-yoo-LY-tis",
+    "ipa": "ˌsɛljuˈlaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "abscess",
+    "alias": "AB-ses",
+    "ipa": "ˈæbsɛs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "furuncle",
+    "alias": "FYOOR-ung-kul",
+    "ipa": "ˈfjʊrʌŋkəl",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "carbuncle",
+    "alias": "KAR-bung-kul",
+    "ipa": "ˈkɑːrbʌŋkəl",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "impetigo",
+    "alias": "im-peh-TY-goh",
+    "ipa": "ˌɪmpɪˈtaɪgoʊ",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "erysipelas",
+    "alias": "er-ih-SIP-eh-las",
+    "ipa": "ˌɛrɪˈsɪpələs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "necrotizing fasciitis",
+    "alias": "NEK-roh-ty-zing fash-ee-EYE-tis",
+    "ipa": "ˈnɛkrətaɪzɪŋ fəˈʃaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "osteomyelitis",
+    "alias": "os-tee-oh-my-eh-LY-tis",
+    "ipa": "ˌɒstioʊˌmaɪəˈlaɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "septic arthritis",
+    "alias": "SEP-tik ar-THRY-tis",
+    "ipa": "ˈsɛptɪk ɑːrˈθraɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "sepsis",
+    "alias": "SEP-sis",
+    "ipa": "ˈsɛpsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "septicemia",
+    "alias": "sep-tih-SEE-mee-ah",
+    "ipa": "ˌsɛptɪˈsiːmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "bacteremia",
+    "alias": "bak-ter-EE-mee-ah",
+    "ipa": "ˌbæktəˈriːmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "viremia",
+    "alias": "vy-REE-mee-ah",
+    "ipa": "vaɪˈriːmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "fungemia",
+    "alias": "fun-JEE-mee-ah",
+    "ipa": "fʌnˈdʒiːmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "parasitemia",
+    "alias": "par-ah-sih-TEE-mee-ah",
+    "ipa": "ˌpærəsaɪˈtiːmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "endotoxemia",
+    "alias": "en-doh-tok-SEE-mee-ah",
+    "ipa": "ˌɛndoʊtɒkˈsiːmiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "erythema",
+    "alias": "er-ih-THEE-mah",
+    "ipa": "ˌɛrɪˈθiːmə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "urticaria",
+    "alias": "ur-tih-KAR-ee-ah",
+    "ipa": "ˌɜːrtɪˈkɛriə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "pruritus",
+    "alias": "proo-RY-tus",
+    "ipa": "prʊˈraɪtəs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "eczema",
+    "alias": "EK-zeh-mah",
+    "ipa": "ˈɛksɪmə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "psoriasis",
+    "alias": "soh-RY-ah-sis",
+    "ipa": "səˈraɪəsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "lichenification",
+    "alias": "ly-ken-ih-fih-KAY-shun",
+    "ipa": "lɪˌkɛnɪfɪˈkeɪʃən",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "excoriation",
+    "alias": "eks-kor-ee-AY-shun",
+    "ipa": "ɪkˌskɔːriˈeɪʃən",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "vesicle",
+    "alias": "VES-ih-kul",
+    "ipa": "ˈvɛsɪkəl",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "bulla",
+    "alias": "BULL-ah",
+    "ipa": "ˈbʊlə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "pustule",
+    "alias": "PUS-chool",
+    "ipa": "ˈpʌstʃul",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "macule",
+    "alias": "MAK-yool",
+    "ipa": "ˈmækjuːl",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "papule",
+    "alias": "PAP-yool",
+    "ipa": "ˈpæpjuːl",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "nodule",
+    "alias": "NOD-yool",
+    "ipa": "ˈnɑːdjuːl",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "plaque",
+    "alias": "PLAK",
+    "ipa": "plæk",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "scale",
+    "alias": "SKAYL",
+    "ipa": "skeɪl",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "crust",
+    "alias": "KRUST",
+    "ipa": "krʌst",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "erosion",
+    "alias": "ee-ROH-zhun",
+    "ipa": "ɪˈroʊʒən",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ulcer",
+    "alias": "UL-ser",
+    "ipa": "ˈʌlsər",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "fissure",
+    "alias": "FISH-ur",
+    "ipa": "ˈfɪʃər",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "atrophy",
+    "alias": "AT-roh-fee",
+    "ipa": "ˈætrəfi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "sclerosis",
+    "alias": "skleh-ROH-sis",
+    "ipa": "skləˈroʊsɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "appendectomy",
+    "alias": "ap-en-DEK-toh-mee",
+    "ipa": "ˌæpənˈdɛktəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "cholecystectomy",
+    "alias": "koh-leh-sis-TEK-toh-mee",
+    "ipa": "ˌkoʊləsɪˈstɛktəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "herniorrhaphy",
+    "alias": "her-nee-OR-ah-fee",
+    "ipa": "ˌhɜːrniˈɔːrəfi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "colostomy",
+    "alias": "koh-LOS-toh-mee",
+    "ipa": "kəˈlɑːstəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "ileostomy",
+    "alias": "il-ee-OS-toh-mee",
+    "ipa": "ˌɪliˈɑːstəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "nephrectomy",
+    "alias": "neh-FREK-toh-mee",
+    "ipa": "nəˈfrɛktəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "hysterectomy",
+    "alias": "his-teh-REK-toh-mee",
+    "ipa": "ˌhɪstəˈrɛktəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "mastectomy",
+    "alias": "mas-TEK-toh-mee",
+    "ipa": "mæˈstɛktəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "thyroidectomy",
+    "alias": "thy-roy-DEK-toh-mee",
+    "ipa": "ˌθaɪrɔɪˈdɛktəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "parathyroidectomy",
+    "alias": "par-ah-thy-roy-DEK-toh-mee",
+    "ipa": "ˌpærəˌθaɪrɔɪˈdɛktəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "adrenalectomy",
+    "alias": "ad-reh-nal-EK-toh-mee",
+    "ipa": "əˌdriːnəˈlɛktəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "splenectomy",
+    "alias": "spleh-NEK-toh-mee",
+    "ipa": "spliˈnɛktəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "pancreatectomy",
+    "alias": "pan-kree-ah-TEK-toh-mee",
+    "ipa": "ˌpæŋkriəˈtɛktəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "esophagectomy",
+    "alias": "eh-sof-ah-JEK-toh-mee",
+    "ipa": "iːˌsɑːfəˈdʒɛktəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "gastrectomy",
+    "alias": "gas-TREK-toh-mee",
+    "ipa": "ɡæˈstrɛktəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "colectomy",
+    "alias": "koh-LEK-toh-mee",
+    "ipa": "kəˈlɛktəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "proctectomy",
+    "alias": "prok-TEK-toh-mee",
+    "ipa": "prɑːkˈtɛktəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "cystectomy",
+    "alias": "sis-TEK-toh-mee",
+    "ipa": "sɪˈstɛktəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "nephrostomy",
+    "alias": "neh-FROS-toh-mee",
+    "ipa": "nəˈfrɑstəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "ureterostomy",
+    "alias": "yoo-REE-ter-OS-toh-mee",
+    "ipa": "jʊˌriːtəˈrɑstəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "tracheostomy",
+    "alias": "TRAY-kee-OS-toh-mee",
+    "ipa": "ˌtreɪkiˈɑstəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "cricothyroidotomy",
+    "alias": "KRY-koh-thy-ROY-DOT-oh-mee",
+    "ipa": "ˌkraɪkoʊˌθaɪrɔɪˈdɑtəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "thoracotomy",
+    "alias": "thor-ah-KOT-oh-mee",
+    "ipa": "ˌθɔːrəˈkɑtəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "sternotomy",
+    "alias": "ster-NOT-oh-mee",
+    "ipa": "stɜːrˈnɑtəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "laparotomy",
+    "alias": "lap-ah-ROT-oh-mee",
+    "ipa": "ˌlæpəˈrɑtəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "celiotomy",
+    "alias": "see-lee-OT-oh-mee",
+    "ipa": "ˌsiːliˈɑtəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "arthroscopy",
+    "alias": "ar-THROS-koh-pee",
+    "ipa": "ɑːrˈθrɑskəpi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "bronchoscopy",
+    "alias": "brong-KOS-koh-pee",
+    "ipa": "brɑŋˈkɑskəpi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "colonoscopy",
+    "alias": "KOH-lon-OS-koh-pee",
+    "ipa": "ˌkoʊləˈnɑskəpi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "endoscopy",
+    "alias": "en-DOS-koh-pee",
+    "ipa": "ɛnˈdɑskəpi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "gastroscopy",
+    "alias": "gas-TROS-koh-pee",
+    "ipa": "ɡæˈstrɑskəpi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "sigmoidoscopy",
+    "alias": "sig-moy-DOS-koh-pee",
+    "ipa": "ˌsɪɡmɔɪˈdɑskəpi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "cystoscopy",
+    "alias": "sis-TOS-koh-pee",
+    "ipa": "sɪˈstɑskəpi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "colposcopy",
+    "alias": "kol-POS-koh-pee",
+    "ipa": "kɑlˈpɑskəpi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hysteroscopy",
+    "alias": "his-ter-OS-koh-pee",
+    "ipa": "ˌhɪstəˈrɑskəpi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "laparoscopy",
+    "alias": "lap-ah-ROS-koh-pee",
+    "ipa": "ˌlæpəˈrɑskəpi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "thoracoscopy",
+    "alias": "thor-ah-KOS-koh-pee",
+    "ipa": "ˌθɔːrəˈkɑskəpi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "mediastinoscopy",
+    "alias": "MEE-dee-ah-stih-NOS-koh-pee",
+    "ipa": "ˌmiːdiˌæstəˈnɑskəpi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "arthroplasty",
+    "alias": "AR-throh-plas-tee",
+    "ipa": "ˈɑːrθroʊˌplæsti",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "osteotomy",
+    "alias": "os-tee-OT-oh-mee",
+    "ipa": "ˌɑːstiˈɑtəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "craniotomy",
+    "alias": "KRAY-nee-OT-oh-mee",
+    "ipa": "ˌkreɪniˈɑtəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "laminectomy",
+    "alias": "lam-ih-NEK-toh-mee",
+    "ipa": "ˌlæməˈnɛktəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "discectomy",
+    "alias": "dis-EK-toh-mee",
+    "ipa": "dɪˈskɛktəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "rhizotomy",
+    "alias": "ry-ZOT-oh-mee",
+    "ipa": "raɪˈzɑtəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "neurectomy",
+    "alias": "nyoo-REK-toh-mee",
+    "ipa": "nʊˈrɛktəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "sympathectomy",
+    "alias": "sim-pah-THEK-toh-mee",
+    "ipa": "ˌsɪmpəˈθɛktəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "vagotomy",
+    "alias": "vay-GOT-oh-mee",
+    "ipa": "veɪˈɡɑtəmi",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "epithelium",
+    "alias": "eh-pih-THEE-lee-um",
+    "ipa": "ˌɛpəˈθiliəm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "endothelium",
+    "alias": "en-doh-THEE-lee-um",
+    "ipa": "ˌɛndoʊˈθiliəm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "mesothelium",
+    "alias": "meh-zoh-THEE-lee-um",
+    "ipa": "ˌmɛzoʊˈθiliəm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "stratum corneum",
+    "alias": "STRAY-tum KOR-nee-um",
+    "ipa": "ˈstreɪtəm ˈkɔrniəm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "dermis",
+    "alias": "DER-mis",
+    "ipa": "ˈdɜrmɪs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "epidermis",
+    "alias": "eh-pih-DER-mis",
+    "ipa": "ˌɛpɪˈdɜrmɪs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hypodermis",
+    "alias": "hy-poh-DER-mis",
+    "ipa": "ˌhaɪpoʊˈdɜrmɪs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "subcutaneous",
+    "alias": "sub-kyoo-TAY-nee-us",
+    "ipa": "ˌsʌbkjuˈteɪniəs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "fascia",
+    "alias": "FAH-shah",
+    "ipa": "ˈfæʃiə",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ligament",
+    "alias": "LIH-gah-ment",
+    "ipa": "ˈlɪɡəmənt",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "tendon",
+    "alias": "TEN-dun",
+    "ipa": "ˈtɛndən",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "aponeurosis",
+    "alias": "ap-oh-noo-ROH-sis",
+    "ipa": "ˌæpənʊˈroʊsɪs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "bursa",
+    "alias": "BER-sah",
+    "ipa": "ˈbɜrsə",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "meniscus",
+    "alias": "meh-NIS-kus",
+    "ipa": "məˈnɪskəs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "cartilage",
+    "alias": "KAR-tih-lij",
+    "ipa": "ˈkɑrtəlɪdʒ",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "periosteum",
+    "alias": "per-ee-OS-tee-um",
+    "ipa": "ˌpɛriˈɑstiəm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "endosteum",
+    "alias": "en-DOS-tee-um",
+    "ipa": "ɛnˈdɑstiəm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "diaphysis",
+    "alias": "dy-AF-ih-sis",
+    "ipa": "daɪˈæfəsɪs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "epiphysis",
+    "alias": "eh-PIF-ih-sis",
+    "ipa": "ɪˈpɪfəsɪs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "metaphysis",
+    "alias": "meh-TAF-ih-sis",
+    "ipa": "məˈtæfəsɪs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "physis",
+    "alias": "FY-sis",
+    "ipa": "ˈfɪsɪs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "symphysis",
+    "alias": "SIM-fih-sis",
+    "ipa": "ˈsɪmfəsɪs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "synovium",
+    "alias": "sih-NOH-vee-um",
+    "ipa": "sɪˈnoʊviəm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "synovia",
+    "alias": "sih-NOH-vee-ah",
+    "ipa": "sɪˈnoʊviə",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "sutura",
+    "alias": "soo-TOO-rah",
+    "ipa": "suˈtʊrə",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "fontanelle",
+    "alias": "fon-tah-NEL",
+    "ipa": "ˌfɑntəˈnɛl",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "myocardium",
+    "alias": "my-oh-KAR-dee-um",
+    "ipa": "ˌmaɪoʊˈkɑrdiəm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "epicardium",
+    "alias": "eh-pih-KAR-dee-um",
+    "ipa": "ˌɛpɪˈkɑrdiəm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "pericardium",
+    "alias": "per-ih-KAR-dee-um",
+    "ipa": "ˌpɛrɪˈkɑrdiəm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "endocardium",
+    "alias": "en-doh-KAR-dee-um",
+    "ipa": "ˌɛndoʊˈkɑrdiəm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "intima",
+    "alias": "IN-tih-mah",
+    "ipa": "ˈɪntɪmə",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "media",
+    "alias": "MEH-dee-ah",
+    "ipa": "ˈmiːdiə",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "adventitia",
+    "alias": "ad-ven-TISH-ah",
+    "ipa": "ˌædvɛnˈtɪʃə",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "tunica",
+    "alias": "TOO-nih-kah",
+    "ipa": "ˈtuːnɪkə",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "parenchyma",
+    "alias": "pah-REN-kih-mah",
+    "ipa": "pəˈrɛŋkɪmə",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "stroma",
+    "alias": "STROH-mah",
+    "ipa": "ˈstroʊmə",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "septum",
+    "alias": "SEP-tum",
+    "ipa": "ˈsɛptəm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "septa",
+    "alias": "SEP-tah",
+    "ipa": "ˈsɛptə",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "trabecula",
+    "alias": "trah-BEK-yoo-lah",
+    "ipa": "trəˈbɛkjələ",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "hilum",
+    "alias": "HY-lum",
+    "ipa": "ˈhaɪləm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hilus",
+    "alias": "HY-lus",
+    "ipa": "ˈhaɪləs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "sulcus",
+    "alias": "SUL-kus",
+    "ipa": "ˈsʌlkəs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "gyrus",
+    "alias": "JY-rus",
+    "ipa": "ˈdʒaɪrəs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "cortex",
+    "alias": "KOR-teks",
+    "ipa": "ˈkɔrtɛks",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "medulla",
+    "alias": "meh-DOOL-ah",
+    "ipa": "məˈdʌlə",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "capsule",
+    "alias": "KAP-sool",
+    "ipa": "ˈkæpsəl",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "lobe",
+    "alias": "LOHB",
+    "ipa": "loʊb",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "lobule",
+    "alias": "LOB-yool",
+    "ipa": "ˈlɑbjul",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "acinus",
+    "alias": "AS-ih-nus",
+    "ipa": "ˈæsɪnəs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "alveolus",
+    "alias": "al-VEE-oh-lus",
+    "ipa": "ælˈviələs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "glomerulus",
+    "alias": "gloh-MER-yoo-lus",
+    "ipa": "ɡloʊˈmɛrjələs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "nephron",
+    "alias": "NEF-ron",
+    "ipa": "ˈnɛfrɑn",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "tubule",
+    "alias": "TOOB-yool",
+    "ipa": "ˈtubjul",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ductule",
+    "alias": "DUK-tool",
+    "ipa": "ˈdʌktʃul",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ductus",
+    "alias": "DUK-tus",
+    "ipa": "ˈdʌktəs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "vas deferens",
+    "alias": "vas DEF-er-enz",
+    "ipa": "væs dɛfərɛnz",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "epididymis",
+    "alias": "ep-ih-DID-ih-mis",
+    "ipa": "ˌɛpɪˈdɪdɪmɪs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "fimbria",
+    "alias": "FIM-bree-ah",
+    "ipa": "ˈfɪmbriə",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "fornix",
+    "alias": "FOR-niks",
+    "ipa": "ˈfɔrnɪks",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "mesentery",
+    "alias": "MEZ-en-ter-ee",
+    "ipa": "ˈmɛzənˌtɛri",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "omentum",
+    "alias": "oh-MEN-tum",
+    "ipa": "oʊˈmɛntəm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "peritoneum",
+    "alias": "per-ih-toh-NEE-um",
+    "ipa": "ˌpɛrɪtəˈniəm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "retroperitoneum",
+    "alias": "REH-troh-per-ih-toh-NEE-um",
+    "ipa": "ˌrɛtroʊˌpɛrɪtəˈniəm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "mesocolon",
+    "alias": "MEZ-oh-KOH-lon",
+    "ipa": "ˌmɛzəˈkoʊlən",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "haustra",
+    "alias": "HAW-strah",
+    "ipa": "ˈhɔstrə",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "plicae",
+    "alias": "PLY-see",
+    "ipa": "ˈplaɪsi",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "rugae",
+    "alias": "ROO-jee",
+    "ipa": "ˈrudiʒi",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "villi",
+    "alias": "VIL-eye",
+    "ipa": "ˈvɪlaɪ",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "microvilli",
+    "alias": "MY-kroh-VIL-eye",
+    "ipa": "ˌmaɪkroʊˈvɪlaɪ",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "cryptae",
+    "alias": "KRIP-tee",
+    "ipa": "ˈkrɪpti",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "pylorus",
+    "alias": "py-LOR-us",
+    "ipa": "paɪˈlɔrəs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "cardia",
+    "alias": "KAR-dee-ah",
+    "ipa": "ˈkɑrdiə",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "fundus",
+    "alias": "FUN-dus",
+    "ipa": "ˈfʌndəs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "antrum",
+    "alias": "AN-trum",
+    "ipa": "ˈæntrəm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "duodenum",
+    "alias": "doo-oh-DEE-num",
+    "ipa": "ˌduəˈdinəm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "jejunum",
+    "alias": "jeh-JOO-num",
+    "ipa": "dʒəˈdʒunəm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "ileum",
+    "alias": "IL-ee-um",
+    "ipa": "ˈɪliəm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "cecum",
+    "alias": "SEE-kum",
+    "ipa": "ˈsikəm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "vermiform",
+    "alias": "VER-mih-form",
+    "ipa": "ˈvɜrmɪfɔrm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "appendix",
+    "alias": "ah-PEN-diks",
+    "ipa": "əˈpɛndɪks",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "sigmoid",
+    "alias": "SIG-moyd",
+    "ipa": "ˈsɪɡmɔɪd",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "rectum",
+    "alias": "REK-tum",
+    "ipa": "ˈrɛktəm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "anus",
+    "alias": "AY-nus",
+    "ipa": "ˈeɪnəs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "sphincter",
+    "alias": "SFINK-ter",
+    "ipa": "ˈsfɪŋktər",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "papilla",
+    "alias": "pah-PIL-ah",
+    "ipa": "pəˈpɪlə",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ampulla",
+    "alias": "am-POOL-ah",
+    "ipa": "æmˈpʊlə",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "cholecyst",
+    "alias": "KOH-leh-sist",
+    "ipa": "ˈkoʊləsɪst",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "choledochus",
+    "alias": "koh-LED-oh-kus",
+    "ipa": "kəˈlɛdəkəs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "pancreas",
+    "alias": "PAN-kree-as",
+    "ipa": "ˈpæŋkriəs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "islets",
+    "alias": "EYE-lets",
+    "ipa": "ˈaɪlɪts",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "acini",
+    "alias": "AS-ih-nye",
+    "ipa": "ˈæsɪnaɪ",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "centrilobular",
+    "alias": "sen-trih-LOB-yoo-lar",
+    "ipa": "ˌsɛntrɪˈlɑbjələr",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "periportal",
+    "alias": "per-ih-POR-tal",
+    "ipa": "ˌpɛrɪˈpɔrtəl",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "sinusoids",
+    "alias": "SIN-yoo-soydz",
+    "ipa": "ˈsɪnjəsɔɪdz",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "Kupffer",
+    "alias": "KOOP-fer",
+    "ipa": "ˈkʊfər",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "space of Disse",
+    "alias": "spays of DIS",
+    "ipa": "speɪs əv dɪs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "canaliculi",
+    "alias": "kan-ah-LIK-yoo-lye",
+    "ipa": "ˌkænəˈlɪkjəlaɪ",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "falciform",
+    "alias": "FAL-sih-form",
+    "ipa": "ˈfælsɪfɔrm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "ligamentum teres",
+    "alias": "lig-ah-MEN-tum TER-eez",
+    "ipa": "ˌlɪɡəˈmɛntəm ˈtɛriz",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "ligamentum venosum",
+    "alias": "lig-ah-MEN-tum veh-NOH-sum",
+    "ipa": "ˌlɪɡəˈmɛntəm vɪˈnoʊsəm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "porta hepatis",
+    "alias": "POR-tah heh-PAT-is",
+    "ipa": "ˈpɔrtə ˈhɛpətɪs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "coronary",
+    "alias": "KOR-ah-nair-ee",
+    "ipa": "ˈkɔrənɛri",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "circumflex",
+    "alias": "SER-kum-fleks",
+    "ipa": "ˈsɜrkəmflɛks",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "interventricular",
+    "alias": "in-ter-ven-TRIK-yoo-lar",
+    "ipa": "ˌɪntərvɛnˈtrɪkjələr",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "interventricular septum",
+    "alias": "in-ter-ven-TRIK-yoo-lar SEP-tum",
+    "ipa": "ˌɪntərvɛnˈtrɪkjələr ˈsɛptəm",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "papillary muscle",
+    "alias": "PAP-ih-lair-ee MUS-el",
+    "ipa": "ˈpæpɪlɛri ˈmʌsəl",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "chordae tendineae",
+    "alias": "KOR-dee ten-DIN-ee-ee",
+    "ipa": "ˈkɔrdi tɛnˈdɪnii",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "valve",
+    "alias": "valv",
+    "ipa": "vælv",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "leaflet",
+    "alias": "LEEF-let",
+    "ipa": "ˈlifət",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "cusp",
+    "alias": "kusp",
+    "ipa": "kʌsp",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "UNMEASURED"
+  },
+  {
+    "text": "semilunar",
+    "alias": "sem-ee-LOO-nar",
+    "ipa": "ˌsɛmiˈlunər",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "atrioventricular",
+    "alias": "ay-tree-oh-ven-TRIK-yoo-lar",
+    "ipa": "ˌeɪtrioʊvɛnˈtrɪkjələr",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ventricular",
+    "alias": "ven-TRIK-yoo-lar",
+    "ipa": "vɛnˈtrɪkjələr",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "sinoatrial",
+    "alias": "sigh-noh-AY-tree-al",
+    "ipa": "ˌsaɪnoʊˈeɪtriəl",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "coronary sinus",
+    "alias": "KOR-ah-nair-ee SIGH-nus",
+    "ipa": "ˈkɔrənɛri ˈsaɪnəs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "vena cava",
+    "alias": "VEE-nah KAY-vah",
+    "ipa": "ˈvinə ˈkeɪvə",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "pulmonary trunk",
+    "alias": "PUL-mah-nair-ee trunk",
+    "ipa": "ˈpʊlmənɛri trʌŋk",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "aorta",
+    "alias": "ay-OR-tah",
+    "ipa": "eɪˈɔrtə",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "carotid",
+    "alias": "kah-ROT-id",
+    "ipa": "kəˈrɑtɪd",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "subclavian",
+    "alias": "sub-KLAY-vee-an",
+    "ipa": "sʌbˈkleɪviən",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "vertebral",
+    "alias": "VER-teh-bral",
+    "ipa": "ˈvɝːtəbrəl",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "basilar",
+    "alias": "BAS-ih-lar",
+    "ipa": "ˈbæsɪlɚ",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "circle of Willis",
+    "alias": "SER-kul of WIL-is",
+    "ipa": "ˈsɝːkəl əv ˈwɪlɪs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "meninges",
+    "alias": "men-IN-jeez",
+    "ipa": "məˈnɪndʒiːz",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "dura mater",
+    "alias": "DUR-ah MAH-ter",
+    "ipa": "ˈdʊrə ˈmeɪtɚ",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "arachnoid",
+    "alias": "ah-RAK-noyd",
+    "ipa": "əˈræknɔɪd",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "pia mater",
+    "alias": "PEE-ah MAH-ter",
+    "ipa": "ˈpiːə ˈmeɪtɚ",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "subdural",
+    "alias": "sub-DUR-al",
+    "ipa": "sʌbˈdʊrəl",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "subarachnoid",
+    "alias": "sub-ah-RAK-noyd",
+    "ipa": "ˌsʌbəˈræknɔɪd",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "epidural",
+    "alias": "ep-ih-DUR-al",
+    "ipa": "ˌɛpɪˈdʊrəl",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "ventricles",
+    "alias": "VEN-trih-kulz",
+    "ipa": "ˈvɛntrɪkəlz",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "foramina",
+    "alias": "fo-RAM-ih-nah",
+    "ipa": "fəˈræmɪnə",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "aqueduct",
+    "alias": "AK-weh-dukt",
+    "ipa": "ˈækwɪdʌkt",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "choroid plexus",
+    "alias": "KOR-oyd PLEK-sus",
+    "ipa": "ˈkɔːrɔɪd ˈplɛksəs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "cauda equina",
+    "alias": "KAW-dah eh-KWY-nah",
+    "ipa": "ˈkɔːdə ɪˈkwaɪnə",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "filum terminale",
+    "alias": "FY-lum ter-mih-NAH-lee",
+    "ipa": "ˈfaɪləm ˌtɝːmɪˈnɑːli",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "conus medullaris",
+    "alias": "KOH-nus med-yoo-LAR-is",
+    "ipa": "ˈkoʊnəs ˌmɛdʒəˈlɛrɪs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "dorsal root",
+    "alias": "DOR-sal ROOT",
+    "ipa": "ˈdɔːrsəl ruːt",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ventral root",
+    "alias": "VEN-tral ROOT",
+    "ipa": "ˈvɛntrəl ruːt",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "ganglion",
+    "alias": "GANG-glee-on",
+    "ipa": "ˈɡæŋɡliən",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "plexus",
+    "alias": "PLEK-sus",
+    "ipa": "ˈplɛksəs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "phrenic",
+    "alias": "FREN-ik",
+    "ipa": "ˈfrɛnɪk",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "vagus",
+    "alias": "VAY-gus",
+    "ipa": "ˈveɪɡəs",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "recurrent laryngeal",
+    "alias": "ree-KUR-ent lar-IN-jee-al",
+    "ipa": "rɪˈkɝːənt ləˈrɪndʒiəl",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "facial",
+    "alias": "FAY-shal",
+    "ipa": "ˈfeɪʃəl",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HELPS"
+  },
+  {
+    "text": "vestibulocochlear",
+    "alias": "ves-TIB-yoo-loh-KOK-lee-ar",
+    "ipa": "vɛsˌtɪbjəloʊˈkoʊkliɚ",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "glossopharyngeal",
+    "alias": "GLOS-oh-fah-RIN-jee-al",
+    "ipa": "ˌɡlɑːsoʊfəˈrɪndʒiəl",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "HURTS"
+  },
+  {
+    "text": "hypoglossal",
+    "alias": "HY-poh-GLOS-al",
+    "ipa": "ˌhaɪpəˈɡlɑːsəl",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "accessory",
+    "alias": "ak-SES-oh-ree",
+    "ipa": "əkˈsɛsəri",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "oculomotor",
+    "alias": "OK-yoo-loh-MOH-tor",
+    "ipa": "ˌɑːkjəloʊˈmoʊtɚ",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "trochlear",
+    "alias": "TROK-lee-ar",
+    "ipa": "ˈtroʊkliər",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "abducens",
+    "alias": "ab-DOO-senz",
+    "ipa": "æbˈdjuːsənz",
+    "category": "anatomical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "angina",
+    "alias": "angina",
+    "ipa": "ænˈdʒaɪnə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "diabetes mellitus",
+    "alias": "diabetes mellitus",
+    "ipa": "ˌdaɪəˈbitɪz ˈmɛlɪtəs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "epinephrine",
+    "alias": "epinephrine",
+    "ipa": "ˌɛpɪˈnɛfrɪn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "hyperlipidemia",
+    "alias": "hyperlipidemia",
+    "ipa": "ˌhaɪpərˌlɪpɪˈdimiə",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "naloxone",
+    "alias": "naloxone",
+    "ipa": "nəˈlɑksoʊn",
+    "category": "drug",
+    "telnyx_naturalhd_verdict": "WASH"
+  },
+  {
+    "text": "osteoarthritis",
+    "alias": "osteoarthritis",
+    "ipa": "ˌɑstioʊɑrˈθraɪtɪs",
+    "category": "clinical",
+    "telnyx_naturalhd_verdict": "WASH"
+  }
+]

@@ -1,0 +1,88 @@
+CMU Pronouncing Dictionary, Carnegie Mellon University
+https://github.com/cmusphinx/cmudict
+Dictionary license: cmudict.txt
+
+Unicode Unihan Database 17.0.0, Unicode, Inc.
+https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip
+https://www.unicode.org/reports/tr38/#kMandarin
+mandarin-syllables.json contains 417 selected mainland kMandarin readings with tone marks removed.
+Data license: unicode.txt
+
+Original learning cues in pronunciation-mnemonics.js use CMUdict pronunciation keys.
+The generated layer in chinese-near-sound.js turns CMUdict phone syllables into Mandarin syllables using the bundled Unihan table; reference words are played by the device TTS.
+Representative US sounds and sound comparisons were checked against Cambridge Dictionary and Merriam-Webster.
+https://dictionary.cambridge.org/us/help/phonetics
+https://dictionary.cambridge.org/pronunciation/english/public-library
+https://dictionary.cambridge.org/pronunciation/english/pub
+https://dictionary.cambridge.org/pronunciation/english/lick
+https://www.merriam-webster.com/dictionary/library
+
+Selected pronunciation references in pronunciation-readings.json
+PWA icons in icons/ are generated for this project.
+
+Medical term pronunciations in medical-lexicon.js and data/oov-eval.json
+are adapted from team-telnyx/medical-pronunciation-dictionary.
+https://github.com/team-telnyx/medical-pronunciation-dictionary
+Data license: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Changes: filtered acronyms and CMUdict-covered words, converted IPA to ARPAbet,
+split 300 held-out evaluation terms and 328 bundled supplement terms.
+The external data is LLM-generated and has not been clinician-reviewed.
+
+bio-lexicon.js is a project-curated bioinformatics starter list (AI-assisted).
+It has not been verified by a linguist or by domain speakers; treat it as approximate.
+
+domain-lexicon.js is a project-curated multi-neighborhood list covering informatics,
+omics, -ology, -ization, -ability, measurement, statistics/ML, chemistry, wet lab
+and clinical vocabulary. It is AI-assisted and not externally verified.
+
+tech-lexicon.js is adapted from anzy-renlab-ai/pronounce (say-it).
+https://github.com/anzy-renlab-ai/pronounce
+MIT License: pronounce-MIT.txt.
+The source labels some readings contested; the app keeps the primary IPA and
+shows the approximate-word notice.
+
+openepd-general.js is a frequency-filtered pilot derived from OpenEPD.
+https://github.com/JackDanger/open-english-pronouncing-dictionary
+OpenEPD compilation license: CC-BY-SA 4.0. See openepd-CC-BY-SA-NOTICE.txt.
+Selected IPA sources: Misaki (Apache 2.0) and CMUdict (BSD-style); WikiPron-only
+entries are excluded. Frequency/rarity comes from wordfreq (MIT).
+
+Optional online news refresh uses the Spaceflight News API:
+https://api.spaceflightnewsapi.net/v4/articles/
+News summaries and links remain the property of the linked publishers; the app
+only fetches them on an explicit user action and never uploads pasted text.
+Merriam-Webster entries for library, comfortable and restaurant
+https://www.merriam-webster.com/dictionary/library
+https://www.merriam-webster.com/dictionary/comfortable
+https://www.merriam-webster.com/dictionary/restaurant
+Cambridge Dictionary US pronunciations for camera, every, favorite, February, interesting, live, record, at and to
+https://dictionary.cambridge.org/pronunciation/
+Other listed variants are from CMUdict.
+The r and vowel boundaries in the reading hints were cross-checked against Cambridge and American Heritage for story, country and cry.
+https://dictionary.cambridge.org/us/pronunciation/english/story
+https://dictionary.cambridge.org/us/pronunciation/english/country
+https://ahdictionary.com/word/search.html?q=story
+https://ahdictionary.com/word/search.html?q=cry
+https://www.oxfordlearnersdictionaries.com/us/definition/american_english/library
+Reviewed defaults and variants for carry, curry, hurry and retry
+https://dictionary.cambridge.org/pronunciation/english/carry
+https://dictionary.cambridge.org/us/pronunciation/english/curry
+https://dictionary.cambridge.org/pronunciation/english/retry
+https://www.merriam-webster.com/dictionary/curry
+https://www.merriam-webster.com/dictionary/hurry
+
+Helsinki-NLP OPUS-MT en-zh, Helsinki-NLP and the OPUS-MT project
+https://huggingface.co/Helsinki-NLP/opus-mt-en-zh
+ONNX conversion and quantization by Xenova
+https://huggingface.co/Xenova/opus-mt-en-zh/tree/046f55aec303cdee3e0318604406d4df20f1e8ea
+Model and conversion use the Apache License 2.0 (text in transformers.js.txt).
+
+Transformers.js 3.8.1, Hugging Face
+https://github.com/huggingface/transformers.js
+Runtime license: transformers.js.txt
+
+ONNX Runtime Web, Microsoft
+https://github.com/microsoft/onnxruntime
+ONNX Runtime Web 1.22.0-dev.20250409-89f8206ba4 is bundled by Transformers.js.
+Runtime license: onnxruntime-LICENSE
+Third-party notices: https://github.com/microsoft/onnxruntime/blob/89f8206ba4/ThirdPartyNotices.txt

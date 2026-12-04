@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f7f1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; style-src 'self'; connect-src 'self' https://api.spaceflightnewsapi.net; media-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>开口练 · 短文跟读</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="application-name" content="开口练">
+  <meta name="apple-mobile-web-app-title" content="开口练">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="reader.css">
+  <script src="medical-lexicon.js" defer></script>
+  <script src="bio-lexicon.js" defer></script>
+  <script src="domain-lexicon.js" defer></script>
+  <script src="tech-lexicon.js" defer></script>
+  <script src="openepd-general.js" defer></script>
+  <script src="reading-core.js" defer></script>
+  <script src="reading-news.js" defer></script>
+  <script src="pronunciation-mnemonics.js" defer></script>
+  <script src="chinese-near-sound.js" defer></script>
+  <script src="phonetic-guide.js" defer></script>
+  <script src="pwa.js" defer></script>
+  <script src="reader.js" defer></script>
+</head>
+<body class="reader-page">
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>开口练</span></div>
+      <a class="library-link" href="index.html">示例句库 <span aria-hidden="true">›</span></a>
+    </header>
+
+    <main class="reader-main">
+      <section class="reader-composer" aria-labelledby="reader-title">
+        <h1 id="reader-title">短文跟读</h1>
+        <form id="reading-form">
+          <label for="reading-input">粘贴英文原文</label>
+          <textarea id="reading-input" maxlength="2400" rows="5" lang="en-US" spellcheck="false" placeholder="Could you say that again?" aria-describedby="reading-count"></textarea>
+          <div class="composer-actions">
+            <div class="composer-note">
+              <p id="reading-count" class="reading-count">0 / 2400 字符</p>
+              <button id="clear-draft" class="reading-link" type="button" title="清除我的短文草稿">清除我的短文</button>
+            </div>
+            <button class="reading-button" type="submit">生成练习</button>
+          </div>
+        </form>
+        <div class="level-bar" id="reading-levels">
+          <div class="levels" role="group" aria-label="跟读显示">
+            <button type="button" data-level="beginner" aria-pressed="true">原文</button>
+            <button type="button" data-level="intermediate" aria-pressed="false" hidden>中阶</button>
+            <button type="button" data-level="advanced" aria-pressed="false">音标</button>
+          </div>
+          <button id="reading-news" class="reading-button outline" type="button">随机新闻</button>
+        </div>
+        <p id="reading-news-note" class="reading-note">
+          <span id="reading-news-status">离线新闻包 · 更新于 2026-12</span>
+          <button id="reading-online-news" class="reading-link" type="button">联网刷新最新新闻</button>
+          <button id="reading-use-offline" class="reading-link" type="button" hidden>改用离线新闻</button>
+        </p>
+        <p id="reading-feedback" class="reading-feedback" role="status" hidden></p>
+      </section>
+
+      <section id="reading-result" class="reading-result" data-level="beginner" aria-labelledby="result-heading" hidden>
+        <header class="reading-header">
+          <div>
+            <h2 id="result-heading" tabindex="-1">朗读练习</h2>
+            <p id="reading-source" class="reading-source" hidden><a target="_blank" rel="noopener noreferrer"></a></p>
+          </div>
+          <div class="reading-player" aria-label="美式朗读">
+            <button id="read-all" class="reading-button" type="button"><i class="play-symbol" aria-hidden="true"></i><span>听全文</span></button>
+            <button id="reading-speed" class="reading-button outline" aria-pressed="false" aria-label="慢速朗读" type="button">1.0×</button>
+          </div>
+          <p id="speech-status" role="status" class="reading-feedback" hidden></p>
+          <button id="tts-settings" class="reading-button outline" type="button" hidden>打开系统语音设置</button>
+        </header>
+        <div id="reading-lines" class="reading-lines" lang="en-US"></div>
+        <p id="reading-help" class="reading-help"></p>
+        <div class="reading-translation" aria-labelledby="translation-heading">
+          <h3 id="translation-heading">中文翻译</h3>
+          <p id="reading-translation" role="status"></p>
+          <button id="retry-translation" class="reading-button outline" type="button" hidden>重试翻译</button>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

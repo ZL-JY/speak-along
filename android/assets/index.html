@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f7f1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' file:; style-src 'self' file:; media-src 'self' file:; img-src 'self'; connect-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'">
+  <title>开口练</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="application-name" content="开口练">
+  <meta name="apple-mobile-web-app-title" content="开口练">
+  <link rel="stylesheet" href="style.css">
+  <script src="lessons.js" defer></script>
+  <script src="pronunciation-mnemonics.js" defer></script>
+  <script src="pwa.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body class="library-page">
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <span>开口练</span>
+      </div>
+      <a class="example-home" href="reader.html">短文跟读 <span aria-hidden="true">›</span></a>
+    </header>
+
+    <nav class="tabs" aria-label="主导航">
+      <button type="button" data-view="practice" aria-current="page"><span class="tab-icon tab-practice" aria-hidden="true"></span>跟读</button>
+      <button type="button" data-view="library"><span class="tab-icon tab-list" aria-hidden="true"></span>句库</button>
+      <button type="button" data-view="favorites"><span class="heart-tab" aria-hidden="true">♡</span>收藏</button>
+    </nav>
+
+    <main id="main">
+      <section id="practice" aria-label="跟读练习">
+        <header class="section-head">
+          <div>
+            <p id="current-category" class="category-label"></p>
+            <h1>跟读练习</h1>
+          </div>
+          <div class="progress-box">
+            <label for="progress"><span>已练习</span><strong id="progress-count"></strong></label>
+            <progress id="progress" value="0" max="72"></progress>
+          </div>
+        </header>
+
+        <div class="practice-grid">
+          <article class="sentence-card" aria-label="当前示范句">
+            <div class="card-meta">
+              <span id="sentence-number"></span>
+              <button id="favorite" class="favorite" type="button" aria-label="收藏当前句子" aria-pressed="false"><span aria-hidden="true">♡</span></button>
+            </div>
+            <div class="sentence-copy" aria-live="polite">
+              <p id="sentence-text" lang="en-US"></p>
+              <p id="translation"></p>
+            </div>
+            <div class="player">
+              <button id="play-full" type="button" class="play-full"><i class="play-symbol" aria-hidden="true"></i><span>听整句</span></button>
+              <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <button id="speed-toggle" type="button" class="speed" aria-pressed="false" aria-label="慢速播放">1.0×</button>
+              <audio preload="none"></audio>
+            </div>
+          </article>
+
+          <div class="practice-tools">
+            <section class="segments-section" aria-labelledby="segments-heading">
+              <div class="segments-head">
+                <h2 id="segments-heading">分段跟读</h2>
+                <button id="guide-toggle" type="button" aria-pressed="false">逐段带练</button>
+              </div>
+              <div id="segments" class="segments"></div>
+              <p id="guide-status" class="guide-status" role="status" hidden></p>
+            </section>
+
+            <div id="lesson-mnemonics" class="hint" hidden>
+              <button id="hint-toggle" type="button" aria-controls="hint-details" aria-expanded="false">
+                <span class="hint-icon" aria-hidden="true">✦</span><span>谐音助记</span><span id="hint-caret" class="caret" aria-hidden="true"></span>
+              </button>
+              <div id="hint-details" hidden>
+                <p id="hint-content" hidden></p>
+                <small>发音跟着示范音频。</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p id="feedback" class="feedback" role="status" hidden></p>
+
+        <div class="practice-actions">
+          <button id="previous" class="previous" type="button" aria-label="上一句">‹</button>
+          <button id="complete" class="complete" type="button" aria-pressed="false">标为已练</button>
+          <button id="next" class="next" type="button">下一句 <span aria-hidden="true">›</span></button>
+        </div>
+      </section>
+
+      <section id="collection" hidden aria-labelledby="collection-heading">
+        <header class="section-head list-head"><h1 id="collection-heading">句库</h1><span id="list-count"></span></header>
+        <div id="categories" class="categories" aria-label="句库主题"></div>
+        <p id="empty-list" class="empty" hidden>在跟读页点爱心，就能把句子收藏到这里。</p>
+        <ul id="sentence-list" class="sentence-list"></ul>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

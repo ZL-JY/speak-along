@@ -1,0 +1,34 @@
+OpenEPD-derived pilot notice
+============================
+
+openepd-general.js is a frequency-filtered, size-limited pilot derived from
+OpenEPD (Open English Pronouncing Dictionary):
+
+  https://github.com/JackDanger/open-english-pronouncing-dictionary
+
+OpenEPD compilation license: CC-BY-SA 4.0
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+The pilot includes 3,845 words with rarity <= 60,000. Only entries whose
+selected IPA came from Misaki or CMUdict were kept; WikiPron-only entries were
+excluded. The source word list and selection are derived from OpenEPD, so this
+pilot data file is distributed under CC-BY-SA 4.0.
+
+Underlying sources and attribution:
+- Misaki us_gold / us_silver, Apache License 2.0:
+  https://github.com/hexgrad/misaki
+- CMU Pronouncing Dictionary 0.7b, BSD-style license:
+  https://github.com/cmusphinx/cmudict
+- wordfreq rarity ranks, MIT License:
+  https://pypi.org/project/wordfreq/
+
+Changes made for this app:
+- filtered to alphabetic words with rarity <= 60,000;
+- removed acronyms/slang/offensive terms and words already present in CMUdict
+  or the app's medical/bio/domain/tech supplements;
+- selected a canonical IPA per word from Misaki/CMU sources;
+- converted IPA to ARPAbet for the app's existing TTS/guide pipeline;
+- excluded WikiPron-only IPA entries.
+
+The pilot is explicitly approximate. It is not a clinical, linguistic, or
+professional standard; the original sources' notices still apply.
