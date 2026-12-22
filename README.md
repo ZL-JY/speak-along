@@ -6,14 +6,15 @@
 
 - **手机 / 平板 / 桌面**。手机单列加底部导航；平板从 760px 起双栏；桌面从 1024px 起左侧导航，短文页左侧输入、右侧结果。Android 平板使用同一个 APK。
 - **电脑预览 / 安装**。双击 `preview.cmd`，或 `dist\电脑版.cmd`（需要 Node.js 22+），默认打开 `http://127.0.0.1:4173/index.html`；端口被占用时可设置 `SPEAK_PREVIEW_PORT`。也可以用 Edge 或 Chrome 的「安装」把页面装成 PWA；固定端口能让安装后的 PWA 一直使用同一个本地地址。短文输入框支持 Ctrl/Cmd+Enter 生成练习。`dist\安装说明.txt` 里有安卓和电脑两套安装步骤。
-- **安卓安装**。把 `dist/speak-along.apk` 传到 Android 8.0 或更新版本的手机或平板，打开文件安装。Windows 电脑不能直接安装 APK，电脑端请用上一项的预览/PWA。短文翻译需要支持 WebAssembly SIMD 的 Android 系统 WebView。建议更新 Android System WebView。
+- **Windows 安装**。运行 `dist\windows\Speak-Along-1.24.0-win64-setup.exe`，按提示安装 Windows 10/11 x64 桌面版；不需要 Node.js，不需要单独打开浏览器。安装包未做商业代码签名，SmartScreen 可能提示未知发布者，请先核对 SHA-256；详见 [Windows 桌面版说明](docs/windows-desktop.md)。
+- **安卓安装**。把 `dist/speak-along.apk` 传到 Android 8.0 或更新版本的手机或平板，打开文件安装。Windows 电脑不能直接安装 APK，请使用 Windows 安装包或上一项的预览/PWA。短文翻译需要支持 WebAssembly SIMD 的 Android 系统 WebView。建议更新 Android System WebView。
 - **短文练习**。粘贴英文后点「生成练习」。初阶显示英文、近音助记和译文。中阶在提示上方加上同字号美式 IPA，高阶显示英文、美式 IPA 和译文。点单词可听原音、查看每拍的提示和词典里的其他读法。全文、单段和单词都支持 0.8 倍速。
 - **推荐练习**。点「随机新闻」从内置短讯抽取练习，连续两次尽量抽到不同文章。新闻从公开报道改写，原文链接在结果上方；当前是 **2026-12 离线新闻包**（含 2026 年 NASA/ESA 条目）。需要更新时可点「联网刷新最新新闻」：只请求 Spaceflight News API 的公开新闻，不上传短文；请求有 10 秒超时和一次重试，断网时会显示「改用离线新闻」入口。
 - **示例句库**。右上角可切到 **72 句、12 个日常场景**（日常交流、咖啡点单、出行问路、工作沟通、购物退换、餐厅用餐、看病买药、租房邻里、银行支付、电话客服、社交约见、学习课堂）。点爱心收藏，点「标为已练」更新进度，也可以启动逐段带练。
 - **我的词条**。点「我的词条」或词下方的「保存为我的读法」，可以为生信/医学/工具名保存自己的 IPA、中文提示、备注和点读同音词；本地词条优先于词典、补表和自动推测。支持 JSON 复制/导入，便于同组共享；只保存在本机。
 - **短文草稿**。粘贴的个人短文和最近阅读的新闻**分开保存**；点「随机新闻」或联网新闻不会覆盖个人短文。离开页面后再回来会优先恢复个人短文和显示级别；新闻记忆单独保留，清除个人短文后仍可恢复最近新闻。点「清除我的短文」只删除个人草稿。
 
-短文朗读调用系统已安装的 `en-US` 离线音色。安卓手机如果缺少该音色，可从结果页进入系统语音设置下载。Windows 电脑在浏览器未提供本机音色时，可通过本地预览调用 Windows PowerShell 5.1 或 PowerShell 7 的系统语音。示例句库使用 Microsoft Zira 的预生成音频。
+短文朗读调用系统已安装的 `en-US` 离线音色。安卓手机如果缺少该音色，可从结果页进入系统语音设置下载。Windows 桌面版优先用 WebView2 的本机音色，没有时通过内置命令调用 Windows PowerShell 的 `en-US` SAPI 语音；本地预览则使用 `/local-voice`。示例句库使用 Microsoft Zira 的预生成音频。
 
 近音助记现在用完整的普通话音节表：`android/assets/mandarin-syllables.json` 由 Unihan 生成 417 个去声调音节，`chinese-near-sound.js` 把每个英语音节转成一个或多个中文音节，例如 `checking` → 切克 · 英，`library` → 莱 · 布雷 · 里，`Visitors` → 维兹 · 伊 · 特兹。`pronunciation-mnemonics.js` 是人工审校层，按完整 IPA 覆盖 386 条提示（309 个基础词 + 77 条缩写或词典外形式），命中时优先显示；其余词典内词使用自动转写，词典外词先用医学词素表拆解，再用拼读规则兜底。初阶显示中文近音，中阶在提示上方加同字号美式 IPA，高阶显示英文和美式 IPA；点词可看每拍 IPA、中文近音和原音。千分位数字、百分比、序数、货币符号和常见缩写会按英文读法处理。中文没有的音（/θ/、/ð/、/v/、韵尾 /k t p/ 等）只能近似，`ship / sheep`、`full / fool`、`sleep / slip` 这类对立无法靠汉字区分，必须用 IPA 和点读示范。覆盖统计见 [中文近音覆盖审计](docs/pronunciation-coverage.md)，规则与验收见 [近音助记说明](docs/pronunciation-guide.md)。
 

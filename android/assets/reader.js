@@ -732,7 +732,8 @@ async function speakCurrent() {
   const voice = window.speechSynthesis ? await installedBrowserVoice() : undefined;
   if (!playback || playback.token !== token) return;
   if (!voice) {
-    if (location.hostname === '127.0.0.1') await speakPreview(text, rate, token);
+    if (window.__TAURI__?.core?.invoke) await speakTauri(text, rate, token);
+    else if (location.hostname === '127.0.0.1') await speakPreview(text, rate, token);
     else speechEvent(token, 'missing');
     return;
   }
@@ -743,6 +744,20 @@ async function speakCurrent() {
   utterance.onend = () => speechEvent(token, 'done');
   utterance.onerror = () => speechEvent(token, 'error');
   speechSynthesis.speak(utterance);
+}
+
+async function speakTauri(text, rate, token) {
+  try {
+    const result = await window.__TAURI__.core.invoke('preview_voice', { text, rate });
+    if (!playback || playback.token !== token) return;
+    const bytes = result instanceof ArrayBuffer ? result : result instanceof Uint8Array ? result : Uint8Array.from(result);
+    previewAudio = new Audio(URL.createObjectURL(new Blob([bytes], { type: 'audio/wav' })));
+    previewAudio.onended = () => speechEvent(token, 'done');
+    previewAudio.onerror = () => speechEvent(token, 'error');
+    await previewAudio.play();
+  } catch (error) {
+    speechEvent(token, 'missing');
+  }
 }
 
 async function speakPreview(text, rate, token) {

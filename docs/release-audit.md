@@ -1,7 +1,7 @@
 # 1.24 发布前全面检查
 
 检查时间：2026-12-04  
-对象：`D:\技术学习\speak-along`、`dist/speak-along.apk`  
+对象：`D:\技术学习\speak-along`、`dist/speak-along.apk`、`dist/windows/Speak-Along-1.24.0-win64-setup.exe`  
 说明：这是工程/交付审计，不是应用商店或法律合规的最终结论。
 
 ## 1.24 本次修复
@@ -24,7 +24,7 @@
 | --- | --- |
 | 核心功能 | 基本齐全，现有 31 项单元测试和浏览器/响应式/平板检查通过 |
 | 私人/小范围分享 | 可用，适合 sideload 测试 |
-| 公开上架 | **不建议现在直接上架**；签名已解决，仍有隐私、备案、音频授权和商店材料四个前置项 |
+| 公开上架 | **不建议现在直接上架**；Android 签名已解决；Windows 安装包未做商业签名，另有隐私、备案、音频授权和商店材料前置项 |
 | 安全性 | 架构保守、权限很少；release 签名已启用，本地明文草稿和第三方音频授权仍需处理 |
 | 华为平板 | HarmonyOS 2/3/4（兼容 Android）大概率可用；HarmonyOS NEXT 5.x 不能装 APK |
 | 安装包版本 | `dist` 只有 1.24 一个 APK，旧版本没有保留 |
@@ -61,7 +61,7 @@ node tests/medical-platforms.cjs
 
 仍缺/有限制：
 
-- 没有 iOS 版、没有原生 Windows `.exe`；
+- 没有 iOS 原生版；Windows 桌面安装包见 `dist/windows/Speak-Along-1.24.0-win64-setup.exe`（Tauri 2，桌面版 1.24.0），macOS/Linux 没有原生安装包；
 - 没有跨设备同步、账号、导入/导出；
 - 没有多草稿历史，只保留最近一条；
 - 新加的 48 句没有逐句手写 lesson mnemonic；
@@ -93,7 +93,21 @@ node tests/medical-platforms.cjs
 
 ### 版本保留
 
-`dist/` 只有 1.24 一个 APK；1.9–1.23 没有保留。1.22 及更早的 debug 版不能覆盖到 1.24；1.23 起同 release 签名的版本可以覆盖。安装说明已经要求 debug 旧版先卸载，卸载会清掉本机数据。
+`dist/` 的 Android 包只有 1.24 一个 APK；1.9–1.23 没有保留。1.22 及更早的 debug 版不能覆盖到 1.24；1.23 起同 release 签名的版本可以覆盖。安装说明已经要求 debug 旧版先卸载，卸载会清掉本机数据。
+
+### Windows 桌面版 1.24.0
+
+| 项 | 值 |
+| --- | --- |
+| 文件 | `dist/windows/Speak-Along-1.24.0-win64-setup.exe` |
+| 大小 | 92,242,561 字节（87.97 MiB） |
+| 格式 | Windows x64、NSIS、当前用户安装、嵌入 WebView2 Bootstrapper |
+| 技术栈 | Tauri 2.13.1、Rust 1.100.1、WebView2 |
+| SHA-256 | `D6285444AC73D1014135D27B5DAA9B012D45670A82FB667B351F3FA827BBC0C8` |
+| 代码签名 | 未做 Authenticode 商业签名；SmartScreen 可能提示未知发布者 |
+| 数据 | 本机 WebView2 配置目录，与 Android/PWA 分开 |
+
+桌面版实测窗口成功启动、首页/短文页/本地中文翻译通过；构建机受限会话阻止了 SAPI 真实发声，Windows 点读是否出声需要在普通桌面验证。没有在干净机器做完整安装/卸载回归。字段和边界见 [windows-desktop.md](windows-desktop.md)。
 
 ### 签名：正式 release 证书
 

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Speak Along",
+  "version": "1.24.0",
+  "identifier": "com.speakalong.desktop",
+  "build": {
+    "frontendDist": "../../android/assets"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "publisher": "Speak Along",
+    "shortDescription": "英语短文、句库与单词跟读，本地离线运行",
+    "longDescription": "开口练 Windows 桌面版：短文跟读、72 句句库、本地英译中、发音提示和我的词条。",
+    "icon": ["icons/icon.ico"],
+    "windows": {
+      "webviewInstallMode": {
+        "type": "embedBootstrapper"
+      },
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": ["SimpChinese", "English"]
+      }
+    }
+  }
+}
