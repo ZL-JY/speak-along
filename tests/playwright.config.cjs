@@ -11,15 +11,9 @@ module.exports = defineConfig({
   use: {
     ...devices['iPhone 13'],
     browserName: 'webkit',
-    baseURL: 'http://127.0.0.1:4173',
     actionTimeout: 15_000,
     navigationTimeout: 25_000,
     trace: 'retain-on-failure',
     screenshot: 'only-on-failure',
-  },
-  webServer: {
-    command: 'node tools/preview.cjs',
-    cwd: require('node:path').resolve(__dirname, '..'),
-    url: 'http://127.0.0.1:4173/index.html',
   },
 });

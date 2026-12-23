@@ -1,6 +1,29 @@
-const { test, expect } = require('playwright/test');
+const { test: base, expect } = require('playwright/test');
+const { startPreview } = require('../tools/preview.cjs');
 
 const sample = 'The public library opens at nine.';
+
+const test = base.extend({
+  preview: async ({}, use) => {
+    const { server, homeUrl } = await startPreview();
+    // Stop the origin itself so requests made by the service worker also fail.
+    async function disconnect() {
+      if (!server.listening) return;
+      await new Promise(resolve => {
+        server.close(resolve);
+        server.closeAllConnections();
+      });
+    }
+    try {
+      await use({ disconnect, origin: new URL(homeUrl).origin });
+    } finally {
+      await disconnect();
+    }
+  },
+  baseURL: async ({ preview }, use) => {
+    await use(preview.origin);
+  },
+});
 
 async function openCachedPage(page, path) {
   await page.goto(path);
@@ -15,7 +38,7 @@ test.beforeEach(({ page }) => {
   });
 });
 
-test('iPhone-sized layout, install metadata and offline shell', async ({ page, context }) => {
+test('iPhone-sized layout, install metadata and offline shell', async ({ page, preview }) => {
   await openCachedPage(page, '/index.html');
   await expect(page.locator('#sentence-text')).toHaveText('Could you say that again?');
   const fitsScreen = await page.evaluate(() =>
@@ -26,24 +49,26 @@ test('iPhone-sized layout, install metadata and offline shell', async ({ page, c
   const manifest = await (await page.request.get('/manifest.webmanifest')).json();
   expect(manifest.display).toBe('standalone');
   expect(manifest.start_url).toBe('./index.html');
+  console.log('PASS: iPhone-sized layout, PWA metadata and active service worker');
 
-  await context.setOffline(true);
+  await preview.disconnect();
   await page.reload();
   await expect(page.locator('#sentence-text')).toHaveText('Could you say that again?');
   await page.getByRole('link', { name: '短文跟读' }).click();
   await expect(page.getByRole('heading', { name: '短文跟读' })).toBeVisible();
 });
 
-test('local translation, IPA and draft after an offline reopen', async ({ page, context }) => {
+test('local translation, IPA and draft after an offline reopen', async ({ page, context, preview }) => {
   await openCachedPage(page, '/reader.html');
   await page.locator('#reading-input').fill(sample);
   await page.getByRole('button', { name: '生成练习' }).click();
   await expect(page.getByRole('button', { name: 'library', exact: true })).toBeVisible();
-  await page.getByRole('button', { name: '音标', exact: true }).click();
+  await page.locator('button[data-level="advanced"]').click();
   await expect(page.locator('.reading-ipa').first()).toBeVisible();
   await expect(page.locator('#reading-translation')).toContainText('图书馆', { timeout: 75_000 });
+  console.log('PASS: Generated IPA and Chinese translation in WebKit');
 
-  await context.setOffline(true);
+  await preview.disconnect();
   await page.close();
   const reopened = await context.newPage();
   await reopened.goto('/reader.html');
@@ -63,10 +88,11 @@ async function playSample(page) {
   });
 }
 
-test('a previously played lesson can play again offline', async ({ page, context }) => {
+test('a previously played lesson can play again offline', async ({ page, preview }) => {
   await openCachedPage(page, '/index.html');
   await playSample(page);
-  await context.setOffline(true);
+  console.log('PASS: Bundled lesson audio plays with the origin available');
+  await preview.disconnect();
   await page.reload();
   await playSample(page);
 });
