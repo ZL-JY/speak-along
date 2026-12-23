@@ -10,7 +10,7 @@
 - **手机 / 平板 / 桌面**。手机单列加底部导航；平板从 760px 起双栏；桌面从 1024px 起左侧导航，短文页左侧输入、右侧结果。Android 平板使用同一个 APK。
 - **电脑预览 / 安装**。双击 `preview.cmd`，或 `dist\电脑版.cmd`（需要 Node.js 22+），默认打开 `http://127.0.0.1:4173/index.html`；端口被占用时可设置 `SPEAK_PREVIEW_PORT`。也可以用 Edge 或 Chrome 的「安装」把页面装成 PWA；固定端口能让安装后的 PWA 一直使用同一个本地地址。短文输入框支持 Ctrl/Cmd+Enter 生成练习。`dist\安装说明.txt` 里有安卓和电脑两套安装步骤。
 - **Windows 安装**。运行 `dist\windows\Speak-Along-1.24.0-win64-setup.exe`，按提示安装 Windows 10/11 x64 桌面版；不需要 Node.js，不需要单独打开浏览器。安装包未做商业代码签名，SmartScreen 可能提示未知发布者，请先核对 SHA-256；详见 [Windows 桌面版说明](docs/windows-desktop.md)。
-- **iPhone / iPad（PWA）**。共享前端已经补上 iOS 主屏幕元信息和系统音色适配；公网部署和真机验收步骤见 [公网 PWA 部署](docs/pwa-deploy.md)。目前没有公网 URL，也没有原生 iOS 安装包。
+- **iPhone / iPad（PWA）**。共享前端已经补上 iOS 主屏幕元信息和系统音色适配；已部署到 <https://zl-jy.github.io/speak-along/>，公网部署和真机验收步骤见 [公网 PWA 部署](docs/pwa-deploy.md)。没有原生 iOS 安装包。
 - **安卓安装**。把 `dist/speak-along.apk` 传到 Android 8.0 或更新版本的手机或平板，打开文件安装。Windows 电脑不能直接安装 APK，请使用 Windows 安装包或上一项的预览/PWA。短文翻译需要支持 WebAssembly SIMD 的 Android 系统 WebView。建议更新 Android System WebView。
 - **短文练习**。粘贴英文后点「生成练习」。初阶显示英文、近音助记和译文。中阶在提示上方加上同字号美式 IPA，高阶显示英文、美式 IPA 和译文。点单词可听原音、查看每拍的提示和词典里的其他读法。全文、单段和单词都支持 0.8 倍速。
 - **推荐练习**。点「随机新闻」从内置短讯抽取练习，连续两次尽量抽到不同文章。新闻从公开报道改写，原文链接在结果上方；当前是 **2026-12 离线新闻包**（含 2026 年 NASA/ESA 条目）。需要更新时可点「联网刷新最新新闻」：只请求 Spaceflight News API 的公开新闻，不上传短文；请求有 10 秒超时和一次重试，断网时会显示「改用离线新闻」入口。
