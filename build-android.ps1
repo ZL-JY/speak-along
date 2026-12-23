@@ -14,10 +14,12 @@ if (!$SdkRoot) { $SdkRoot = $env:ANDROID_SDK_ROOT }
 if (!$SdkRoot) { $SdkRoot = Join-Path $env:LOCALAPPDATA 'Android/Sdk' }
 if (!$AndroidJar) { $AndroidJar = Join-Path $SdkRoot 'platforms/android-35/android.jar' }
 if (!$BuildTools) { $BuildTools = Join-Path $SdkRoot 'build-tools/35.0.0' }
+$executableSuffix = if ([IO.Path]::DirectorySeparatorChar -eq '\') { '.exe' } else { '' }
 
 function Get-JdkTool([string] $name) {
-    if ($JavaHome) { return (Join-Path $JavaHome "bin/$name.exe") }
-    return (Get-Command "$name.exe" -ErrorAction Stop).Source
+    $executable = "$name$executableSuffix"
+    if ($JavaHome) { return (Join-Path $JavaHome "bin/$executable") }
+    return (Get-Command $executable -ErrorAction Stop).Source
 }
 
 function Run-Tool([string] $file, [string[]] $arguments) {
@@ -28,10 +30,10 @@ function Run-Tool([string] $file, [string[]] $arguments) {
 $java = Get-JdkTool 'java'
 $javac = Get-JdkTool 'javac'
 $keytool = Get-JdkTool 'keytool'
-$aapt2 = Join-Path $BuildTools 'aapt2.exe'
+$aapt2 = Join-Path $BuildTools "aapt2$executableSuffix"
 $d8 = Join-Path $BuildTools 'lib/d8.jar'
 $apksigner = Join-Path $BuildTools 'lib/apksigner.jar'
-$zipalign = Join-Path $BuildTools 'zipalign.exe'
+$zipalign = Join-Path $BuildTools "zipalign$executableSuffix"
 foreach ($file in @($java, $javac, $keytool, $AndroidJar, $aapt2, $d8, $apksigner, $zipalign)) {
     if (!(Test-Path -LiteralPath $file -PathType Leaf)) { throw "Missing required build file: $file" }
 }
@@ -114,7 +116,7 @@ try {
 } finally {
     if (Test-Path -LiteralPath $delivery) { Remove-Item -LiteralPath $delivery -Force }
     $resolvedStage = (Resolve-Path -LiteralPath $stage).ProviderPath
-    $expectedPrefix = $tempRoot + '\speak-apk-'
+    $expectedPrefix = Join-Path $tempRoot 'speak-apk-'
     if ($resolvedStage.StartsWith($expectedPrefix, [StringComparison]::OrdinalIgnoreCase)) {
         Remove-Item -LiteralPath $resolvedStage -Recurse -Force
     }

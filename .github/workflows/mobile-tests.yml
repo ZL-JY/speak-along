@@ -1,0 +1,77 @@
+name: Mobile tests
+
+on:
+  push:
+    branches: [main, 'ci/mobile-tests*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  android:
+    name: Android APK (API 35)
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Build test-signed APK
+        shell: pwsh
+        run: |
+          sdkmanager 'platforms;android-35' 'build-tools;35.0.0'
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          ./build-android.ps1
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Install and test APK offline
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          enable-hw-keyboard: true
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -no-boot-anim -camera-back none
+          script: python3 tests/android-smoke.py dist/speak-along.apk
+      - name: Upload Android diagnostics
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-diagnostics
+          path: build/android-smoke/
+
+  pwa:
+    name: PWA (WebKit, iPhone 13)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Playwright and WebKit
+        run: |
+          npm install --prefix "$RUNNER_TEMP/speak-playwright" --no-save --no-package-lock playwright@1.58.2
+          "$RUNNER_TEMP/speak-playwright/node_modules/.bin/playwright" install --with-deps webkit
+      - name: Test PWA
+        run: |
+          export NODE_PATH="$RUNNER_TEMP/speak-playwright/node_modules"
+          "$NODE_PATH/.bin/playwright" test --config tests/playwright.config.cjs
+      - name: Upload WebKit diagnostics
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: webkit-diagnostics
+          path: build/pwa-test-results/

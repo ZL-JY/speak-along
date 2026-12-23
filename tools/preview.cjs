@@ -9,7 +9,7 @@ const mime = {
   '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8',
   '.json': 'application/json; charset=utf-8', '.dict': 'text/plain; charset=utf-8',
   '.webmanifest': 'application/manifest+json; charset=utf-8',
-  '.wav': 'audio/wav', '.wasm': 'application/wasm', '.onnx': 'application/octet-stream',
+  '.mp3': 'audio/mpeg', '.wav': 'audio/wav', '.wasm': 'application/wasm', '.onnx': 'application/octet-stream',
 };
 
 async function serveVoice(request, response, port) {
