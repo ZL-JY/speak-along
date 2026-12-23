@@ -7,7 +7,8 @@
 - 支持 JSON 生成/复制/导入；合并时同拼写保留 `updatedAt` 较新的版本。
 - 词条只保存在当前设备，不上传；PWA/Android 同一套本地数据逻辑。
 - 新增 Windows 桌面版 1.24.0（Tauri 2 + NSIS）：独立安装包，不需要 Node.js；读取同一套前端资源；提供 WebView2/SAPI 语音回退。安装包暂未做商业代码签名。
-- 准备 iPhone/iPad 用的公网 PWA：补 Apple 主屏幕元信息、180px 图标、iOS 系统音色兜底；增加 GitHub Pages workflow、Cloudflare Pages 导出目录和部署文档。尚未获得公网 URL，也未在 iPhone 真机验收。
+- 准备 iPhone/iPad 用的公网 PWA：补 Apple 主屏幕元信息、180px 图标、iOS 系统音色兜底；增加 GitHub Pages workflow、Cloudflare Pages 导出目录和部署文档。
+- 公网 PWA 已部署：<https://zl-jy.github.io/speak-along/>；GitHub Pages workflow 运行成功，公网页面和 Service Worker 已检查；尚未在 iPhone 真机验收。
 
 ## 1.23 — 2026-12-04
 

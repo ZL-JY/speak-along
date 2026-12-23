@@ -1,16 +1,16 @@
 # 公网 PWA 部署与 iPhone 安装
 
-当前已经准备好静态站点和 GitHub Pages workflow，但**还没有公网 URL**：需要把仓库推送到你的 GitHub，或把 `dist/pwa/` 上传到 Cloudflare Pages。没有 Mac/Xcode，也没有生成 iOS `.ipa`，这是 PWA 路线。
+已部署到 GitHub Pages：**<https://zl-jy.github.io/speak-along/>**。仓库：<https://github.com/ZL-JY/speak-along>。2026-12-23 的 workflow 运行成功；公网页面、静态资源、Service Worker 和 iOS 元信息已从公网地址检查，尚未在 iPhone 真机验收。没有 Mac/Xcode，也没有生成 iOS `.ipa`，这是 PWA 路线。
 
 ## 方式 A：GitHub Pages
 
-1. 把本地仓库推送到你的 GitHub 仓库（仓库需要有 LFS；ONNX 模型通过 LFS 拉取）；
-2. 在 GitHub 仓库的 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**；
+1. 本地仓库已推送到 `ZL-JY/speak-along`（仓库启用 LFS；ONNX 模型通过 LFS 拉取）；
+2. Pages 已启用，source 为 **GitHub Actions**；
 3. 推送 `main` 分支，`.github/workflows/pages.yml` 会：
    - `actions/checkout`（`lfs: true`，拉取 119 MB 模型）；
    - 上传 `android/assets` 为 Pages artifact；
    - 部署到 GitHub Pages；
-4. 在 Actions 运行完成后打开 `https://<用户名>.github.io/<仓库>/`。
+4. 在 Actions 运行完成后打开 <https://zl-jy.github.io/speak-along/>；其他仓库使用时替换为 `https://<用户名>.github.io/<仓库>/`。
 
 说明：
 

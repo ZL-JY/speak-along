@@ -2,6 +2,9 @@
 
 离线英语口语练习 App。短文跟读可粘贴最多 2400 字符的英文，也可以随机练习一则带来源和日期的英文新闻短讯。
 
+**公网 PWA（已部署）**：<https://zl-jy.github.io/speak-along/>  
+仓库：<https://github.com/ZL-JY/speak-along>。iPhone 用 Safari 打开后「分享 → 添加到主屏幕」；还没有 iPhone 真机验收。
+
 ## 开始练习
 
 - **手机 / 平板 / 桌面**。手机单列加底部导航；平板从 760px 起双栏；桌面从 1024px 起左侧导航，短文页左侧输入、右侧结果。Android 平板使用同一个 APK。
