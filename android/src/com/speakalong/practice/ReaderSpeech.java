@@ -13,6 +13,8 @@ import android.webkit.WebView;
 import org.json.JSONObject;
 
 import java.util.Comparator;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Locale;
 import java.util.Set;
 
@@ -24,6 +26,8 @@ public final class ReaderSpeech {
     private boolean available;
     private boolean closed;
     private Runnable pending;
+    private boolean allowOnline;
+    private volatile String diagnosis = "{}";
 
     ReaderSpeech(Activity activity, WebView view) {
         this.activity = activity;
@@ -42,6 +46,7 @@ public final class ReaderSpeech {
                 @Override public void onStop(String id, boolean interrupted) { event(id, "stopped"); }
                 @Override public void onError(String id) { event(id, "error"); }
             });
+            refreshDiagnosis();
         }
         Runnable request = pending;
         pending = null;
@@ -59,8 +64,27 @@ public final class ReaderSpeech {
     }
 
     private void speakOnDevice(String text, float rate, String id) {
-        Voice voice = available ? findVoice() : null;
-        if (voice == null || engine.setVoice(voice) != TextToSpeech.SUCCESS) {
+        if (!available) {
+            refreshDiagnosis();
+            event(id, "missing");
+            return;
+        }
+        Voice voice = findVoice(allowOnline);
+        boolean useDefaultLanguage = false;
+        if (voice == null && allowOnline) {
+            // Some vendor engines expose no Voice objects but still support
+            // setLanguage. Only take this route after the user explicitly
+            // allows online/default speech, because it may use the network.
+            int language = engine.setLanguage(Locale.US);
+            if (language >= TextToSpeech.LANG_AVAILABLE) useDefaultLanguage = true;
+        }
+        if (voice != null && engine.setVoice(voice) != TextToSpeech.SUCCESS) {
+            refreshDiagnosis();
+            event(id, "missing");
+            return;
+        }
+        if (voice == null && !useDefaultLanguage) {
+            refreshDiagnosis();
             event(id, "missing");
             return;
         }
@@ -72,15 +96,85 @@ public final class ReaderSpeech {
         if (engine.speak(text, TextToSpeech.QUEUE_FLUSH, null, id) != TextToSpeech.SUCCESS) event(id, "error");
     }
 
-    private Voice findVoice() {
-        Set<Voice> voices = engine.getVoices();
+    private boolean isUsableEnglish(Voice voice) {
+        Locale locale = voice.getLocale();
+        return "en".equals(locale.getLanguage()) && "US".equals(locale.getCountry())
+                && (voice.getFeatures() == null || !voice.getFeatures().contains(TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED));
+    }
+
+    private Voice pickVoice(boolean network) {
+        Set<Voice> voices;
+        try {
+            voices = engine.getVoices();
+        } catch (RuntimeException error) {
+            return null;
+        }
         if (voices == null) return null;
-        return voices.stream().filter(voice -> {
-            Locale locale = voice.getLocale();
-            return "en".equals(locale.getLanguage()) && "US".equals(locale.getCountry())
-                    && !voice.isNetworkConnectionRequired()
-                    && (voice.getFeatures() == null || !voice.getFeatures().contains(TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED));
-        }).max(Comparator.comparingInt(Voice::getQuality).thenComparingInt(voice -> -voice.getLatency())).orElse(null);
+        List<Voice> candidates = new ArrayList<>();
+        for (Voice voice : voices) {
+            if (isUsableEnglish(voice) && voice.isNetworkConnectionRequired() == network) candidates.add(voice);
+        }
+        return candidates.stream()
+                .max(Comparator.comparingInt(Voice::getQuality).thenComparingInt(voice -> -voice.getLatency()))
+                .orElse(null);
+    }
+
+    private Voice findVoice(boolean includeNetwork) {
+        Voice offline = pickVoice(false);
+        if (offline != null) return offline;
+        return includeNetwork ? pickVoice(true) : null;
+    }
+
+    private void refreshDiagnosis() {
+        JSONObject info = new JSONObject();
+        try {
+            info.put("initialized", initialized);
+            info.put("available", available);
+            if (available) {
+                try { info.put("engine", engine.getDefaultEngine()); } catch (RuntimeException ignored) {}
+                int offline = 0;
+                int network = 0;
+                try {
+                    Set<Voice> voices = engine.getVoices();
+                    if (voices != null) {
+                        for (Voice voice : voices) {
+                            if (!isUsableEnglish(voice)) continue;
+                            if (voice.isNetworkConnectionRequired()) network += 1;
+                            else offline += 1;
+                        }
+                    }
+                } catch (RuntimeException ignored) {}
+                boolean legacy = false;
+                if (offline == 0) {
+                    try {
+                        int language = engine.setLanguage(Locale.US);
+                        if (language >= TextToSpeech.LANG_AVAILABLE) {
+                            Voice selected = engine.getVoice();
+                            if (selected == null) legacy = true;
+                            else if (selected.isNetworkConnectionRequired()) {
+                                if (network == 0) network = 1;
+                            } else if (isUsableEnglish(selected)) {
+                                offline = 1;
+                            }
+                        }
+                    } catch (RuntimeException ignored) {}
+                }
+                info.put("offline", offline);
+                info.put("network", network);
+                info.put("legacy", legacy);
+            }
+        } catch (Exception ignored) {}
+        diagnosis = info.toString();
+    }
+
+    @JavascriptInterface
+    public String diagnose() {
+        return diagnosis;
+    }
+
+    @JavascriptInterface
+    public void setAllowOnline(boolean allow) {
+        view.post(() -> allowOnline = allow);
     }
 
     @JavascriptInterface

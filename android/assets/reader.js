@@ -8,6 +8,9 @@ const lines = byId('reading-lines');
 const translation = byId('reading-translation');
 const speechStatus = byId('speech-status');
 const ttsSettings = byId('tts-settings');
+const ttsOnline = byId('tts-online');
+const ttsOnlineNote = byId('tts-online-note');
+let retrySpeech;
 const levels = Array.from(document.querySelectorAll('[data-level][aria-pressed]'));
 let pronunciationPromise;
 let translationWorker;
@@ -669,6 +672,9 @@ function stopSpeech() {
     if (window.ReaderVoice) window.ReaderVoice.stop();
     else if (window.speechSynthesis) speechSynthesis.cancel();
   }
+  retrySpeech = undefined;
+  if (ttsOnline) ttsOnline.hidden = true;
+  if (ttsOnlineNote) ttsOnlineNote.hidden = true;
   releasePreviewAudio();
   drawPlayback();
 }
@@ -691,15 +697,44 @@ function speechEvent(token, event) {
     speakCurrent();
     return;
   }
+  const retry = event === 'missing'
+    ? { index: playback.index, all: playback.all, word: playback.word }
+    : undefined;
   stopSpeech();
   if (event === 'missing') {
-    showStatus(speechStatus, '本机尚无可用的美国英语离线语音。请在系统语音设置中下载 English (United States) 后重试。');
-    ttsSettings.hidden = !window.ReaderVoice;
+    retrySpeech = retry;
+    showTtsMissing();
   } else if (event === 'error') {
     showStatus(speechStatus, '朗读暂时无法启动，请再试一次。');
   }
 }
 window.readerSpeechEvent = speechEvent;
+
+function showTtsMissing() {
+  ttsSettings.hidden = !window.ReaderVoice;
+  ttsOnline.hidden = true;
+  ttsOnlineNote.hidden = true;
+  if (!window.ReaderVoice) {
+    showStatus(speechStatus, '本机没有可用的英文语音。请检查系统文字转语音设置后重试。');
+    return;
+  }
+  let info = {};
+  try { info = JSON.parse(window.ReaderVoice.diagnose()); } catch (error) { info = {}; }
+  if (info.initialized === false || info.available === false) {
+    showStatus(speechStatus, '系统文字转语音引擎没有启动成功。请安装并启用 Google 语音识别和合成（或系统自带 TTS），设为默认引擎后重试。');
+    return;
+  }
+  const network = Number(info.network) || 0;
+  const legacy = info.legacy === true;
+  if (network > 0 || legacy) {
+    ttsOnline.hidden = false;
+    ttsOnline.textContent = network > 0 ? '使用在线语音（文字会交给语音服务）' : '尝试系统默认英文语音（可能在线）';
+    ttsOnlineNote.hidden = false;
+    showStatus(speechStatus, '本机没有可用的离线美式英语音色。可下载 English (United States) 离线语音，或临时使用系统在线语音。');
+  } else {
+    showStatus(speechStatus, '当前系统语音引擎没有可用的 en-US 音色。请安装并启用 Google 语音识别和合成，并下载 English (United States) 离线语音后重试。');
+  }
+}
 
 function installedBrowserVoice() {
   // iOS Safari exposes system en-US voices with localService=false on some
@@ -829,6 +864,8 @@ function readFrom(index, all, word) {
   stopSpeech();
   showStatus(speechStatus, '');
   ttsSettings.hidden = true;
+  ttsOnline.hidden = true;
+  ttsOnlineNote.hidden = true;
   if (activeWord && activeWord.guide !== word?.guide) activeWord.guide.hidden = true;
   activeWord = word;
   if (word) drawWordGuide(word);
@@ -908,6 +945,17 @@ byId('reading-speed').addEventListener('click', event => {
 });
 byId('retry-translation').addEventListener('click', () => { if (material && !material.news) translate(); });
 ttsSettings.addEventListener('click', () => { if (window.ReaderVoice) window.ReaderVoice.openSettings(); });
+ttsOnline.addEventListener('click', () => {
+  if (!window.ReaderVoice || !retrySpeech) return;
+  const retry = retrySpeech;
+  window.ReaderVoice.setAllowOnline(true);
+  retrySpeech = undefined;
+  ttsOnline.hidden = true;
+  ttsOnlineNote.hidden = true;
+  showStatus(speechStatus, '');
+  playback = retry;
+  speakCurrent();
+});
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) {
     saveCurrentDraft();

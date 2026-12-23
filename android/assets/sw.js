@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE = 'speak-along-1.24';
+const CACHE = 'speak-along-1.25';
 const absolute = path => new URL(path, self.registration.scope).href;
 const SHELL = [
   './index.html', './reader.html',

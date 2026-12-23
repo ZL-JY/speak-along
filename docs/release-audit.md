@@ -1,8 +1,14 @@
-# 1.24 发布前全面检查
+# 1.25 发布前全面检查
 
-检查时间：2026-12-04  
+检查时间：2026-12-23  
 对象：`D:\技术学习\speak-along`、`dist/speak-along.apk`、`dist/windows/Speak-Along-1.24.0-win64-setup.exe`  
 说明：这是工程/交付审计，不是应用商店或法律合规的最终结论。
+
+## 1.25 本次修复
+
+- Android TTS 兼容性：区分引擎未启动、无音色、仅在线音色；新增显式的「使用在线语音 / 系统默认英文语音」按钮，默认仍只使用离线 en-US 音色。
+- 离线音色优先；允许网络/默认音色前必须由用户点击，并明确提示文字会交给系统语音服务。
+- Android 1.25 / versionCode 30；PWA 缓存 `speak-along-1.25`。
 
 ## 1.24 本次修复
 
@@ -27,9 +33,9 @@
 | 公开上架 | **不建议现在直接上架**；Android 签名已解决；Windows 安装包未做商业签名，另有隐私、备案、音频授权和商店材料前置项 |
 | 安全性 | 架构保守、权限很少；release 签名已启用，本地明文草稿和第三方音频授权仍需处理 |
 | 华为平板 | HarmonyOS 2/3/4（兼容 Android）大概率可用；HarmonyOS NEXT 5.x 不能装 APK |
-| 安装包版本 | `dist` 只有 1.24 一个 APK，旧版本没有保留 |
-| 安装包体积 | 89,197,691 字节（85.07 MiB / 89.20 MB） |
-| 公开网址/仓库 | 没有；当前只有本地项目和本地 PWA 预览 |
+| 安装包版本 | `dist` 只有 1.25 一个 APK，旧版本没有保留 |
+| 安装包体积 | 89,201,919 字节（85.07 MiB / 89.20 MB） |
+| 公开网址/仓库 | <https://zl-jy.github.io/speak-along/> · <https://github.com/ZL-JY/speak-along> |
 
 ## 1. 功能检查
 
@@ -77,10 +83,10 @@ node tests/medical-platforms.cjs
 | 项 | 值 |
 | --- | --- |
 | 文件 | `dist/speak-along.apk` |
-| 大小 | 89,197,691 字节 / 85.07 MiB / 89.20 MB |
+| 大小 | 89,201,919 字节 / 85.07 MiB / 89.20 MB |
 | 包名 | `com.speakalong.practice` |
 | versionName | 1.23 |
-| versionCode | 29 |
+| versionCode | 30 |
 | minSdk | 26（Android 8.0） |
 | targetSdk | 35 |
 | 签名 | APK Signature Scheme v2 + v3；v1 未启用 |
@@ -88,13 +94,13 @@ node tests/medical-platforms.cjs
 | debuggable | 否 |
 | 权限 | 仅 `android.permission.INTERNET` |
 | 组件 | 只有 launcher `MainActivity` 导出；没有 service/provider/receiver |
-| SHA-256 | `103E5F0D80F9539FD6B6558EC43806F632DE408D877F005891178F8AE926F463` |
+| SHA-256 | `6FC5096C3D78C180C1F7F2D739D319C183A6DA4991461DCE6C90623D1C6910A8` |
 
 静态判断可安装：Android 8.0+，v2/v3 签名，已对齐，无 native ABI 限制，支持 small/normal/large/xlarge 和 `resizeableActivity`。
 
 ### 版本保留
 
-`dist/` 的 Android 包只有 1.24 一个 APK；1.9–1.23 没有保留。1.22 及更早的 debug 版不能覆盖到 1.24；1.23 起同 release 签名的版本可以覆盖。安装说明已经要求 debug 旧版先卸载，卸载会清掉本机数据。
+`dist/` 的 Android 包只有 1.25 一个 APK；1.9–1.24 没有保留。1.22 及更早的 debug 版不能覆盖到 1.25；1.23 起同 release 签名的版本可以覆盖。安装说明已经要求 debug 旧版先卸载，卸载会清掉本机数据。
 
 ### Windows 桌面版 1.24.0
 
@@ -265,7 +271,7 @@ RSA 4096
 
 | 项 | 字节 | MiB |
 | --- | ---: | ---: |
-| APK | 89,197,691 | 85.07 |
+| APK | 89,201,919 | 85.07 |
 | 翻译模型（7 个文件） | 119,495,650 | 113.96 |
 | 句库音频（216 个 MP3） | 2,436,984 | 2.32 |
 | 其余 assets 顶层文件 | 4,349,770 | 4.15 |

@@ -61,4 +61,4 @@
 - 英译中使用 [Helsinki-NLP OPUS-MT 英译中](https://huggingface.co/Helsinki-NLP/opus-mt-en-zh) 的 [Xenova ONNX 量化版本](https://huggingface.co/Xenova/opus-mt-en-zh/tree/046f55aec303cdee3e0318604406d4df20f1e8ea)，由 [Transformers.js](https://github.com/huggingface/transformers.js) 及 [ONNX Runtime](https://onnxruntime.ai/) 在本机执行。
 - 外部医学词表来自 [team-telnyx/medical-pronunciation-dictionary](https://github.com/team-telnyx/medical-pronunciation-dictionary)，数据许可 CC BY 4.0；本项目过滤 acronym/CMU 已知词、把 IPA 转成 ARPAbet，并拆成 300 条评测 + 328 条随包补表。外部数据由 LLM 生成，未经临床审校。
 - 许可证位于 `android/assets/licenses/`。新闻来源与日期保存在 `android/assets/reading-news.js`。
-- PWA 入口是 `android/assets/manifest.webmanifest` 和 `sw.js`；图标在 `android/assets/icons/`，为项目自行生成。缓存名是 `speak-along-1.24`，改动页面或词典后要同步更新缓存名。桌面、平板和 PWA 的布局说明见 [platforms.md](docs/platforms.md)。
+- PWA 入口是 `android/assets/manifest.webmanifest` 和 `sw.js`；图标在 `android/assets/icons/`，为项目自行生成。缓存名是 `speak-along-1.25`，改动页面或词典后要同步更新缓存名。桌面、平板和 PWA 的布局说明见 [platforms.md](docs/platforms.md)。
