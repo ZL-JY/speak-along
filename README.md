@@ -5,6 +5,32 @@
 **公网 PWA（已部署）**：<https://zl-jy.github.io/speak-along/>  
 仓库：<https://github.com/ZL-JY/speak-along>。iPhone 用 Safari 打开后「分享 → 添加到主屏幕」；还没有 iPhone 真机验收。
 
+[![Mobile tests](https://github.com/ZL-JY/speak-along/actions/workflows/mobile-tests.yml/badge.svg?branch=main)](https://github.com/ZL-JY/speak-along/actions/workflows/mobile-tests.yml)
+
+## 项目状态（先看这里）
+
+这是一个**个人维护的本地优先英语跟读项目**，不是应用商店上架版本，也不是完整商业产品。
+
+| 端 | 当前状态 | 入口 |
+| --- | --- | --- |
+| 公网 PWA | **1.25，可用**；iPhone/iPad 用 Safari 添加到主屏幕 | <https://zl-jy.github.io/speak-along/> |
+| Android | **1.25 / versionCode 30**；release 签名 APK 由本地 `dist/speak-along.apk` 提供 | 本仓库源码 + 本地构建；当前未挂 GitHub Releases |
+| Windows | **1.24.0**；Tauri 2 + NSIS 安装包由本地 `dist/windows/` 提供 | `desktop/` + 本地构建；未做商业代码签名 |
+| macOS / Linux | 没有原生安装包；可用浏览器/PWA | — |
+| 原生 iOS / App Store | 没有 `.ipa`、TestFlight 或 App Store 条目 | iPhone 走公网 PWA |
+
+**重要边界**：PWA 已上线；Android/Windows 安装包尚未作为 GitHub Release 附件发布，`dist/` 被 `.gitignore` 排除。仅克隆仓库不能直接得到这两个安装包。仓库目前也**没有根 `LICENSE`**（公开可见不等于授予开源许可）；第三方数据/音频许可见 `android/assets/licenses/` 与下方“本地资源”。
+
+## 快速开始
+
+- **只想使用**：iPhone/iPad 用 Safari 打开 <https://zl-jy.github.io/speak-along/> → 分享 → 添加到主屏幕。首次短文翻译会下载约 119 MB 模型，建议 Wi-Fi。
+- **开发/测试**：安装 Node.js 22+、Edge 或 Chrome；`node tests/reading-check.cjs`（31 项核心测试）；`node tests/browser-check.cjs --reader`；测试说明见[修改和构建](#修改和构建)。
+- **复现 Android**：按“修改和构建”安装 JDK 17、Android SDK Platform 35、Build Tools 35.0.0 后运行 `build-android.ps1`；Windows 桌面版见 [desktop/README.md](desktop/README.md)。
+
+### 目录
+
+[项目状态](#项目状态先看这里) · [开始练习](#开始练习) · [近音提示怎么读](#近音提示怎么读) · [修改和构建](#修改和构建) · [仓库结构](#仓库结构) · [本地资源](#本地资源) · [许可证说明](#许可证说明)
+
 ## 开始练习
 
 - **手机 / 平板 / 桌面**。手机单列加底部导航；平板从 760px 起双栏；桌面从 1024px 起左侧导航，短文页左侧输入、右侧结果。Android 平板使用同一个 APK。
@@ -52,6 +78,24 @@
 
 运行 `node --test tests/reading-check.cjs` 验证分句、音节切分、语境选读、中文近音、音标和推荐逻辑。`node --test` 会把测试文件放进子进程；如果当前终端限制了子进程管道，可直接运行 `node tests/reading-check.cjs`。运行 `node ./tools/pronunciation-audit.cjs` 检查全词典是否每一拍都有中文近音、结构是否漏音，并用 `--write` 更新 [中文近音覆盖审计](docs/pronunciation-coverage.md)。运行 `node ./tests/browser-check.cjs --reader` 验证短文预览、刷新恢复草稿和实际本机翻译；设置 `SPEAK_ONLINE=1` 可额外验证在线新闻刷新。运行 `node ./tests/browser-check.cjs` 验证示例句库。运行 `node ./tests/responsive-check.cjs` 验证 390/820/1024/1440 四档布局、PWA manifest 和 service worker；运行 `node ./tests/medical-platforms.cjs` 验证医学/生信/多邻域/技术/通用段落在平板和桌面上每个词都有 IPA 和中文近音；运行 `node ./tools/evaluate-oov.cjs --write` 更新医学 300 条基线，运行 `node ./tools/evaluate-oov.cjs --bio --write` 更新生信 40 条基线；运行 `node ./tools/review-bio.cjs`、`node ./tools/review-domain.cjs`、`node ./tools/review-tech.cjs` 和 `node ./tools/review-openepd.cjs` 更新审校表。浏览器测试使用 Node.js 22 或更新版本和 Edge，可通过 `SPEAK_BROWSER` 指定 Chrome 的可执行文件路径。
 
+## 仓库结构
+
+```text
+android/                  Android 原生壳（Java）与共享前端
+  assets/                 文章/句库 UI、词典、新闻、翻译模型、音频、图标
+  src/                    MainActivity、ReaderSpeech（系统 TTS）
+desktop/                  Windows Tauri 2 工程（src-tauri、图标、Cargo.lock）
+android/assets/models/    OPUS-MT en-zh 量化 ONNX 模型（Git LFS）
+android/assets/audio/     216 个句库 MP3
+docs/                     平台、隐私、审计、发音、部署、评测说明
+tests/                    核心单元/浏览器/响应式/医学/移动端测试
+tools/                    构建、预览、PWA 导出、音频压缩、词典评测脚本
+data/                     词表、评测集、来源与审校数据
+.github/workflows/        pages.yml（公网 PWA）与 mobile-tests.yml（Android/WebKit）
+```
+
+当前 `main` 的验证来源：`mobile-tests` workflow（Android API 35 模拟器 + WebKit iPhone 13 配置）和本地 31 项核心测试。上传的测试运行示例：[Mobile tests #51280621588](https://github.com/ZL-JY/speak-along/actions/runs/51280621588)。
+
 ## 本地资源
 
 - 发音词典使用 [CMU Pronouncing Dictionary](https://github.com/cmusphinx/cmudict)。
@@ -62,3 +106,7 @@
 - 外部医学词表来自 [team-telnyx/medical-pronunciation-dictionary](https://github.com/team-telnyx/medical-pronunciation-dictionary)，数据许可 CC BY 4.0；本项目过滤 acronym/CMU 已知词、把 IPA 转成 ARPAbet，并拆成 300 条评测 + 328 条随包补表。外部数据由 LLM 生成，未经临床审校。
 - 许可证位于 `android/assets/licenses/`。新闻来源与日期保存在 `android/assets/reading-news.js`。
 - PWA 入口是 `android/assets/manifest.webmanifest` 和 `sw.js`；图标在 `android/assets/icons/`，为项目自行生成。缓存名是 `speak-along-1.25`，改动页面或词典后要同步更新缓存名。桌面、平板和 PWA 的布局说明见 [platforms.md](docs/platforms.md)。
+
+## 许可证说明
+
+仓库目前没有根 `LICENSE` 文件，因此代码版权归项目作者，默认并非开源许可；如果要公开协作或再分发代码，需要先添加明确的代码许可证（例如 MIT 或 Apache-2.0）。第三方词典、模型、外部词表和 Windows/Android 音频各有自己的许可/注意事项，不能把根代码许可证理解为覆盖了这些内容；公开分发前请查看 [release-audit.md](docs/release-audit.md)、`android/assets/licenses/` 和 [privacy.md](docs/privacy.md)。
