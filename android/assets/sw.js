@@ -11,7 +11,7 @@ const SHELL = [
   './chinese-near-sound.js', './phonetic-guide.js',
   './pronunciation-readings.json', './mandarin-syllables.json', './cmudict.dict',
   './manifest.webmanifest', './pwa.js',
-  './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
+  './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
 ].map(absolute);
 
 self.addEventListener('install', event => {

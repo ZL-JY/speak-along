@@ -62,6 +62,7 @@ node tests/medical-platforms.cjs
 仍缺/有限制：
 
 - 没有 iOS 原生版；Windows 桌面安装包见 `dist/windows/Speak-Along-1.24.0-win64-setup.exe`（Tauri 2，桌面版 1.24.0），macOS/Linux 没有原生安装包；
+- iOS 走公网 PWA 路线：已准备 Apple 主屏幕元信息、180px 图标、iOS 系统音色适配、GitHub Pages workflow 和 `dist/pwa` 导出目录；没有公网 URL，没有 iPhone 真机测试；
 - 没有跨设备同步、账号、导入/导出；
 - 没有多草稿历史，只保留最近一条；
 - 新加的 48 句没有逐句手写 lesson mnemonic；

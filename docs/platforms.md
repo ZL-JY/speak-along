@@ -2,6 +2,10 @@
 
 开口练的界面是同一套 HTML/CSS/JS，按窗口宽度切换布局；Android App、平板和桌面 PWA 共用同一份前端资源。
 
+## iPhone / iPad
+
+没有原生 iOS 安装包。共享前端已准备成公网 PWA：Safari 打开 HTTPS 地址后「分享 → 添加到主屏幕」即可。需要先由 GitHub Pages 或 Cloudflare Pages 提供公网地址；部署和真机验收步骤见 [公网 PWA 部署](pwa-deploy.md)。目前没有公网 URL，也没有 iPhone 真机结果。
+
 ## 三档布局
 
 | 宽度 | 首页 | 短文跟读 |

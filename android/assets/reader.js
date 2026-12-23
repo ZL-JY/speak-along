@@ -702,7 +702,12 @@ function speechEvent(token, event) {
 window.readerSpeechEvent = speechEvent;
 
 function installedBrowserVoice() {
-  const find = () => speechSynthesis.getVoices().filter(voice => voice.localService && voice.lang.replace('_', '-').toLowerCase() === 'en-us')
+  // iOS Safari exposes system en-US voices with localService=false on some
+  // versions. Android keeps the stricter local-only filter so its reader
+  // never silently switches to a network voice.
+  const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent)
+    || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const find = () => speechSynthesis.getVoices().filter(voice => (voice.localService || isIOS) && voice.lang.replace('_', '-').toLowerCase() === 'en-us')
     .sort((first, second) => Number(/natural|enhanced/i.test(second.name)) - Number(/natural|enhanced/i.test(first.name)))[0];
   const voice = find();
   if (voice) return Promise.resolve(voice);
@@ -911,6 +916,10 @@ document.addEventListener('visibilitychange', () => {
 });
 window.addEventListener('pagehide', () => { saveCurrentDraft(); stopSpeech(); });
 window.addEventListener('speak-app-paused', stopSpeech);
+// Safari can populate speechSynthesis voices lazily. Ask early so an iOS
+// home-screen tap can speak from the same user gesture without waiting for
+// voiceschanged.
+if (!window.ReaderVoice && window.speechSynthesis) window.speechSynthesis.getVoices();
 loadMyWords();
 setLevel('beginner');
 updateCount();
