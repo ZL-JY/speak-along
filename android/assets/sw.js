@@ -1,5 +1,6 @@
 'use strict';
 
+// 1.25: iOS Safari synchronous speech path.
 const CACHE = 'speak-along-1.25';
 const absolute = path => new URL(path, self.registration.scope).href;
 

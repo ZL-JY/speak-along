@@ -1,6 +1,8 @@
 'use strict';
 
 const byId = id => document.getElementById(id);
+const isIOSDevice = /iPad|iPhone|iPod/.test(navigator.userAgent)
+  || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 const form = byId('reading-form');
 const input = byId('reading-input');
 const result = byId('reading-result');
@@ -740,10 +742,7 @@ function installedBrowserVoice() {
   // iOS Safari exposes system en-US voices with localService=false on some
   // versions. Android keeps the stricter local-only filter so its reader
   // never silently switches to a network voice.
-  const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent)
-    || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  const find = () => speechSynthesis.getVoices().filter(voice => (voice.localService || isIOS) && voice.lang.replace('_', '-').toLowerCase() === 'en-us')
-    .sort((first, second) => Number(/natural|enhanced/i.test(second.name)) - Number(/natural|enhanced/i.test(first.name)))[0];
+  const find = () => bestBrowserVoice();
   const voice = find();
   if (voice) return Promise.resolve(voice);
   return new Promise(resolve => {
@@ -755,6 +754,24 @@ function installedBrowserVoice() {
       resolve(find());
     }
   });
+}
+
+function bestBrowserVoice() {
+  if (!window.speechSynthesis) return undefined;
+  return speechSynthesis.getVoices()
+    .filter(voice => (voice.localService || isIOSDevice)
+      && voice.lang.replace('_', '-').toLowerCase() === 'en-us')
+    .sort((first, second) => Number(/natural|enhanced/i.test(second.name)) - Number(/natural|enhanced/i.test(first.name)))[0];
+}
+
+function speakUtterance(text, rate, token, voice) {
+  utterance = new SpeechSynthesisUtterance(text);
+  utterance.lang = 'en-US';
+  if (voice) utterance.voice = voice;
+  utterance.rate = rate;
+  utterance.onend = () => speechEvent(token, 'done');
+  utterance.onerror = () => speechEvent(token, 'error');
+  speechSynthesis.speak(utterance);
 }
 
 async function speakCurrent() {
@@ -769,6 +786,18 @@ async function speakCurrent() {
     window.ReaderVoice.speak(text, rate, token);
     return;
   }
+  // iOS Safari only allows speechSynthesis.speak during the original user
+  // gesture. Do not await voice discovery here: on a first tap the voice list
+  // may still be loading, and an await would lose the activation. Use the
+  // currently known voice (or the system default) synchronously instead.
+  if (isIOSDevice && window.speechSynthesis) {
+    try {
+      speakUtterance(text, rate, token, bestBrowserVoice());
+    } catch (error) {
+      speechEvent(token, 'error');
+    }
+    return;
+  }
   const voice = window.speechSynthesis ? await installedBrowserVoice() : undefined;
   if (!playback || playback.token !== token) return;
   if (!voice) {
@@ -777,13 +806,7 @@ async function speakCurrent() {
     else speechEvent(token, 'missing');
     return;
   }
-  utterance = new SpeechSynthesisUtterance(text);
-  utterance.lang = 'en-US';
-  utterance.voice = voice;
-  utterance.rate = rate;
-  utterance.onend = () => speechEvent(token, 'done');
-  utterance.onerror = () => speechEvent(token, 'error');
-  speechSynthesis.speak(utterance);
+  speakUtterance(text, rate, token, voice);
 }
 
 async function speakTauri(text, rate, token) {
@@ -967,7 +990,10 @@ window.addEventListener('speak-app-paused', stopSpeech);
 // Safari can populate speechSynthesis voices lazily. Ask early so an iOS
 // home-screen tap can speak from the same user gesture without waiting for
 // voiceschanged.
-if (!window.ReaderVoice && window.speechSynthesis) window.speechSynthesis.getVoices();
+if (!window.ReaderVoice && window.speechSynthesis) {
+  speechSynthesis.getVoices();
+  speechSynthesis.addEventListener('voiceschanged', () => speechSynthesis.getVoices());
+}
 loadMyWords();
 setLevel('beginner');
 updateCount();

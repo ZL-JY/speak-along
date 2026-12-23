@@ -7,6 +7,7 @@
 - 保持原有隐私边界：不点击在线按钮就不会使用网络 TTS。
 - Android 1.25 / versionCode 30；PWA 缓存 `speak-along-1.25`，公网 PWA 同步更新。
 - PWA Service Worker 修复：缓存翻译 worker 请求；216 个句库 MP3 预缓存，并对音频 Range 请求返回 206 分片，离线翻译和离线重播均可工作。
+- iPhone Safari：朗读改为在点击的同一用户手势内同步调用 `speechSynthesis.speak`，不再等待音色列举；语音列表仍提前预热，并使用系统 en-US 音色或默认音色。
 
 ## 1.24 — 2026-12-04
 
