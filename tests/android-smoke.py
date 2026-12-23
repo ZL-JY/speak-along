@@ -61,8 +61,22 @@ def has_label(text):
 
 
 def tap(node):
-    left, top, right, bottom = map(int, re.findall(r"\d+", node.get("bounds", "")))
+    bounds = list(map(int, re.findall(r"\d+", node.get("bounds", ""))))
+    if len(bounds) != 4:
+        raise AssertionError(f"Node has no usable bounds: {node.get('bounds')}")
+    left, top, right, bottom = bounds
+    if right <= left or bottom <= top:
+        raise AssertionError(f"Refusing to tap a clipped/off-screen node: {node.get('bounds')}")
     shell("input", "tap", str((left + right) // 2), str((top + bottom) // 2))
+
+
+def scroll_to_top():
+    # The restored draft reopens at the previous reading position. UI
+    # Automation still exposes clipped header links there, so scroll the
+    # WebView back to the top before tapping the "示例句库" link.
+    for _ in range(3):
+        shell("input", "swipe", "540", "600", "540", "1900", "250")
+    time.sleep(0.5)
 
 
 def start():
@@ -105,6 +119,7 @@ def run(apk):
     wait_for("restored draft", lambda node: node.get("class") == "android.widget.EditText"
              and SAMPLE in labels(node))
     print("PASS: Personal draft restored after a cold reopen in airplane mode")
+    scroll_to_top()
     tap(wait_for("example library link", has_label("示例句库")))
     wait_for("bundled lesson", has_label("Could you say that again?"))
     print("PASS: Bundled sentence library opens in airplane mode")
