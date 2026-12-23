@@ -15,7 +15,8 @@ SAMPLE = "The public library opens at nine."
 def adb(*args, timeout=30):
     result = subprocess.run(["adb", *args], capture_output=True, timeout=timeout)
     if result.returncode:
-        raise RuntimeError(f"adb {' '.join(args)} failed: {result.stderr.decode(errors='replace')}")
+        output = (result.stdout + result.stderr).decode("utf-8", errors="replace").strip()
+        raise RuntimeError(f"adb {' '.join(args)} exited {result.returncode}: {output}")
     return result.stdout
 
 
@@ -36,8 +37,14 @@ def labels(node):
 
 def wait_for(description, predicate, timeout=35):
     deadline = time.monotonic() + timeout
+    last_dump_error = None
     while time.monotonic() < deadline:
-        nodes = ui_nodes()
+        try:
+            nodes = ui_nodes()
+        except (RuntimeError, ET.ParseError, subprocess.TimeoutExpired) as error:
+            last_dump_error = error
+            time.sleep(1)
+            continue
         match = next((node for node in nodes if predicate(node)), None)
         if match is not None:
             return match
@@ -46,7 +53,7 @@ def wait_for(description, predicate, timeout=35):
         if failures:
             raise AssertionError(f"{description}: {' / '.join(failures)}")
         time.sleep(0.5)
-    raise AssertionError(f"Timed out waiting for {description}; see last-ui.xml")
+    raise AssertionError(f"Timed out waiting for {description}; see last-ui.xml") from last_dump_error
 
 
 def has_label(text):

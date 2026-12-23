@@ -4,7 +4,8 @@ const sample = 'The public library opens at nine.';
 
 async function openCachedPage(page, path) {
   await page.goto(path);
-  await page.waitForFunction(() => navigator.serviceWorker.controller?.scriptURL.endsWith('/sw.js'));
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.scriptURL.endsWith('/sw.js'),
+    undefined, { timeout: 25_000 });
 }
 
 test.beforeEach(({ page }) => {
