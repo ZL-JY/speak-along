@@ -42,6 +42,14 @@ let customReadings = {};
 let myWordsEditing = '';
 let lastRender;
 const myWordsKey = 'speak-along-my-words-v1';
+const recordingPractice = window.RecordingPractice?.mount(byId('recording-practice'), {
+  playReference(selected) {
+    stopSpeech();
+    if (selected === 'all') readFrom(0, true);
+    else readFrom(selected, false);
+  },
+  stopReference: stopSpeech,
+});
 
 function updateCount() {
   byId('reading-count').textContent = `${input.value.length} / 2400 字符 · 我的短文草稿自动保存在本机`;
@@ -127,6 +135,7 @@ function clearDraft() {
   generation += 1;
   stopSpeech();
   material = undefined;
+  recordingPractice?.setTargets([]);
   lines.textContent = '';
   translation.textContent = '';
   result.hidden = true;
@@ -609,6 +618,7 @@ async function showOnlineNews() {
 
 async function showMaterial(text, news) {
   stopSpeech();
+  recordingPractice?.suspend();
   const request = ++generation;
   if (translationWorker) translationWorker.postMessage({ id: request });
   showStatus(byId('reading-feedback'), '正在生成发音提示…');
@@ -628,6 +638,12 @@ async function showMaterial(text, news) {
       if (window.ReaderVoice) source.firstElementChild.removeAttribute('target');
     }
     renderLines(dictionary, references, guideForWord);
+    recordingPractice?.setTargets([
+      ...material.sentences.map((text, index) => ({
+        id: index, label: '第 ' + (index + 1) + ' 段', text,
+      })),
+      { id: 'all', label: '全文', text: material.sentences.join(' ') },
+    ]);
     showStatus(byId('reading-feedback'), '');
     showStatus(speechStatus, '');
     ttsSettings.hidden = true;
@@ -882,7 +898,7 @@ function drawWordGuide(word) {
 }
 
 function readFrom(index, all, word) {
-  if (!material) return;
+  if (!material || recordingPractice?.allowReference() === false) return;
   const stop = playback && playback.word === word && playback.all === all && (all || playback.index === index);
   stopSpeech();
   showStatus(speechStatus, '');

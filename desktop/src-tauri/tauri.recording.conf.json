@@ -1,0 +1,8 @@
+{
+  "productName": "Speak Along Recording",
+  "identifier": "com.speakalong.desktop.recording",
+  "bundle": {
+    "shortDescription": "开口练 Windows 录音版",
+    "longDescription": "开口练 Windows 录音版，支持本机录音和示范音频 A/B 对比。"
+  }
+}

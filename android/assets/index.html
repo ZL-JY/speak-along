@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f8f7f1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' file:; style-src 'self' file:; media-src 'self' file:; img-src 'self'; connect-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' file:; style-src 'self' file:; media-src 'self' file: blob:; img-src 'self'; connect-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'">
   <title>开口练</title>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon-192.png">
@@ -18,6 +18,7 @@
   <script src="lessons.js" defer></script>
   <script src="pronunciation-mnemonics.js" defer></script>
   <script src="pwa.js" defer></script>
+  <script src="recording-practice.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body class="library-page">
@@ -76,6 +77,10 @@
               <div id="segments" class="segments"></div>
               <p id="guide-status" class="guide-status" role="status" hidden></p>
             </section>
+
+            <details id="recording-practice" class="recording-practice">
+              <summary>录音对比</summary>
+            </details>
 
             <div id="lesson-mnemonics" class="hint" hidden>
               <button id="hint-toggle" type="button" aria-controls="hint-details" aria-expanded="false">

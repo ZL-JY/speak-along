@@ -4,7 +4,8 @@
   "version": "1.24.0",
   "scripts": {
     "tauri": "tauri",
-    "build": "tauri build --bundles nsis"
+    "build": "tauri build --bundles nsis",
+    "build:recording": "tauri build --bundles nsis --config src-tauri/tauri.recording.conf.json"
   },
   "devDependencies": {
     "@tauri-apps/cli": "^2.0.0"

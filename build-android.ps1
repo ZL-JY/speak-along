@@ -6,7 +6,9 @@ param(
     [string] $ReleaseKeystore,
     [string] $ReleaseStorePass = $env:SPEAK_RELEASE_STORE_PASS,
     [string] $ReleaseKeyAlias = 'speakalong',
-    [string] $ReleaseKeyPass = $env:SPEAK_RELEASE_KEY_PASS
+    [string] $ReleaseKeyPass = $env:SPEAK_RELEASE_KEY_PASS,
+    [switch] $WithRecording,
+    [string] $OutputDirectory = (Join-Path $PSScriptRoot 'dist')
 )
 
 $ErrorActionPreference = 'Stop'
@@ -39,7 +41,7 @@ foreach ($file in @($java, $javac, $keytool, $AndroidJar, $aapt2, $d8, $apksigne
 }
 
 $build = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot 'build'))
-$dist = Join-Path $PSScriptRoot 'dist'
+$dist = [IO.Path]::GetFullPath($OutputDirectory)
 $tempRoot = (Resolve-Path -LiteralPath ([IO.Path]::GetTempPath())).ProviderPath.TrimEnd('\')
 $stage = Join-Path $tempRoot ('speak-apk-' + [guid]::NewGuid().ToString('N').Substring(0, 12))
 $project = Join-Path $stage 'android'
@@ -51,6 +53,27 @@ $delivery = Join-Path $dist ((Split-Path $stage -Leaf) + '.apk')
 try {
     # AAPT2 on Windows fails to open some paths containing non-ASCII letters.
     Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'android') -Destination $project -Recurse
+    $manifestPath = Join-Path $project 'AndroidManifest.xml'
+    if ($WithRecording) {
+        [xml] $manifest = Get-Content -LiteralPath $manifestPath -Raw -Encoding utf8
+        $androidNamespace = 'http://schemas.android.com/apk/res/android'
+        $manifest.DocumentElement.SetAttribute('package', 'com.speakalong.practice.recording')
+        $application = $manifest.DocumentElement.SelectSingleNode('application')
+        $application.SetAttribute('label', $androidNamespace, '开口练 · 录音版') | Out-Null
+        $activity = $application.SelectSingleNode('activity')
+        $activity.SetAttribute('name', $androidNamespace, 'com.speakalong.practice.MainActivity') | Out-Null
+        # Chromium WebView needs both permissions to open an audio input.
+        foreach ($permissionName in @('android.permission.RECORD_AUDIO', 'android.permission.MODIFY_AUDIO_SETTINGS')) {
+            $permission = $manifest.CreateElement('uses-permission')
+            $permission.SetAttribute('name', $androidNamespace, $permissionName) | Out-Null
+            $manifest.DocumentElement.InsertBefore($permission, $application) | Out-Null
+        }
+        $feature = $manifest.CreateElement('uses-feature')
+        $feature.SetAttribute('name', $androidNamespace, 'android.hardware.microphone') | Out-Null
+        $feature.SetAttribute('required', $androidNamespace, 'false') | Out-Null
+        $manifest.DocumentElement.InsertBefore($feature, $application) | Out-Null
+        $manifest.Save($manifestPath)
+    }
     $resources = Join-Path $stage 'resources.zip'
     $raw = Join-Path $stage 'raw.apk'
     $aligned = Join-Path $stage 'aligned.apk'
@@ -67,7 +90,8 @@ try {
         $keyAlias = $ReleaseKeyAlias
         $keyPass = if ($ReleaseKeyPass) { $ReleaseKeyPass } else { $ReleaseStorePass }
     }
-    $output = Join-Path $dist 'speak-along.apk'
+    $apkName = if ($WithRecording) { 'speak-along-recording.apk' } else { 'speak-along.apk' }
+    $output = Join-Path $dist $apkName
 
     if (!$ReleaseKeystore -and !(Test-Path -LiteralPath $keystore)) {
         Run-Tool $keytool @('-genkeypair', '-keystore', $keystore, '-storetype', 'PKCS12',
@@ -77,7 +101,7 @@ try {
 
     Run-Tool $aapt2 @('compile', '--dir', (Join-Path $project 'res'), '-o', $resources)
     Run-Tool $aapt2 @('link', '-o', $raw, '-I', $AndroidJar,
-        '--manifest', (Join-Path $project 'AndroidManifest.xml'), '-A', (Join-Path $project 'assets'), $resources)
+        '--manifest', $manifestPath, '-A', (Join-Path $project 'assets'), $resources)
 
     $sources = Get-ChildItem -LiteralPath (Join-Path $project 'src') -Filter '*.java' -File -Recurse
     Run-Tool $javac (@('-encoding', 'UTF-8', '--release', '8', '-classpath', $AndroidJar, '-d', $classes) + @($sources.FullName))

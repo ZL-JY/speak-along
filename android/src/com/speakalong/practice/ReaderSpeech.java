@@ -22,6 +22,7 @@ public final class ReaderSpeech {
     private final Activity activity;
     private final WebView view;
     private final TextToSpeech engine;
+    private final boolean recordingEnabled;
     private boolean initialized;
     private boolean available;
     private boolean closed;
@@ -29,11 +30,15 @@ public final class ReaderSpeech {
     private boolean allowOnline;
     private volatile String diagnosis = "{}";
 
-    ReaderSpeech(Activity activity, WebView view) {
+    ReaderSpeech(Activity activity, WebView view, boolean recordingEnabled) {
         this.activity = activity;
         this.view = view;
+        this.recordingEnabled = recordingEnabled;
         engine = new TextToSpeech(activity, status -> view.post(() -> initialize(status)));
     }
+
+    @JavascriptInterface
+    public boolean recordingEnabled() { return recordingEnabled; }
 
     private void initialize(int status) {
         if (closed) return;

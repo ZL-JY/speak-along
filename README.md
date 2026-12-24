@@ -5,32 +5,6 @@
 **公网 PWA（已部署）**：<https://zl-jy.github.io/speak-along/>  
 仓库：<https://github.com/ZL-JY/speak-along>。iPhone 用 Safari 打开后「分享 → 添加到主屏幕」；还没有 iPhone 真机验收。
 
-[![Mobile tests](https://github.com/ZL-JY/speak-along/actions/workflows/mobile-tests.yml/badge.svg?branch=main)](https://github.com/ZL-JY/speak-along/actions/workflows/mobile-tests.yml)
-
-## 项目状态（先看这里）
-
-这是一个**个人维护的本地优先英语跟读项目**，不是应用商店上架版本，也不是完整商业产品。
-
-| 端 | 当前状态 | 入口 |
-| --- | --- | --- |
-| 公网 PWA | **1.25，可用**；iPhone/iPad 用 Safari 添加到主屏幕 | <https://zl-jy.github.io/speak-along/> |
-| Android | **1.25 / versionCode 30**；release 签名 APK 由本地 `dist/speak-along.apk` 提供 | 本仓库源码 + 本地构建；当前未挂 GitHub Releases |
-| Windows | **1.24.0**；Tauri 2 + NSIS 安装包由本地 `dist/windows/` 提供 | `desktop/` + 本地构建；未做商业代码签名 |
-| macOS / Linux | 没有原生安装包；可用浏览器/PWA | — |
-| 原生 iOS / App Store | 没有 `.ipa`、TestFlight 或 App Store 条目 | iPhone 走公网 PWA |
-
-**重要边界**：PWA 已上线；Android/Windows 安装包尚未作为 GitHub Release 附件发布，`dist/` 被 `.gitignore` 排除。仅克隆仓库不能直接得到这两个安装包。代码采用 MIT License（见 [LICENSE](LICENSE)）；第三方数据、模型和音频不自动纳入该许可，见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
-
-## 快速开始
-
-- **只想使用**：iPhone/iPad 用 Safari 打开 <https://zl-jy.github.io/speak-along/> → 分享 → 添加到主屏幕。首次短文翻译会下载约 119 MB 模型，建议 Wi-Fi。
-- **开发/测试**：安装 Node.js 22+、Edge 或 Chrome；`node tests/reading-check.cjs`（31 项核心测试）；`node tests/browser-check.cjs --reader`；测试说明见[修改和构建](#修改和构建)。
-- **复现 Android**：按“修改和构建”安装 JDK 17、Android SDK Platform 35、Build Tools 35.0.0 后运行 `build-android.ps1`；Windows 桌面版见 [desktop/README.md](desktop/README.md)。
-
-### 目录
-
-[项目状态](#项目状态先看这里) · [开始练习](#开始练习) · [近音提示怎么读](#近音提示怎么读) · [修改和构建](#修改和构建) · [仓库结构](#仓库结构) · [本地资源](#本地资源) · [许可证说明](#许可证说明)
-
 ## 开始练习
 
 - **手机 / 平板 / 桌面**。手机单列加底部导航；平板从 760px 起双栏；桌面从 1024px 起左侧导航，短文页左侧输入、右侧结果。Android 平板使用同一个 APK。
@@ -41,6 +15,7 @@
 - **短文练习**。粘贴英文后点「生成练习」。初阶显示英文、近音助记和译文。中阶在提示上方加上同字号美式 IPA，高阶显示英文、美式 IPA 和译文。点单词可听原音、查看每拍的提示和词典里的其他读法。全文、单段和单词都支持 0.8 倍速。
 - **推荐练习**。点「随机新闻」从内置短讯抽取练习，连续两次尽量抽到不同文章。新闻从公开报道改写，原文链接在结果上方；当前是 **2026-12 离线新闻包**（含 2026 年 NASA/ESA 条目）。需要更新时可点「联网刷新最新新闻」：只请求 Spaceflight News API 的公开新闻，不上传短文；请求有 10 秒超时和一次重试，断网时会显示「改用离线新闻」入口。
 - **示例句库**。右上角可切到 **72 句、12 个日常场景**（日常交流、咖啡点单、出行问路、工作沟通、购物退换、餐厅用餐、看病买药、租房邻里、银行支付、电话客服、社交约见、学习课堂）。点爱心收藏，点「标为已练」更新进度，也可以启动逐段带练。
+- **录音对比（浏览器 / PWA、Android 与 Windows 录音版）**。展开「录音对比」，句库可选整句或一段，短文可选一段或全文。点「开始录音」，读完点「结束录音」，用「A 听示范」和「B 听录音」交替对照。首次录音需要麦克风权限，录音不上传，单次最多 5 分钟。句库示范可随 PWA 缓存离线使用，短文示范依赖系统语音。
 - **我的词条**。点「我的词条」或词下方的「保存为我的读法」，可以为生信/医学/工具名保存自己的 IPA、中文提示、备注和点读同音词；本地词条优先于词典、补表和自动推测。支持 JSON 复制/导入，便于同组共享；只保存在本机。
 - **短文草稿**。粘贴的个人短文和最近阅读的新闻**分开保存**；点「随机新闻」或联网新闻不会覆盖个人短文。离开页面后再回来会优先恢复个人短文和显示级别；新闻记忆单独保留，清除个人短文后仍可恢复最近新闻。点「清除我的短文」只删除个人草稿。
 
@@ -64,6 +39,19 @@
 
 ## 修改和构建
 
+### 选择标准版或录音版
+
+Android 和 Windows 各有两个独立安装版本，可以同时安装。两版各自保存草稿、收藏和练习记录。标准版提供听示范和跟读，录音版增加麦克风录音与 A/B 回放。
+
+| 平台 | 标准版 | 录音版 |
+| --- | --- | --- |
+| Android | `./build-android.ps1` 生成 `dist/speak-along.apk` | `./build-android.ps1 -WithRecording` 生成 `dist/speak-along-recording.apk` |
+| Windows | 在 `desktop/` 运行 `npm run build` | 在 `desktop/` 运行 `npm run build:recording` |
+
+APK 可通过 `-OutputDirectory dist/variants` 输出到独立目录。正式签名时，两种构建都支持下方的 `-ReleaseKeystore` 参数。Windows 构建依赖和安装包输出路径见 [桌面版构建说明](desktop/README.md)。
+
+录音对比可用 `node tests/recording-practice.cjs` 检查录音状态和权限流程，用 `node tests/browser-check.cjs --recording` 检查浏览器离线录音和 A/B 回放。浏览器测试用缓存的句库音频作为输入。
+
 发布前检查、公开发布阻塞项、华为兼容性和包体积明细见 [release-audit.md](docs/release-audit.md)。当前 APK 的校验值在 `dist/SHA256SUMS.txt`；隐私说明见 [privacy.md](docs/privacy.md)，版本变更见 [CHANGELOG.md](CHANGELOG.md)。
 
 在 `android/assets/lessons.js` 编辑句子、分段和翻译。改动英文或分段后，从项目目录运行 `./tools/generate-audio.ps1`，使用 Windows 上启用的 `en-US` 语音生成 WAV 文件；再用 `./tools/compress-audio.ps1 -Ffmpeg <ffmpeg.exe>` 转成 64 kbps MP3 并删除 WAV。App 播放的是 `audio/*.mp3`，MP3 比原来的 WAV 小约 6.7 MB。
@@ -78,24 +66,6 @@
 
 运行 `node --test tests/reading-check.cjs` 验证分句、音节切分、语境选读、中文近音、音标和推荐逻辑。`node --test` 会把测试文件放进子进程；如果当前终端限制了子进程管道，可直接运行 `node tests/reading-check.cjs`。运行 `node ./tools/pronunciation-audit.cjs` 检查全词典是否每一拍都有中文近音、结构是否漏音，并用 `--write` 更新 [中文近音覆盖审计](docs/pronunciation-coverage.md)。运行 `node ./tests/browser-check.cjs --reader` 验证短文预览、刷新恢复草稿和实际本机翻译；设置 `SPEAK_ONLINE=1` 可额外验证在线新闻刷新。运行 `node ./tests/browser-check.cjs` 验证示例句库。运行 `node ./tests/responsive-check.cjs` 验证 390/820/1024/1440 四档布局、PWA manifest 和 service worker；运行 `node ./tests/medical-platforms.cjs` 验证医学/生信/多邻域/技术/通用段落在平板和桌面上每个词都有 IPA 和中文近音；运行 `node ./tools/evaluate-oov.cjs --write` 更新医学 300 条基线，运行 `node ./tools/evaluate-oov.cjs --bio --write` 更新生信 40 条基线；运行 `node ./tools/review-bio.cjs`、`node ./tools/review-domain.cjs`、`node ./tools/review-tech.cjs` 和 `node ./tools/review-openepd.cjs` 更新审校表。浏览器测试使用 Node.js 22 或更新版本和 Edge，可通过 `SPEAK_BROWSER` 指定 Chrome 的可执行文件路径。
 
-## 仓库结构
-
-```text
-android/                  Android 原生壳（Java）与共享前端
-  assets/                 文章/句库 UI、词典、新闻、翻译模型、音频、图标
-  src/                    MainActivity、ReaderSpeech（系统 TTS）
-desktop/                  Windows Tauri 2 工程（src-tauri、图标、Cargo.lock）
-android/assets/models/    OPUS-MT en-zh 量化 ONNX 模型（Git LFS）
-android/assets/audio/     216 个句库 MP3
-docs/                     平台、隐私、审计、发音、部署、评测说明
-tests/                    核心单元/浏览器/响应式/医学/移动端测试
-tools/                    构建、预览、PWA 导出、音频压缩、词典评测脚本
-data/                     词表、评测集、来源与审校数据
-.github/workflows/        pages.yml（公网 PWA）与 mobile-tests.yml（Android/WebKit）
-```
-
-当前 `main` 的验证来源：`mobile-tests` workflow（Android API 35 模拟器 + WebKit iPhone 13 配置）和本地 31 项核心测试。上传的测试运行示例：[Mobile tests #51280621588](https://github.com/ZL-JY/speak-along/actions/runs/51280621588)。
-
 ## 本地资源
 
 - 发音词典使用 [CMU Pronouncing Dictionary](https://github.com/cmusphinx/cmudict)。
@@ -105,10 +75,4 @@ data/                     词表、评测集、来源与审校数据
 - 英译中使用 [Helsinki-NLP OPUS-MT 英译中](https://huggingface.co/Helsinki-NLP/opus-mt-en-zh) 的 [Xenova ONNX 量化版本](https://huggingface.co/Xenova/opus-mt-en-zh/tree/046f55aec303cdee3e0318604406d4df20f1e8ea)，由 [Transformers.js](https://github.com/huggingface/transformers.js) 及 [ONNX Runtime](https://onnxruntime.ai/) 在本机执行。
 - 外部医学词表来自 [team-telnyx/medical-pronunciation-dictionary](https://github.com/team-telnyx/medical-pronunciation-dictionary)，数据许可 CC BY 4.0；本项目过滤 acronym/CMU 已知词、把 IPA 转成 ARPAbet，并拆成 300 条评测 + 328 条随包补表。外部数据由 LLM 生成，未经临床审校。
 - 许可证位于 `android/assets/licenses/`。新闻来源与日期保存在 `android/assets/reading-news.js`。
-- PWA 入口是 `android/assets/manifest.webmanifest` 和 `sw.js`；图标在 `android/assets/icons/`，为项目自行生成。缓存名是 `speak-along-1.25`，改动页面或词典后要同步更新缓存名。桌面、平板和 PWA 的布局说明见 [platforms.md](docs/platforms.md)。
-
-## 许可证说明
-
-本项目原创代码和原创文档采用 **MIT License**，Copyright (c) 2026 ZL-JY；全文见 [LICENSE](LICENSE)。
-
-MIT 许可证不自动覆盖第三方词典、外部词表、翻译模型、运行时和音频。它们仍受各自条款约束，归属与许可文件见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 和 `android/assets/licenses/`。其中 Windows Zira 合成音频的公开再分发条件尚未核实；上架或商业分发前请先确认，详见 [release-audit.md](docs/release-audit.md) 与 [privacy.md](docs/privacy.md)。
+- PWA 入口是 `android/assets/manifest.webmanifest` 和 `sw.js`；图标在 `android/assets/icons/`，为项目自行生成。改动页面或词典后要同步更新 `sw.js` 中的缓存名。桌面、平板和 PWA 的布局说明见 [platforms.md](docs/platforms.md)。

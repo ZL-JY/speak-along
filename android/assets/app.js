@@ -34,6 +34,13 @@ let playAttempt = 0;
 let guidePart = 0;
 let guideTimer = null;
 let guidePrompt = '';
+const recordingPractice = window.RecordingPractice?.mount(byId('recording-practice'), {
+  playReference(selected) {
+    stopPlayback();
+    play(selected);
+  },
+  stopReference: stopPlayback,
+});
 
 function report(message) {
   const feedback = byId('feedback');
@@ -121,6 +128,7 @@ async function play(selected) {
 }
 
 function playManually(selected) {
+  if (recordingPractice?.allowReference() === false) return;
   if (guidePart) stopPlayback();
   play(selected);
 }
@@ -155,6 +163,12 @@ function setHint(expanded) {
 
 function renderPractice() {
   const lesson = lessons[current];
+  recordingPractice?.setTargets([
+    { id: 'full', label: '整句', text: lesson.parts.join(' ') },
+    ...lesson.parts.map((text, index) => ({
+      id: 'part-' + (index + 1), label: '第 ' + (index + 1) + ' 段', text,
+    })),
+  ]);
   byId('current-category').textContent = categories[lesson.category];
   byId('sentence-number').textContent = `第 ${current + 1} 句 · 美式英语`;
   byId('sentence-text').textContent = lesson.parts.join(' ');
@@ -234,7 +248,10 @@ function renderCollection() {
 }
 
 function showView(nextView) {
-  if (nextView !== view) stopPlayback();
+  if (nextView !== view) {
+    stopPlayback();
+    recordingPractice?.suspend();
+  }
   view = nextView;
   byId('practice').hidden = view !== 'practice';
   byId('collection').hidden = view === 'practice';
@@ -263,6 +280,7 @@ Object.entries(categories).forEach(([id, label]) => {
 
 byId('play-full').addEventListener('click', () => playManually('full'));
 byId('guide-toggle').addEventListener('click', () => {
+  if (recordingPractice?.allowReference() === false) return;
   const wasGuiding = guidePart > 0;
   stopPlayback();
   if (!wasGuiding) startGuidePart(1);

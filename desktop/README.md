@@ -11,12 +11,16 @@ Prerequisites:
 3. Node.js 22+;
 4. From `desktop/`: `npm install`.
 
-```powershell
-npm run build
-```
+| Edition | Command | Windows app name |
+| --- | --- | --- |
+| Standard | `npm run build` | Speak Along |
+| Recording | `npm run build:recording` | Speak Along Recording |
 
-This runs `tauri build --bundles nsis`. Output is under
-`src-tauri/target/release/bundle/nsis/`.
+Both commands build NSIS installers under
+`src-tauri/target/release/bundle/nsis/` for the default Rust target.
+The editions have separate app identifiers and data directories, so they can
+be installed side by side. The recording edition opens an HTTPS WebView2
+origin and uses the platform microphone prompt when the user starts recording.
 
 The frontend is read directly from `../android/assets` via
 `tauri.conf.json` → `build.frontendDist`; no separate frontend build is

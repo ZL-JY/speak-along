@@ -1,7 +1,6 @@
 'use strict';
 
-// 1.25: iOS Safari synchronous speech path.
-const CACHE = 'speak-along-1.25';
+const CACHE = 'speak-along-1.25-recording-apps';
 const absolute = path => new URL(path, self.registration.scope).href;
 
 // All lesson MP3s are small enough to precache (about 2.4 MB). This makes
@@ -229,7 +228,7 @@ const AUDIO = [
 const SHELL = [
   './index.html', './reader.html',
   './style.css', './reader.css',
-  './app.js', './reader.js', './lessons.js',
+  './app.js', './reader.js', './lessons.js', './recording-practice.js',
   './reading-core.js', './reading-news.js', './reading-translation.mjs',
   './medical-lexicon.js', './bio-lexicon.js', './domain-lexicon.js', './tech-lexicon.js', './openepd-general.js', './reader-translate.mjs', './pronunciation-mnemonics.js', './my-words.js',
   './chinese-near-sound.js', './phonetic-guide.js',

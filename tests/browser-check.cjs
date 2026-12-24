@@ -20,8 +20,9 @@ async function until(check, explanation, attempts = 100) {
 
 async function main() {
   await fs.access(page);
-  const preview = process.argv.includes('--reader') ? await startPreview() : undefined;
-  const entryUrl = preview ? preview.url : pathToFileURL(page).href;
+  const recording = process.argv.includes('--recording');
+  const preview = recording || process.argv.includes('--reader') ? await startPreview() : undefined;
+  const entryUrl = preview?.url || pathToFileURL(page).href;
   const profile = await fs.mkdtemp(path.join(os.tmpdir(), 'speak-browser-'));
   const browserProcess = spawn(browser, [
     '--headless=new', '--disable-gpu', '--mute-audio', '--no-first-run',
@@ -95,6 +96,52 @@ async function main() {
 
     await send('Emulation.setDeviceMetricsOverride', { width: 390, height: 844, deviceScaleFactor: 1, mobile: true });
     if (process.env.SPEAK_TRACE) await send('Runtime.enable');
+    if (recording) {
+      await until(() => evaluate("document.readyState === 'complete' && !!document.querySelector('#reading-input')"), 'Reader did not open');
+      await evaluate("document.querySelector('#reading-input').value = 'I walk to work. I take the train home.'");
+      await click('#reading-form button[type="submit"]');
+      await until(() => evaluate("document.querySelector('#recording-target').options.length === 3"), 'Reader recording ranges did not render');
+      assert.equal(await read('#recording-text'), 'I walk to work.');
+      console.log('Reader recording targets include each passage and the full text.');
+
+      await send('Page.navigate', { url: preview.homeUrl });
+      await until(() => evaluate("location.pathname === '/index.html' && document.readyState === 'complete' && !!document.querySelector('#recording-start')"), 'Library recording panel did not render');
+      await until(() => evaluate("!!navigator.serviceWorker.controller"), 'Service worker did not take control');
+      await new Promise(resolve => {
+        preview.server.close(resolve);
+        preview.server.closeAllConnections();
+      });
+      await evaluate(`
+        navigator.mediaDevices.getUserMedia = async () => {
+          const sample = window.recordingFixtureAudio = new Audio('audio/s01-part-1.mp3');
+          await sample.play();
+          const stream = sample.captureStream();
+          window.recordingFixtureTrack = stream.getAudioTracks()[0];
+          return stream;
+        };`);
+      await click('#recording-practice summary');
+      await evaluate(`
+        const selector = document.querySelector('#recording-target');
+        selector.selectedIndex = 1;
+        selector.dispatchEvent(new Event('change'));`);
+      assert.equal(await read('#recording-text'), 'Could you');
+      await click('#recording-start');
+      await until(async () => (await read('#recording-start')) === '结束录音', 'Browser did not start recording the test clip');
+      await until(() => evaluate('window.recordingFixtureAudio.currentTime > 0.3'), 'Recording test clip did not advance');
+      await click('#recording-start');
+      await until(() => evaluate("!document.querySelector('#recording-own').disabled"), 'Recording did not become playable');
+      assert.equal(await evaluate('window.recordingFixtureTrack.readyState'), 'ended');
+      await click('#recording-own');
+      await until(async () => (await read('#recording-own')) === 'B 暂停回放', 'Recorded audio did not play');
+      await click('#recording-reference');
+      await until(() => evaluate("document.querySelector('audio').currentTime > 0"), 'Reference audio did not play');
+      assert.match(await evaluate("document.querySelector('audio').currentSrc"), /s01-part-1\.mp3$/);
+      assert.equal(await read('#recording-own'), 'B 听录音');
+      await click('#next');
+      assert.equal(await evaluate("document.querySelector('#recording-own').disabled"), true);
+      console.log('Offline library A/B passed with native MediaRecorder and a cached lesson clip as test input.');
+      return;
+    }
     if (preview) {
       await until(() => evaluate("!!document.querySelector('#reading-input') && document.readyState === 'complete'"), 'Reader page did not render');
       await click('#open-my-words');
@@ -336,7 +383,7 @@ async function main() {
   } finally {
     socket?.close();
     browserProcess.kill();
-    if (preview) preview.server.close();
+    if (preview?.server.listening) preview.server.close();
   }
 }
 
