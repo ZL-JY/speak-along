@@ -1,5 +1,7 @@
 # 变更记录
 
+- 添加项目原创代码/文档的 MIT License（Copyright 2026 ZL-JY）及第三方词典、模型、运行时和音频的归属说明 `THIRD_PARTY_NOTICES.md`。
+
 ## 1.25 — 2026-12-23
 
 - Android TTS 兼容性：把「引擎未启动」「没有任何 en-US 音色」「只有在线/默认 en-US 音色」分开诊断。

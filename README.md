@@ -19,7 +19,7 @@
 | macOS / Linux | 没有原生安装包；可用浏览器/PWA | — |
 | 原生 iOS / App Store | 没有 `.ipa`、TestFlight 或 App Store 条目 | iPhone 走公网 PWA |
 
-**重要边界**：PWA 已上线；Android/Windows 安装包尚未作为 GitHub Release 附件发布，`dist/` 被 `.gitignore` 排除。仅克隆仓库不能直接得到这两个安装包。仓库目前也**没有根 `LICENSE`**（公开可见不等于授予开源许可）；第三方数据/音频许可见 `android/assets/licenses/` 与下方“本地资源”。
+**重要边界**：PWA 已上线；Android/Windows 安装包尚未作为 GitHub Release 附件发布，`dist/` 被 `.gitignore` 排除。仅克隆仓库不能直接得到这两个安装包。代码采用 MIT License（见 [LICENSE](LICENSE)）；第三方数据、模型和音频不自动纳入该许可，见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 ## 快速开始
 
@@ -109,4 +109,6 @@ data/                     词表、评测集、来源与审校数据
 
 ## 许可证说明
 
-仓库目前没有根 `LICENSE` 文件，因此代码版权归项目作者，默认并非开源许可；如果要公开协作或再分发代码，需要先添加明确的代码许可证（例如 MIT 或 Apache-2.0）。第三方词典、模型、外部词表和 Windows/Android 音频各有自己的许可/注意事项，不能把根代码许可证理解为覆盖了这些内容；公开分发前请查看 [release-audit.md](docs/release-audit.md)、`android/assets/licenses/` 和 [privacy.md](docs/privacy.md)。
+本项目原创代码和原创文档采用 **MIT License**，Copyright (c) 2026 ZL-JY；全文见 [LICENSE](LICENSE)。
+
+MIT 许可证不自动覆盖第三方词典、外部词表、翻译模型、运行时和音频。它们仍受各自条款约束，归属与许可文件见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 和 `android/assets/licenses/`。其中 Windows Zira 合成音频的公开再分发条件尚未核实；上架或商业分发前请先确认，详见 [release-audit.md](docs/release-audit.md) 与 [privacy.md](docs/privacy.md)。
